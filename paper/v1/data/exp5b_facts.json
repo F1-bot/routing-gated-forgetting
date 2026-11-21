@@ -1,0 +1,176 @@
+{
+ "label": "Curated facts of the exploratory extension to the 5B-token budget (outside the registered study) that data/mi300x_extension_data.json does not hold; each block names its source. Written for paper v1.7.0.",
+ "accelerator": {
+  "name": "AMD Instinct MI300X",
+  "memory_GB": 192,
+  "software": "PyTorch 2.15, ROCm build",
+  "source": "summary of the MI300X work (stored version 6c9c61fa) and the task statement for paper v1.7.0",
+  "provider": "AMD Developer Cloud"
+ },
+ "stage0": {
+  "source": "stage0_equivalence.json (stored version 7385766d)",
+  "max_eval_abs_diff": 7.716344283537069e-07,
+  "eval_rows": 6,
+  "max_train_abs_diff": 0.0024999999999995026,
+  "train_rows": 13,
+  "eval_tolerance": 0.0001,
+  "optional_rows_not_run": [
+   "nestor/val09/h100_flags",
+   "nestor/val10/h100_flags",
+   "dense/val09/local_flags",
+   "dense/val10/local_flags",
+   "moe_b3/val09/local_flags",
+   "moe_b3/val10/local_flags"
+  ]
+ },
+ "decision": {
+  "source": "stage2_decision.json (stored version 0a5e5ad1); remeasure_concurrent.log of the MI300X results copy",
+  "budget_h": 35.0,
+  "margin": 0.95,
+  "s_moe": 1.8020999999999998,
+  "s_nestor": 3.16695,
+  "s_moe_concurrent": 2.827,
+  "s_nestor_concurrent": 7.029,
+  "W_seq_5B_h": 28.15,
+  "W_con_5B_h": 26.77,
+  "mode": "sequential",
+  "target": "5B",
+  "steps": 19080,
+  "warmup": 1526,
+  "remeasure_min": 9.2
+ },
+ "pretraining": {
+  "source": "stage-2 training logs stage2_moe_lt5b.train.log and stage2_nestor_lt5b.train.log (MI300X results copy sync_20261123_065431): leg start to 'Training complete', median of the logged train/sec_per_step",
+  "moe_wall_h": 9.7447,
+  "nestor_wall_h": 17.2003,
+  "moe_sec_per_step_median": 1.8252,
+  "nestor_sec_per_step_median": 3.231,
+  "tokens_per_step": 262144,
+  "seed": 42
+ },
+ "context_extension": {
+  "source": "stageC_mi300x_{moe,nestor}.jsonl and stageC5b_mi300x_{moe,nestor}.jsonl rows (sources of data/mi300x_extension_data.json); post-final methods note (stored copy e154f826): protected files",
+  "steps_equal_tokens": 48,
+  "tokens_per_step": 1048576,
+  "steps_equal_flops": {
+   "8192": 52,
+   "16384": 54
+  },
+  "r_S": {
+   "8192": 0.9401881720430108,
+   "16384": 0.8951684397163121
+  },
+  "documents": 200,
+  "protected_files_unchanged": 307
+ },
+ "stageB": {
+  "source": "stage-B 5B methods note (stored version 930e1630)",
+  "runs": 8,
+  "config_fields_differing": 5,
+  "registered_files_snapshot": 316,
+  "registered_values_reproduced": 128,
+  "reproduction_tolerance": 1e-12,
+  "gpu_span_h": 6.4508,
+  "idle_rule_memory_MiB": 3000,
+  "idle_rule_power_W": 60
+ },
+ "cost": {
+  "source": "post-final methods note (stored copy e154f826): billing elapsed at the end of the GPU work and post-final GPU time; README_mi300x.md: rate; stage-0 log (results/logs/stage0_equivalence_20261121_131223.log): idle time of the monitor deadlock (patches.log records the fix)",
+  "billed_h": 36.74,
+  "rate_usd_per_h": 1.99,
+  "usd": 73.11,
+  "postfinal_gpu_h": 2.821,
+  "deadlock_idle_min": 36,
+  "deadlock_idle_bounds_min": [
+   34.95,
+   36.5
+  ],
+  "deadlock_source": "results/logs/stage0_equivalence_20261121_131223.log (local copy in mi300x/results/sync_20261123_065431): the last part-A evaluations (moe_b1 val10 93.2 s, val09 155.1 s) follow the lines stamped 13:21:19Z and the next line is '[2026-11-21T14:00:24Z] B. training-path checks'; the gap is 35.0 min if the two evaluations ran one after the other and 36.5 min if they ran in parallel lanes, about 36 min; results/logs/patches.log records the fix (gpu_monitor_start disowns the monitor loop)",
+  "credits": "the MI300X time was covered by compute credits of the AMD Developer Cloud (author's decision of 29.11.2026); billed time and list price kept as compute cost"
+ },
+ "preprint": {
+  "source": "paper\\fulltext.txt (full text of the preprint, Chu, Pai and Ma): Table 3 (lines 1476-1494), Table 8 (lines 1896-1906), Table 6 (lines 1756-1776), App. C.4 (line 1632), App. C.5 (line 1839); values quoted exactly, 3 decimals as printed",
+  "heldout_4k_5B_100M": {
+   "dense": 3.578,
+   "moe": 3.386,
+   "nestor": 3.356
+  },
+  "ctx_100M": {
+   "8192": {
+    "moe": 3.338,
+    "nestor_tok": 3.311,
+    "nestor_flops_repeated": 3.309,
+    "nestor_flops_new": 3.307
+   },
+   "16384": {
+    "moe": 3.33,
+    "nestor_tok": 3.302,
+    "nestor_flops_repeated": 3.298,
+    "nestor_flops_new": 3.295
+   }
+  },
+  "ctx_steps_equal_tokens": 477,
+  "adapt": {
+   "scale": "500M",
+   "context_k": 32,
+   "steps": 477,
+   "tokens_per_step": 1048576
+  },
+  "table6_mean_forgetting": {
+   "nestor": 0.254,
+   "moe": 0.261
+  }
+ },
+ "between_seed_moe_0p5B": {
+  "source": "results/analysis/analysis_confirm.json (full analysis output, sha256 d9b3e47598b2ac10745455917ef53251a114a70e5918aed584a53f58f577ae01), blocks.C3.per_run[rid].F",
+  "note": "forgetting F on DCLM after full adaptation with data seed 101 from the registered MoE bases 1 and 2 (0.5B-token bases, pretraining seeds 42 and 43); descriptive. The base-1 German and mathematics runs are G1 gate runs reused by C3.",
+  "base1": {
+   "books": {
+    "rid": "c3_full_moe_b1_books_s101",
+    "F": 0.14399467052045178
+   },
+   "code": {
+    "rid": "c3_full_moe_b1_code_s101",
+    "F": 0.08078687805250306
+   },
+   "german": {
+    "rid": "g1_moe_b1_full_german_s101",
+    "F": 0.16626921073717948
+   },
+   "math": {
+    "rid": "g1_moe_b1_full_math_s101",
+    "F": 0.04368616309905373
+   }
+  },
+  "base2": {
+   "books": {
+    "rid": "c3_full_moe_b2_books_s101",
+    "F": 0.13687210250686815
+   },
+   "code": {
+    "rid": "c3_full_moe_b2_code_s101",
+    "F": 0.08108894326159953
+   },
+   "german": {
+    "rid": "c3_full_moe_b2_german_s101",
+    "F": 0.1726743751907814
+   },
+   "math": {
+    "rid": "c3_full_moe_b2_math_s101",
+    "F": 0.0403367735996642
+   }
+  }
+ },
+ "c3_nestor_0p5B": {
+  "source": "results/analysis/analysis_confirm.json (full analysis output, sha256 d9b3e47598b2ac10745455917ef53251a114a70e5918aed584a53f58f577ae01), blocks.C3.per_base[base].single_revert_Delta_over_F[group].mean (Table 27)",
+  "note": "share of the forgetting removed by reverting one parameter group of the fully adapted 0.5B-token NESTOR base, mean over its domains; for comparison the routed-expert group of the MoE bases",
+  "shared_group": 0.8415954726258468,
+  "column_private": 0.4889608076364811,
+  "shared_experts": 0.789878838519251,
+  "embed_head": 0.0002129593634522635,
+  "moe_routed": {
+   "moe_b1": 0.7716211792616915,
+   "moe_b2": 0.7719886713291764
+  }
+ }
+}

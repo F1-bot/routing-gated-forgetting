@@ -1,0 +1,210 @@
+{
+ "verdict": "FLAG",
+ "rows": [
+  {
+   "kind": "eval",
+   "model": "nestor",
+   "set": "val09",
+   "config": "local_flags",
+   "reference": "local",
+   "ref": 4.784087012759975,
+   "mi300x": 4.784087327279932,
+   "abs_diff": 3.1451995674558475e-07,
+   "tokens": 10004085,
+   "tokens_ok": true,
+   "tier": "PASS"
+  },
+  {
+   "kind": "eval",
+   "model": "nestor",
+   "set": "val10",
+   "config": "local_flags",
+   "reference": "local",
+   "ref": 4.843787853606063,
+   "mi300x": 4.843787081971635,
+   "abs_diff": 7.716344283537069e-07,
+   "tokens": 5004090,
+   "tokens_ok": true,
+   "tier": "PASS"
+  },
+  {
+   "kind": "eval",
+   "model": "moe_b2",
+   "set": "val09",
+   "config": "local_flags",
+   "reference": "h100",
+   "ref": 4.635177489565825,
+   "mi300x": 4.635177348217316,
+   "abs_diff": 1.413485088974653e-07,
+   "tokens": 10004085,
+   "tokens_ok": true,
+   "tier": "PASS"
+  },
+  {
+   "kind": "eval",
+   "model": "moe_b2",
+   "set": "val10",
+   "config": "local_flags",
+   "reference": "h100",
+   "ref": 4.695905422996801,
+   "mi300x": 4.6959055108155905,
+   "abs_diff": 8.781878957364597e-08,
+   "tokens": 5004090,
+   "tokens_ok": true,
+   "tier": "PASS"
+  },
+  {
+   "kind": "eval",
+   "model": "moe_b1",
+   "set": "val09",
+   "config": "local_flags",
+   "reference": "local",
+   "ref": 4.628702028932119,
+   "mi300x": 4.628701794262357,
+   "abs_diff": 2.3466976184494115e-07,
+   "tokens": 10004085,
+   "tokens_ok": true,
+   "tier": "PASS"
+  },
+  {
+   "kind": "eval",
+   "model": "moe_b1",
+   "set": "val10",
+   "config": "local_flags",
+   "reference": "local",
+   "ref": 4.694029942101111,
+   "mi300x": 4.694029613268534,
+   "abs_diff": 3.2883257716775915e-07,
+   "tokens": 5004090,
+   "tokens_ok": true,
+   "tier": "PASS"
+  },
+  {
+   "kind": "train",
+   "run": "moe_trainpath.json",
+   "step": 10,
+   "ref": 11.4844,
+   "mi300x": 11.4845,
+   "abs_diff": 9.999999999976694e-05,
+   "tier": "PASS"
+  },
+  {
+   "kind": "train",
+   "run": "moe_trainpath.json",
+   "step": 20,
+   "ref": 11.2893,
+   "mi300x": 11.2893,
+   "abs_diff": 0.0,
+   "tier": "PASS"
+  },
+  {
+   "kind": "train",
+   "run": "nestor_trainpath.json",
+   "step": 2,
+   "ref": 11.5537,
+   "mi300x": 11.5538,
+   "abs_diff": 0.0001000000000015433,
+   "tier": "PASS"
+  },
+  {
+   "kind": "train",
+   "run": "nestor_trainpath.json",
+   "step": 3,
+   "ref": 11.508,
+   "mi300x": 11.5078,
+   "abs_diff": 0.00019999999999953388,
+   "tier": "PASS"
+  },
+  {
+   "kind": "train",
+   "run": "nestor_trainpath.json",
+   "step": 4,
+   "ref": 11.4172,
+   "mi300x": 11.4163,
+   "abs_diff": 0.0008999999999996788,
+   "tier": "PASS"
+  },
+  {
+   "kind": "train",
+   "run": "nestor_trainpath.json",
+   "step": 5,
+   "ref": 11.2897,
+   "mi300x": 11.2904,
+   "abs_diff": 0.000700000000000145,
+   "tier": "PASS"
+  },
+  {
+   "kind": "train",
+   "run": "nestor_trainpath.json",
+   "step": 6,
+   "ref": 11.1264,
+   "mi300x": 11.1278,
+   "abs_diff": 0.00140000000000029,
+   "tier": "PASS"
+  },
+  {
+   "kind": "train",
+   "run": "nestor_trainpath.json",
+   "step": 7,
+   "ref": 11.0554,
+   "mi300x": 11.0549,
+   "abs_diff": 0.0005000000000006111,
+   "tier": "PASS"
+  },
+  {
+   "kind": "train",
+   "run": "nestor_trainpath.json",
+   "step": 8,
+   "ref": 10.9911,
+   "mi300x": 10.9886,
+   "abs_diff": 0.0024999999999995026,
+   "tier": "PASS"
+  },
+  {
+   "kind": "train",
+   "run": "nestor_trainpath.json",
+   "step": 9,
+   "ref": 10.9345,
+   "mi300x": 10.9329,
+   "abs_diff": 0.0015999999999998238,
+   "tier": "PASS"
+  },
+  {
+   "kind": "train",
+   "run": "nestor_trainpath.json",
+   "step": 10,
+   "ref": 10.9043,
+   "mi300x": 10.9035,
+   "abs_diff": 0.0007999999999999119,
+   "tier": "PASS"
+  },
+  {
+   "kind": "train",
+   "run": "nestor_trainpath.json",
+   "step": 11,
+   "ref": 10.8908,
+   "mi300x": 10.89,
+   "abs_diff": 0.0007999999999999119,
+   "tier": "PASS"
+  },
+  {
+   "kind": "train",
+   "run": "nestor_trainpath.json",
+   "step": 12,
+   "ref": 10.8534,
+   "mi300x": 10.8529,
+   "abs_diff": 0.0005000000000006111,
+   "tier": "PASS"
+  }
+ ],
+ "missing": [
+  "nestor/val09/h100_flags",
+  "nestor/val10/h100_flags",
+  "dense/val09/local_flags",
+  "dense/val10/local_flags",
+  "moe_b3/val09/local_flags",
+  "moe_b3/val10/local_flags"
+ ],
+ "rule": "eval |d|: PASS<=1e-4, FLAG<=1e-3, STOP>1e-3; train: MoE 10/20 and NESTOR 2-4 PASS<=0.01, FLAG<=0.05; NESTOR 5-12 FLAG>0.05, STOP>0.2",
+ "max_eval_abs_diff": 7.716344283537069e-07
+}

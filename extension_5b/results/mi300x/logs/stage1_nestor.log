@@ -1,0 +1,23 @@
+[continual] 2026-11-21 15:24:05 === stage C on this host: PY=/usr/bin/python3 RES=/rgf/results/stageC_mi300x_nestor.jsonl PRE_MICRO={'dense_100m': 8, 'moe_100m': 8, 'nestor_100m': 8} PRE_CKPT={'dense_100m': False, 'moe_100m': False, 'nestor_100m': False} pins=/rgf/state/pins_stage1_nestor.json
+W1121 15:24:07.567000 16026 torch/_inductor/heuristics/template/triton.py:197] ROCm origami GEMM selection is not supported on ROCm 10.0+ (detected 10.2); origami disabled.
+[continual] 2026-11-21 15:24:07 no pinned checkpoint for dense_100m in /rgf/state/pins_stage1_nestor.json
+[continual] 2026-11-21 15:24:07 no pinned checkpoint for moe_100m in /rgf/state/pins_stage1_nestor.json
+[continual] 2026-11-21 15:24:07 train nestor_100m_ext8192_equal_tokens: nestor_100m steps=48 warmup=4 seq=8192 micro=4 accum=32 ckpt=False
+[continual] 2026-11-21 15:41:07 train nestor_100m_ext8192_equal_tokens done in 17.0 min
+[continual] 2026-11-21 15:42:29 C|nestor_100m|8192|equal_tokens: ce=4.8075 (steps=48, r=1.0000)
+[continual] 2026-11-21 15:42:29 train nestor_100m_ext8192_equal_flops_new: nestor_100m steps=52 warmup=5 seq=8192 micro=4 accum=32 ckpt=False
+[continual] 2026-11-21 15:58:29 train nestor_100m_ext8192_equal_flops_new done in 16.0 min
+[continual] 2026-11-21 15:59:49 C|nestor_100m|8192|equal_flops_new: ce=4.8050 (steps=52, r=0.9402)
+[continual] 2026-11-21 15:59:49 no pinned checkpoint for dense_100m in /rgf/state/pins_stage1_nestor.json
+[continual] 2026-11-21 15:59:49 no pinned checkpoint for moe_100m in /rgf/state/pins_stage1_nestor.json
+[continual] 2026-11-21 15:59:49 train nestor_100m_ext16384_equal_tokens: nestor_100m steps=48 warmup=4 seq=16384 micro=2 accum=32 ckpt=False
+[continual] 2026-11-21 16:20:37 train nestor_100m_ext16384_equal_tokens done in 20.8 min
+[continual] 2026-11-21 16:23:39 C|nestor_100m|16384|equal_tokens: ce=4.8125 (steps=48, r=1.0000)
+[continual] 2026-11-21 16:23:39 train nestor_100m_ext16384_equal_flops_new: nestor_100m steps=54 warmup=5 seq=16384 micro=2 accum=32 ckpt=False
+[continual] 2026-11-21 16:43:57 train nestor_100m_ext16384_equal_flops_new done in 20.3 min
+[continual] 2026-11-21 16:47:01 C|nestor_100m|16384|equal_flops_new: ce=4.8084 (steps=54, r=0.8952)
+[continual] 2026-11-21 16:48:28 chunked C|nestor_100m|8192|equal_tokens: ce=4.807535
+[continual] 2026-11-21 16:49:55 chunked C|nestor_100m|8192|equal_flops_new: ce=4.805046
+[continual] 2026-11-21 16:53:00 chunked C|nestor_100m|16384|equal_tokens: ce=4.812465
+[continual] 2026-11-21 16:56:02 chunked C|nestor_100m|16384|equal_flops_new: ce=4.808366
+[continual] 2026-11-21 16:56:02 === stage C on this host done

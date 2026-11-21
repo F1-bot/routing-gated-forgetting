@@ -1,0 +1,43 @@
+{
+ "steps": [
+  10,
+  20
+ ],
+ "loss": {
+  "10": 11.4845,
+  "20": 11.2893
+ },
+ "lr": {
+  "10": 0.0006,
+  "20": 0.0011
+ },
+ "sec_per_step": [
+  3.1573,
+  3.1386
+ ],
+ "sec_per_step_median": 3.14795,
+ "n_timed": 2,
+ "tokens_per_s": 83274.51198398959,
+ "mem_peak_alloc_gib": 10.3479,
+ "mem_peak_reserved_gib": 10.8613,
+ "oom": false,
+ "traceback": false,
+ "tail": "",
+ "cmd": [
+  "/usr/bin/python3",
+  "run_exp.py",
+  "moe_100m",
+  "--steps",
+  "1907",
+  "--warmup",
+  "153",
+  "--micro",
+  "2",
+  "--accum",
+  "32"
+ ],
+ "stop": "reached step 20",
+ "rc": -15,
+ "wall_s": 170.2,
+ "compile_and_start_s": 134.0
+}

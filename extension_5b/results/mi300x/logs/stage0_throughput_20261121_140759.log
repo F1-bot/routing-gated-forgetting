@@ -1,0 +1,21 @@
+[2026-11-21T14:07:59Z] run moe_m8: moe_100m micro 8 accum 8 varlen 0 mem_frac 0.95
+SHORT {"stop": "reached step 25", "rc": -15, "wall_s": 166.4, "sec_per_step_median": 1.9064, "tokens_per_s": 137507.34368443137, "mem_peak_alloc_gib": 19.2399, "oom": false, "traceback": false}
+[2026-11-21T14:10:45Z] run nestor_m8_v0: nestor_100m micro 8 accum 8 varlen 0 mem_frac 0.95
+SHORT {"stop": "reached step 25", "rc": -15, "wall_s": 434.4, "sec_per_step_median": 3.63395, "tokens_per_s": 72137.4812531818, "mem_peak_alloc_gib": 42.6048, "oom": false, "traceback": false}
+[2026-11-21T14:18:00Z] run moe_m16: moe_100m micro 16 accum 4 varlen 0 mem_frac 0.95
+SHORT {"stop": "reached step 25", "rc": -15, "wall_s": 164.3, "sec_per_step_median": 1.8020999999999998, "tokens_per_s": 145465.8454025859, "mem_peak_alloc_gib": 31.0961, "oom": false, "traceback": false}
+[2026-11-21T14:20:44Z] run nestor_m16_v0: nestor_100m micro 16 accum 4 varlen 0 mem_frac 0.95
+SHORT {"stop": "reached step 25", "rc": -15, "wall_s": 444.5, "sec_per_step_median": 3.16695, "tokens_per_s": 82774.90961335039, "mem_peak_alloc_gib": 76.9847, "oom": false, "traceback": false}
+[2026-11-21T14:28:09Z] fastest alone: MoE moe_m16, NESTOR nestor_m16_v0; concurrent pair next
+[2026-11-21T14:28:09Z] run con_nestor: nestor_100m micro 16 accum 4 varlen 0 mem_frac 0.46
+[2026-11-21T14:28:09Z] run con_moe: moe_100m micro 16 accum 4 varlen 0 mem_frac 0.46
+SHORT {"stop": "reached step 25", "rc": -15, "wall_s": 110.4, "sec_per_step_median": 1.8151000000000002, "tokens_per_s": 144423.9986777588, "mem_peak_alloc_gib": 31.0961, "oom": false, "traceback": false}
+SHORT {"stop": "reached step 25", "rc": -15, "wall_s": 186.4, "sec_per_step_median": 3.14555, "tokens_per_s": 83338.04898984279, "mem_peak_alloc_gib": 76.9847, "oom": false, "traceback": false}
+[tp] con_moe          s/step 1.8151000000000002 tok/s 144423.9986777588 peak 31.0961 GiB oom False compile+start 59.0 s
+[tp] con_nestor       s/step 3.14555 tok/s 83338.04898984279 peak 76.9847 GiB oom False compile+start 103.0 s
+[tp] moe_m16          s/step 1.8020999999999998 tok/s 145465.8454025859 peak 31.0961 GiB oom False compile+start 116.0 s
+[tp] moe_m8           s/step 1.9064 tok/s 137507.34368443137 peak 19.2399 GiB oom False compile+start 116.0 s
+[tp] nestor_m16_v0    s/step 3.16695 tok/s 82774.90961335039 peak 76.9847 GiB oom False compile+start 363.0 s
+[tp] nestor_m8_v0     s/step 3.63395 tok/s 72137.4812531818 peak 42.6048 GiB oom False compile+start 342.0 s
+[target] 5B (concurrent); s_moe 1.802 s_nestor 3.167 concurrent 1.8151000000000002 / 3.14555; projections {"5B": [28.15, 18.06], "3B": [17.09, 11.03], "2B": [11.56, 7.52]}
+[2026-11-21T14:31:16Z] decision: 5B (concurrent); data record: /rgf/data/dclm/dclm_train_g01_000_046.bin.record.json

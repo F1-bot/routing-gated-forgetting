@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "experiment": "nestor_100m",
+  "checkpoint": {
+   "path": "stageB5b\\root\\outputs\\continual\\nestor_100m_adapt_algstack_m4c\\nestor_100m_adapt_algstack\\20261123_053417__nestor_100m_adapt_algstack_train\\checkpoints\\model_final.pt",
+   "size": 3400441546,
+   "head_sha256": "ebf18f064ec0962a2ce02a76571da1ce053aa33e6f700fb7fa31b8b44016c1ac"
+  },
+  "base": null,
+  "step": 96,
+  "precision": "fp32",
+  "device": "cuda",
+  "created": "2026-11-23T08:21:06"
+ },
+ "results": {
+  "ckpt|dclm09": {
+   "ce": 3.542832799145299,
+   "windows": 500,
+   "seconds": 226.1,
+   "file": "stageB_windows\\nestor_100m\\adapt_algstack\\ckpt__dclm09.npz"
+  },
+  "ckpt|algstack": {
+   "ce": 3.2780650897984396,
+   "windows": 500,
+   "seconds": 221.4,
+   "file": "stageB_windows\\nestor_100m\\adapt_algstack\\ckpt__algstack.npz"
+  }
+ }
+}

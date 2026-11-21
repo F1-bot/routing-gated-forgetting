@@ -1,0 +1,152 @@
+{
+ "utc": "2026-11-21T12:55:53Z",
+ "files": [
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000000_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000000_processed.jsonl.zst",
+   "bytes": 141306362,
+   "sha256": "c006fce0b12ea2366ed94503344c7bc539e17c0aa10159a632272dd6d2929bdb",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 1.4
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000001_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000001_processed.jsonl.zst",
+   "bytes": 218055028,
+   "sha256": "ae6f05b12af96a05508bbe696e9e2904547239b42d3ca322495cbfbc6f62fa24",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 1.7
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000002_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000002_processed.jsonl.zst",
+   "bytes": 234064161,
+   "sha256": "60c3eecb90ebda4cb3203a59af1e728bbe7e3250de478bb8dc43c8a755632585",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 2.0
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000003_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000003_processed.jsonl.zst",
+   "bytes": 237981257,
+   "sha256": "9e3a04c1e2dec400a5523032bfc32ca6f83c5aa814d4e943f05a5cd57d93fc42",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 2.0
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000004_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000004_processed.jsonl.zst",
+   "bytes": 213149705,
+   "sha256": "d90e0271b2e00db672dac73cbc99e0b43400d7298f9ee7007e47c98b68fe0b34",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 1.7
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000005_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000005_processed.jsonl.zst",
+   "bytes": 195564488,
+   "sha256": "dbb1709aa2001cca275a596077b75bcfe3702cb14de27919709c121e123f58e9",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 1.6
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000006_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000006_processed.jsonl.zst",
+   "bytes": 218087763,
+   "sha256": "ca90cdba5cd6085b4d3d2b66a87effce5c85c27b19f2e9c16acdc92150736d52",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 1.8
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000007_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000007_processed.jsonl.zst",
+   "bytes": 199688347,
+   "sha256": "28131543f17284cadad20c80856484f343e8cd3405b2675821e943a281411764",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 2.1
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000008_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000008_processed.jsonl.zst",
+   "bytes": 256311356,
+   "sha256": "f5a2c78b2d46bbd80e415e2e20c2e42e3bc00e0dab43d931c5072a35b90e48fb",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 2.0
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000009_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000009_processed.jsonl.zst",
+   "bytes": 186806829,
+   "sha256": "9abbd3ff864fdb97797babca31dd390924a0a742b16c3b12400ebd4dcfb9b313",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 1.5
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000010_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000010_processed.jsonl.zst",
+   "bytes": 199343638,
+   "sha256": "8475b5a45b1d75593bca8edd27c2a231223043d172fed2e8d321cf39877e8171",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 1.4
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000011_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000011_processed.jsonl.zst",
+   "bytes": 254737941,
+   "sha256": "512c26cf7e44d928192207ca27978abef78b18c0c70bf3116830832b4cbc0131",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 2.1
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000012_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000012_processed.jsonl.zst",
+   "bytes": 214546638,
+   "sha256": "1170598f347f268eb459db55492a9af153d380940ac6fa4ce4a5e258849db3cb",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 2.0
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000013_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000013_processed.jsonl.zst",
+   "bytes": 212891129,
+   "sha256": "13f209ed546e8a84b154b057909200e212c5c521e6b46b19c86cfb9083aaefd7",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 1.7
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000014_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000014_processed.jsonl.zst",
+   "bytes": 222792106,
+   "sha256": "60260683ede248438297494c97c9f2b9836a35cd9f5917b9d13e4591c577df10",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 2.2
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000015_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000015_processed.jsonl.zst",
+   "bytes": 209521249,
+   "sha256": "d6ee33aa41624ceb33852f0489205a6cbac2e987518ea93cb730153d81662d24",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 1.9
+  }
+ ],
+ "problems": [],
+ "api_error": null,
+ "ok": true
+}

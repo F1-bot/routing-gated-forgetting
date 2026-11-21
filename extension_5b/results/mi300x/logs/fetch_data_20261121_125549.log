@@ -1,0 +1,105 @@
+[2026-11-21T12:55:49Z] fetch_data start: last file auto, 12 tokenizer processes, 8 download threads
+[fetch 12:55:49] plan: 16 files, 3.41 GB; problems: 0
+[fetch 12:55:50] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000000_processed.jsonl.zst 141,306,362 B in 1s
+[fetch 12:55:50] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000005_processed.jsonl.zst 195,564,488 B in 2s
+[fetch 12:55:50] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000001_processed.jsonl.zst 218,055,028 B in 2s
+[fetch 12:55:50] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000004_processed.jsonl.zst 213,149,705 B in 2s
+[fetch 12:55:51] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000006_processed.jsonl.zst 218,087,763 B in 2s
+[fetch 12:55:51] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000003_processed.jsonl.zst 237,981,257 B in 2s
+[fetch 12:55:51] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000002_processed.jsonl.zst 234,064,161 B in 2s
+[fetch 12:55:51] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000007_processed.jsonl.zst 199,688,347 B in 2s
+[fetch 12:55:52] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000009_processed.jsonl.zst 186,806,829 B in 1s
+[fetch 12:55:52] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000010_processed.jsonl.zst 199,343,638 B in 1s
+[fetch 12:55:52] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000008_processed.jsonl.zst 256,311,356 B in 2s
+[fetch 12:55:52] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000013_processed.jsonl.zst 212,891,129 B in 2s
+[fetch 12:55:53] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000012_processed.jsonl.zst 214,546,638 B in 2s
+[fetch 12:55:53] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000011_processed.jsonl.zst 254,737,941 B in 2s
+[fetch 12:55:53] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000015_processed.jsonl.zst 209,521,249 B in 2s
+[fetch 12:55:53] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000014_processed.jsonl.zst 222,792,106 B in 2s
+[fetch 12:55:53] DONE ok=16 fail=0 problems=0
+[data 12:55:53] run /usr/bin/python3 /rgf/code/rgf_code/tok_files.py driver --root /rgf/data/raw --global-shards 1 --out /rgf/data/dclm/dclm_train16.bin --procs 12 --last-file 15
+[driver] 16 files -> /rgf/data/dclm/dclm_train16.bin
+[driver] DONE 1,738,922,107 tokens, 1,425,616 docs -> /rgf/data/dclm/dclm_train16.bin in 96s
+[data 12:57:29] driver done in 96s -> /rgf/data/dclm/dclm_train16.bin
+[data 12:57:36] verify dclm_train16.bin: tokens 1,738,922,107 docs 1,425,616 sha256 455754d1d0098da8 match True problems []
+[data 12:57:36] per-file token counts of train16 parts: 16 files, differences {}
+[2026-11-21T12:57:36Z] train16 ready
+[fetch 12:57:37] plan: 13 files, 2.57 GB; problems: 0
+[fetch 12:57:38] OK global-shard_02_of_10/local-shard_0_of_10/shard_00000002_processed.jsonl.zst 177,616,988 B in 1s
+[fetch 12:57:38] OK global-shard_02_of_10/local-shard_0_of_10/shard_00000000_processed.jsonl.zst 133,233,035 B in 1s
+[fetch 12:57:38] OK global-shard_02_of_10/local-shard_0_of_10/shard_00000001_processed.jsonl.zst 150,026,324 B in 2s
+[fetch 12:57:38] OK global-shard_02_of_10/local-shard_0_of_10/shard_00000005_processed.jsonl.zst 191,650,190 B in 2s
+[fetch 12:57:38] OK global-shard_02_of_10/local-shard_0_of_10/shard_00000004_processed.jsonl.zst 196,924,991 B in 2s
+[fetch 12:57:39] OK global-shard_02_of_10/local-shard_0_of_10/shard_00000003_processed.jsonl.zst 189,967,203 B in 2s
+[fetch 12:57:39] OK global-shard_02_of_10/local-shard_0_of_10/shard_00000006_processed.jsonl.zst 222,827,970 B in 2s
+[fetch 12:57:39] OK global-shard_02_of_10/local-shard_0_of_10/shard_00000007_processed.jsonl.zst 235,489,055 B in 3s
+[fetch 12:57:40] OK global-shard_02_of_10/local-shard_0_of_10/shard_00000010_processed.jsonl.zst 210,196,744 B in 1s
+[fetch 12:57:40] OK global-shard_02_of_10/local-shard_0_of_10/shard_00000008_processed.jsonl.zst 219,979,593 B in 2s
+[fetch 12:57:40] OK global-shard_02_of_10/local-shard_0_of_10/shard_00000009_processed.jsonl.zst 214,310,282 B in 2s
+[fetch 12:57:40] OK global-shard_10_of_10/local-shard_0_of_10/shard_00000000_processed.jsonl.zst 215,318,914 B in 2s
+[fetch 12:57:40] OK global-shard_02_of_10/local-shard_0_of_10/shard_00000011_processed.jsonl.zst 217,317,921 B in 2s
+[fetch 12:57:40] DONE ok=13 fail=0 problems=0
+[data 12:57:40] run /usr/bin/python3 /rgf/code/rgf_code/tok_files.py driver --root /rgf/data/raw --global-shards 2 --out /rgf/data/longctx/dclm_longdoc_ge8192_train.bin --procs 4 --min-doc-tokens 8192
+[driver] 12 files -> /rgf/data/longctx/dclm_longdoc_ge8192_train.bin
+[driver] DONE 228,500,837 tokens, 15,103 docs -> /rgf/data/longctx/dclm_longdoc_ge8192_train.bin in 127s
+[data 12:59:47] driver done in 127s -> /rgf/data/longctx/dclm_longdoc_ge8192_train.bin
+[data 12:59:49] verify dclm_longdoc_ge8192_train.bin: tokens 228,500,837 docs 15,103 sha256 f7cc533fbcda3576 match True problems []
+[data 12:59:49] run /usr/bin/python3 /rgf/code/rgf_code/tok_files.py driver --root /rgf/data/raw --global-shards 10 --out /rgf/data/longctx/dclm_longdoc_ge8192_val.bin --procs 1 --min-doc-tokens 8192
+[driver] 1 files -> /rgf/data/longctx/dclm_longdoc_ge8192_val.bin
+[driver] DONE 20,209,183 tokens, 1,326 docs -> /rgf/data/longctx/dclm_longdoc_ge8192_val.bin in 42s
+[data 13:00:31] driver done in 42s -> /rgf/data/longctx/dclm_longdoc_ge8192_val.bin
+[data 13:00:31] verify dclm_longdoc_ge8192_val.bin: tokens 20,209,183 docs 1,326 sha256 6a969a9342e22eac match True problems []
+[data 13:00:31] run /usr/bin/python3 /rgf/code/rgf_code/tok_files.py driver --root /rgf/data/raw --global-shards 2 --out /rgf/data/longctx/dclm_longdoc_ge16384_train.bin --procs 4 --min-doc-tokens 16384
+[driver] 12 files -> /rgf/data/longctx/dclm_longdoc_ge16384_train.bin
+[driver] DONE 99,976,687 tokens, 3,512 docs -> /rgf/data/longctx/dclm_longdoc_ge16384_train.bin in 134s
+[data 13:02:45] driver done in 134s -> /rgf/data/longctx/dclm_longdoc_ge16384_train.bin
+[data 13:02:46] verify dclm_longdoc_ge16384_train.bin: tokens 99,976,687 docs 3,512 sha256 058e35d0c8523f0c match True problems []
+[data 13:02:46] run /usr/bin/python3 /rgf/code/rgf_code/tok_files.py driver --root /rgf/data/raw --global-shards 10 --out /rgf/data/longctx/dclm_longdoc_ge16384_val.bin --procs 1 --min-doc-tokens 16384
+[driver] 1 files -> /rgf/data/longctx/dclm_longdoc_ge16384_val.bin
+[driver] DONE 9,299,515 tokens, 352 docs -> /rgf/data/longctx/dclm_longdoc_ge16384_val.bin in 42s
+[data 13:03:27] driver done in 42s -> /rgf/data/longctx/dclm_longdoc_ge16384_val.bin
+[data 13:03:27] verify dclm_longdoc_ge16384_val.bin: tokens 9,299,515 docs 352 sha256 632355631ce21156 match True problems []
+[2026-11-21T13:03:27Z] long-document bins ready
+[fetch 13:03:28] plan: 64 files, 14.62 GB; problems: 0
+[2026-11-21T13:03:28Z] LAST = 46, chosen from the listed file sizes (results/choose_last.json)
+[fetch 13:03:28] plan: 31 files, 6.88 GB; problems: 0
+[fetch 13:03:30] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000019_processed.jsonl.zst 200,459,765 B in 2s
+[fetch 13:03:30] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000017_processed.jsonl.zst 205,422,460 B in 2s
+[fetch 13:03:30] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000022_processed.jsonl.zst 203,268,202 B in 2s
+[fetch 13:03:30] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000016_processed.jsonl.zst 129,288,133 B in 2s
+[fetch 13:03:30] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000021_processed.jsonl.zst 222,492,937 B in 2s
+[fetch 13:03:30] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000018_processed.jsonl.zst 217,774,885 B in 2s
+[fetch 13:03:30] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000023_processed.jsonl.zst 240,200,789 B in 2s
+[fetch 13:03:31] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000020_processed.jsonl.zst 284,930,453 B in 3s
+[fetch 13:03:31] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000025_processed.jsonl.zst 208,704,166 B in 2s
+[fetch 13:03:31] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000026_processed.jsonl.zst 198,653,948 B in 2s
+[fetch 13:03:32] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000028_processed.jsonl.zst 196,020,842 B in 2s
+[fetch 13:03:32] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000024_processed.jsonl.zst 279,859,954 B in 2s
+[fetch 13:03:32] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000031_processed.jsonl.zst 194,498,543 B in 1s
+[fetch 13:03:32] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000027_processed.jsonl.zst 244,714,232 B in 2s
+[fetch 13:03:32] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000029_processed.jsonl.zst 237,136,225 B in 2s
+[fetch 13:03:33] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000030_processed.jsonl.zst 260,477,530 B in 2s
+[fetch 13:03:33] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000033_processed.jsonl.zst 253,523,818 B in 2s
+[fetch 13:03:34] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000037_processed.jsonl.zst 218,856,736 B in 2s
+[fetch 13:03:34] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000036_processed.jsonl.zst 216,910,336 B in 2s
+[fetch 13:03:34] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000032_processed.jsonl.zst 256,610,144 B in 2s
+[fetch 13:03:34] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000035_processed.jsonl.zst 213,285,890 B in 2s
+[fetch 13:03:34] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000034_processed.jsonl.zst 257,220,637 B in 2s
+[fetch 13:03:34] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000038_processed.jsonl.zst 219,986,654 B in 2s
+[fetch 13:03:35] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000039_processed.jsonl.zst 247,431,679 B in 2s
+[fetch 13:03:35] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000040_processed.jsonl.zst 227,769,600 B in 2s
+[fetch 13:03:35] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000041_processed.jsonl.zst 194,855,603 B in 2s
+[fetch 13:03:35] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000045_processed.jsonl.zst 203,094,950 B in 2s
+[fetch 13:03:35] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000042_processed.jsonl.zst 221,322,032 B in 2s
+[fetch 13:03:36] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000044_processed.jsonl.zst 207,199,881 B in 2s
+[fetch 13:03:36] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000046_processed.jsonl.zst 192,500,939 B in 2s
+[fetch 13:03:36] OK global-shard_01_of_10/local-shard_0_of_10/shard_00000043_processed.jsonl.zst 225,852,894 B in 3s
+[fetch 13:03:36] DONE ok=31 fail=0 problems=0
+[data 13:03:36] run /usr/bin/python3 /rgf/code/rgf_code/tok_files.py driver --root /rgf/data/raw --global-shards 1 --out /rgf/data/dclm/dclm_train_g01_000_046.bin --procs 12 --last-file 46
+[driver] 47 files -> /rgf/data/dclm/dclm_train_g01_000_046.bin
+[driver] DONE 5,233,595,894 tokens, 4,300,789 docs -> /rgf/data/dclm/dclm_train_g01_000_046.bin in 212s
+[data 13:07:08] driver done in 212s -> /rgf/data/dclm/dclm_train_g01_000_046.bin
+[data 13:07:38] verify dclm_train_g01_000_046.bin: tokens 5,233,595,894 docs 4,300,789 sha256 cd896bd00b494c29 match None problems []
+[data 13:07:44] dclm_train_g01_000_046.bin: tokens 5,233,595,894 windows 1,277,733 prefix-match True ok True
+[data] extended corpus: 5,233,595,894 tokens, 1,277,733 windows; 2B: ok, 3B: ok, 5B: ok
+[2026-11-21T13:07:46Z] fetch_data done

@@ -1,0 +1,56 @@
+[2026-11-22T23:14:12Z] stage C5b: start; code /rgf/code/rgf_code_c5b; cap 3.5 h; deadline 2026-11-23T05:30:00Z
+[2026-11-22T23:14:13Z] check ok: MoE pin sha256 = SHA256SUMS (9687f679a520ec708719e114cf3309cf27898aba18c805b3bfb0b56321e23842)
+[2026-11-22T23:14:14Z] check ok: NESTOR pin sha256 = SHA256SUMS (3d934eea4c78676a85722d93ee99d9a9fdc72fbff5c6741326df4a1f559c8ebd)
+[2026-11-22T23:14:14Z] check ok: outputs -> /rgf/outputs_c5b
+[2026-11-22T23:14:14Z] check ok: logs -> /rgf/results/logs/stageC5b
+[2026-11-22T23:14:14Z] check ok: no results link in the copy
+[2026-11-22T23:14:14Z] check ok: no run root yet under /rgf/outputs_c5b
+[2026-11-22T23:14:14Z] check ok: stage-C5b result files are new
+[2026-11-22T23:14:14Z] check ok: code copy matches CODE_SHA256SUMS
+[2026-11-22T23:14:14Z] check ok: NESTOR_PROJECT_ROOT is the copy
+[2026-11-22T23:14:14Z] check ok: PYTHONPATH has no entry in the original tree
+W1122 23:14:16.692000 33045 torch/_inductor/heuristics/template/triton.py:197] ROCm origami GEMM selection is not supported on ROCm 10.0+ (detected 10.2); origami disabled.
+[dry] run_continual /rgf/code/rgf_code_c5b/run_continual.py cwd /rgf/code/rgf_code_c5b pin moe_100m -> /rgf/results/export/moe_100m_lt5b_final_slim.pt
+[continual] 2026-11-22 23:14:16 no pinned checkpoint for nestor_100m in /rgf/state/pins_c5b_moe.json
+[continual] 2026-11-22 23:14:16 no pinned checkpoint for dense_100m in /rgf/state/pins_c5b_moe.json
+[dry] 8192 equal_tokens steps 48 rope 500000 root /rgf/outputs_c5b/continual/moe_100m_ext8192_equal_tokens_m4 log /rgf/results/logs/stageC5b/cont_moe_100m_ext8192_equal_tokens_m4.log ok
+[dry] 16384 equal_tokens steps 48 rope 1000000 root /rgf/outputs_c5b/continual/moe_100m_ext16384_equal_tokens_m2 log /rgf/results/logs/stageC5b/cont_moe_100m_ext16384_equal_tokens_m2.log ok
+[dry] driver log /rgf/results/logs/stageC5b/continual_driver.log | results dir /rgf/code/rgf_code_c5b/results
+[dry] OK
+[2026-11-22T23:14:17Z] check ok: run_continual dry check (moe): pins, run roots, logs
+W1122 23:14:19.924000 33053 torch/_inductor/heuristics/template/triton.py:197] ROCm origami GEMM selection is not supported on ROCm 10.0+ (detected 10.2); origami disabled.
+[dry] run_continual /rgf/code/rgf_code_c5b/run_continual.py cwd /rgf/code/rgf_code_c5b pin nestor_100m -> /rgf/results/export/nestor_100m_lt5b_final_slim.pt
+[continual] 2026-11-22 23:14:20 no pinned checkpoint for moe_100m in /rgf/state/pins_c5b_nestor.json
+[continual] 2026-11-22 23:14:20 no pinned checkpoint for dense_100m in /rgf/state/pins_c5b_nestor.json
+[dry] 8192 equal_tokens steps 48 rope 500000 root /rgf/outputs_c5b/continual/nestor_100m_ext8192_equal_tokens_m4 log /rgf/results/logs/stageC5b/cont_nestor_100m_ext8192_equal_tokens_m4.log ok
+[dry] 8192 equal_flops_new steps 52 rope 500000 root /rgf/outputs_c5b/continual/nestor_100m_ext8192_equal_flops_new_m4 log /rgf/results/logs/stageC5b/cont_nestor_100m_ext8192_equal_flops_new_m4.log ok
+[dry] 16384 equal_tokens steps 48 rope 1000000 root /rgf/outputs_c5b/continual/nestor_100m_ext16384_equal_tokens_m2 log /rgf/results/logs/stageC5b/cont_nestor_100m_ext16384_equal_tokens_m2.log ok
+[dry] 16384 equal_flops_new steps 54 rope 1000000 root /rgf/outputs_c5b/continual/nestor_100m_ext16384_equal_flops_new_m2 log /rgf/results/logs/stageC5b/cont_nestor_100m_ext16384_equal_flops_new_m2.log ok
+[dry] driver log /rgf/results/logs/stageC5b/continual_driver.log | results dir /rgf/code/rgf_code_c5b/results
+[dry] OK
+[2026-11-22T23:14:20Z] check ok: run_continual dry check (nestor): pins, run roots, logs
+[2026-11-22T23:14:20Z] stage C5b time cap until 2026-11-23T02:44:20Z
+[2026-11-22T23:14:20Z] stage C5b moe start (time left 12600 s)
+[2026-11-22T23:37:56Z] stage C5b moe finished (exit 0)
+[2026-11-22T23:37:56Z] stage C5b nestor start (time left 11184 s)
+[2026-11-23T01:07:40Z] stage C5b nestor finished (exit 0)
+[stageC5b] C|moe_100m|8192|equal_tokens: ce=3.398712 steps=48 r_S=1.0000 ckpt=/rgf/code/rgf_code_c5b/outputs/continual/moe_100m_ext8192_equal_tokens_m4/moe_100m_ext8192_equal_tokens/20261122_231426__moe_100m_ext8192_equal_tokens_train/checkpoints/model_final.pt
+[stageC5b] C|moe_100m|16384|equal_tokens: ce=3.405890 steps=48 r_S=1.0000 ckpt=/rgf/code/rgf_code_c5b/outputs/continual/moe_100m_ext16384_equal_tokens_m2/moe_100m_ext16384_equal_tokens/20261122_232322__moe_100m_ext16384_equal_tokens_train/checkpoints/model_final.pt
+[stageC5b] chunked C|moe_100m|8192|equal_tokens: ce=3.398712
+[stageC5b] chunked C|moe_100m|16384|equal_tokens: ce=3.405890
+[stageC5b] C|nestor_100m|8192|equal_tokens: ce=3.376459 steps=48 r_S=1.0000 ckpt=/rgf/code/rgf_code_c5b/outputs/continual/nestor_100m_ext8192_equal_tokens_m4/nestor_100m_ext8192_equal_tokens/20261122_233802__nestor_100m_ext8192_equal_tokens_train/checkpoints/model_final.pt
+[stageC5b] C|nestor_100m|8192|equal_flops_new: ce=3.374285 steps=52 r_S=0.9402 ckpt=/rgf/code/rgf_code_c5b/outputs/continual/nestor_100m_ext8192_equal_flops_new_m4/nestor_100m_ext8192_equal_flops_new/20261122_235523__nestor_100m_ext8192_equal_flops_new_train/checkpoints/model_final.pt
+[stageC5b] C|nestor_100m|16384|equal_tokens: ce=3.385955 steps=48 r_S=1.0000 ckpt=/rgf/code/rgf_code_c5b/outputs/continual/nestor_100m_ext16384_equal_tokens_m2/nestor_100m_ext16384_equal_tokens/20261123_001340__nestor_100m_ext16384_equal_tokens_train/checkpoints/model_final.pt
+[stageC5b] C|nestor_100m|16384|equal_flops_new: ce=3.381503 steps=54 r_S=0.8952 ckpt=/rgf/code/rgf_code_c5b/outputs/continual/nestor_100m_ext16384_equal_flops_new_m2/nestor_100m_ext16384_equal_flops_new/20261123_003518__nestor_100m_ext16384_equal_flops_new_train/checkpoints/model_final.pt
+[stageC5b] chunked C|nestor_100m|8192|equal_tokens: ce=3.376459
+[stageC5b] chunked C|nestor_100m|8192|equal_flops_new: ce=3.374285
+[stageC5b] chunked C|nestor_100m|16384|equal_tokens: ce=3.385955
+[stageC5b] chunked C|nestor_100m|16384|equal_flops_new: ce=3.381503
+[stageC5b] missing: none
+[2026-11-23T01:07:47Z] export ok moe_100m_ext8192_equal_tokens_m4 -> moe_100m_lt5b_ext8192_equal_tokens_m4_final_slim.pt 1493629865 B
+[2026-11-23T01:07:54Z] export ok moe_100m_ext16384_equal_tokens_m2 -> moe_100m_lt5b_ext16384_equal_tokens_m2_final_slim.pt 1493630076 B
+[2026-11-23T01:08:01Z] export ok nestor_100m_ext8192_equal_tokens_m4 -> nestor_100m_lt5b_ext8192_equal_tokens_m4_final_slim.pt 1510364952 B
+[2026-11-23T01:08:08Z] export ok nestor_100m_ext8192_equal_flops_new_m4 -> nestor_100m_lt5b_ext8192_equal_flops_new_m4_final_slim.pt 1510367547 B
+[2026-11-23T01:08:15Z] export ok nestor_100m_ext16384_equal_tokens_m2 -> nestor_100m_lt5b_ext16384_equal_tokens_m2_final_slim.pt 1510365817 B
+[2026-11-23T01:08:22Z] export ok nestor_100m_ext16384_equal_flops_new_m2 -> nestor_100m_lt5b_ext16384_equal_flops_new_m2_final_slim.pt 1510368412 B
+[2026-11-23T01:08:22Z] stage C5b: done

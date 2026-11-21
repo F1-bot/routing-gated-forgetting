@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "experiment": "nestor_100m",
+  "checkpoint": {
+   "path": "mi300x\\results\\export\\nestor_100m_lt5b_final_slim.pt",
+   "size": 1510336192,
+   "head_sha256": "b58d56dadb6d0401756f6e9ef969b136438c78f5a3e5a5018444a133018b7365"
+  },
+  "base": null,
+  "step": 19080,
+  "precision": "fp32",
+  "device": "cuda",
+  "created": "2026-11-23T07:48:10"
+ },
+ "results": {
+  "ckpt|dclm09": {
+   "ce": 3.358940018553495,
+   "windows": 500,
+   "seconds": 211.4,
+   "file": "stageB_windows\\nestor_100m\\base\\ckpt__dclm09.npz"
+  },
+  "ckpt|pg19": {
+   "ce": 3.4230858506944446,
+   "windows": 500,
+   "seconds": 210.6,
+   "file": "stageB_windows\\nestor_100m\\base\\ckpt__pg19.npz"
+  },
+  "ckpt|owm": {
+   "ce": 3.222038185978518,
+   "windows": 500,
+   "seconds": 210.5,
+   "file": "stageB_windows\\nestor_100m\\base\\ckpt__owm.npz"
+  },
+  "ckpt|algstack": {
+   "ce": 3.699416382104224,
+   "windows": 500,
+   "seconds": 208.9,
+   "file": "stageB_windows\\nestor_100m\\base\\ckpt__algstack.npz"
+  },
+  "ckpt|fw2de": {
+   "ce": 5.507676319253663,
+   "windows": 500,
+   "seconds": 208.9,
+   "file": "stageB_windows\\nestor_100m\\base\\ckpt__fw2de.npz"
+  }
+ }
+}

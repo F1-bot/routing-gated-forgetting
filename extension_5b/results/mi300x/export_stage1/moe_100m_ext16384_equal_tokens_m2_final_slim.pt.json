@@ -1,0 +1,29 @@
+{
+ "src": "/rgf/code/rgf_code/outputs/continual/moe_100m_ext16384_equal_tokens_m2/moe_100m_ext16384_equal_tokens/20261121_150901__moe_100m_ext16384_equal_tokens_train/checkpoints/model_final.pt",
+ "src_bytes": 3370939837,
+ "src_sha256": "12d2085083d9bea1b93d0b97c5f76de54c1361c5384d1decb6aab2ea0cd43797",
+ "src_keys": [
+  "epoch",
+  "git_sha",
+  "model",
+  "optimizer",
+  "scheduler",
+  "step"
+ ],
+ "dst": "/rgf/results/export_stage1/moe_100m_ext16384_equal_tokens_m2_final_slim.pt",
+ "dst_bytes": 1493627421,
+ "dst_sha256": "1d8b72aeb96f5586476ac82bce94c78e83f35a73f0ab462e2a2c20ea59428352",
+ "step": 48,
+ "epoch": 1,
+ "git_sha": null,
+ "tensors": 205,
+ "params": 373387681,
+ "dtypes": [
+  "torch.float32"
+ ],
+ "mismatched": [],
+ "n_mismatched": 0,
+ "extra_keys": [],
+ "identical": true,
+ "seconds": 6.0
+}

@@ -1,0 +1,2610 @@
+{
+ "format": "bounds_check/1",
+ "paper_version": "1.7.2",
+ "rule": "A printed bound must hold against its source value. An upper bound (at most, within, up to, below, less than, <) is at least the largest value it bounds, strictly greater for strict forms; a lower bound (at least, above, exceeds, >) is at most the smallest value, strictly less for strict forms. A maximum rounded down is never printed as an upper bound, and a minimum rounded up is never printed as a lower bound.",
+ "scanner": "scripts/bounds_scan.py (word, symbol and number-first forms; prepositions and label digits are classified there and need no entry)",
+ "scope": "main.tex and every file it reaches by \\input, fills/core_fills.tex, ../cover_letter/cover_letter.tex and ../cover_letter/cover_fill.tex",
+ "checked_by": "scripts/check_paper.py, check 9: every phrase to classify has exactly one entry (file, match, ordinal), no entry is stale, and every check of a holds or fixed entry passes in its direction",
+ "verdicts": {
+  "holds": "a bound that holds against its source value",
+  "fixed": "a bound corrected in version 1.7.2 (fixed_from gives the earlier text); it now holds",
+  "exempt": "a registered rule or tolerance, a notation or theorem, a pre-registered prediction, or a frozen toy or pre-registration result that the paper reports as such",
+  "not a bound": "a comparison stated with its values, a preposition, a label or a table convention"
+ },
+ "sources": {
+  "data": "a field of a data/ file, read when the check runs (fields with op max, min or maxabs aggregate several fields; op join_max takes the largest lookup value over the rows that satisfy 'where')",
+  "external": "a value recorded from a file outside the paper root, relative to the project root two levels above it; when that file is present, its SHA-256 must still match",
+  "absdiff": "absolute difference of two sources",
+  "exact": "exact arithmetic",
+  "recorded": "a value read from a frozen document that is not machine-readable"
+ },
+ "counts": {
+  "holds": 31,
+  "fixed": 7,
+  "exempt": 82,
+  "not a bound": 35
+ },
+ "entries": [
+  {
+   "id": "B-000",
+   "file": "sections/01_introduction.tex",
+   "line": 31,
+   "kind": "word",
+   "match": "at most 31",
+   "ordinal": 1,
+   "context": "f the routing tables and of the registered search. With German as a C1 target, the registered generator found at most 31 of the 1,000 required matched pairs at the registered toler",
+   "verdict": "fixed",
+   "category": "measured value",
+   "reason": "Pairs found at the registered tolerance log 1.05: 31 and 20 in base 1, 0 and 0 in base 2; at log 1.10 base 1 found 669 and 643, so the bound holds only at the registered tolerance, which the sentence now names.",
+   "checks": [
+    {
+     "what": "largest number of German pairs at the registered tolerance",
+     "direction": "upper",
+     "strict": false,
+     "bound": 31,
+     "source": {
+      "type": "data",
+      "file": "data/gate_record_G0.json",
+      "fields": [
+       "gates.G0-1.cells[\"moe_b1|german|code\"].tried[0].per_f[\"0.500000\"].n_pairs",
+       "gates.G0-1.cells[\"moe_b1|german|pycode\"].tried[0].per_f[\"0.500000\"].n_pairs",
+       "gates.G0-1.cells[\"moe_b2|german|code\"].tried[0].per_f[\"0.500000\"].n_pairs",
+       "gates.G0-1.cells[\"moe_b2|german|pycode\"].tried[0].per_f[\"0.500000\"].n_pairs"
+      ],
+      "op": "max"
+     },
+     "phrase": "at the registered tolerance in either MoE base"
+    }
+   ],
+   "fixed_from": {
+    "text": "found at most 31 of the 1,000 required matched pairs in either MoE base",
+    "issue": "the bound holds only at the registered tolerance",
+    "version": "1.7.1"
+   }
+  },
+  {
+   "id": "B-001",
+   "file": "sections/01_introduction.tex",
+   "line": 43,
+   "kind": "word",
+   "match": "above all three",
+   "ordinal": 1,
+   "context": "f the token budget: in our runs both MoE bases end below the dense model on held-out DCLM, and \\nestor{} ends above all three. After domain adaptation from these bases, at unmatched bas",
+   "verdict": "not a bound",
+   "category": "comparison stated with its values",
+   "reason": "ordering of the final held-out losses, stated with their values in Section 5"
+  },
+  {
+   "id": "B-002",
+   "file": "sections/01_introduction.tex",
+   "line": 44,
+   "kind": "word",
+   "match": "more than the MoE model on three",
+   "ordinal": 1,
+   "context": "\\nestor{} ends above all three. After domain adaptation from these bases, at unmatched base loss, it forgets more than the MoE model on three of four corpora, and with its released implementation its c",
+   "verdict": "not a bound",
+   "category": "comparison stated with its values",
+   "reason": "number of corpora on which NESTOR forgets more than MoE (0.5B-token bases); per-corpus values in Section 5"
+  },
+  {
+   "id": "B-003",
+   "file": "sections/01_introduction.tex",
+   "line": 45,
+   "kind": "word",
+   "match": "more than the MoE model on all four",
+   "ordinal": 1,
+   "context": "reprint reports, and keeps that lead after context extension, yet after the same domain adaptation it forgets more than the MoE model on all four corpora. Both comparisons rest on one seed per architecture",
+   "verdict": "not a bound",
+   "category": "comparison stated with its values",
+   "reason": "same after context extension (all four corpora); values in Section 5"
+  },
+  {
+   "id": "B-004",
+   "file": "sections/01_introduction.tex",
+   "line": 58,
+   "kind": "word",
+   "match": "within 5\\%",
+   "ordinal": 1,
+   "context": "ke 6 of the 12 experts of the lower and the upper pool in every layer, matched on books and DCLM routing mass within 5\\% ($\\log1.05$). Each subset is adapted alone on books, and it",
+   "verdict": "exempt",
+   "category": "registered tolerance",
+   "reason": "registered matching tolerance (5%, log 1.05)"
+  },
+  {
+   "id": "B-005",
+   "file": "sections/01_introduction.tex",
+   "line": 59,
+   "kind": "word",
+   "match": "within 5\\%",
+   "ordinal": 2,
+   "context": "perts with the lowest and the highest German routing mass in every layer and are matched on DCLM routing mass within 5\\%; each is adapted on German twice, with SGD, under which exp",
+   "verdict": "exempt",
+   "category": "registered tolerance",
+   "reason": "registered matching tolerance (5%, log 1.05)"
+  },
+  {
+   "id": "B-006",
+   "file": "sections/02_related.tex",
+   "line": 7,
+   "kind": "word",
+   "match": "within a column 0.28",
+   "ordinal": 1,
+   "context": "le~9]{chu2026nested}, the column choice carries 0.05 of 2.32 bits of corpus information and the expert choice within a column 0.28 bits. Counter-evidence to a routing-only account comes from",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "'within a column' locates the expert choice"
+  },
+  {
+   "id": "B-007",
+   "file": "sections/03_account.tex",
+   "line": 94,
+   "kind": "word",
+   "match": "within $\\tau=\\log1.05$",
+   "ordinal": 1,
+   "context": "raws $k$ experts from each pool, and accepts the pair only if the target and DCLM masses of $A$ and $B$ agree within $\\tau=\\log1.05$. Choosing pools by $z$ drags the matched masses of $A$ and",
+   "verdict": "exempt",
+   "category": "registered tolerance",
+   "reason": "definition of the registered tolerance tau = log 1.05"
+  },
+  {
+   "id": "B-008",
+   "file": "sections/03_account.tex",
+   "line": 107,
+   "kind": "word",
+   "match": "within $\\log1.05$",
+   "ordinal": 1,
+   "context": "ir of pool subsets is matched within $\\tau$ (theorem), and $\\tauLP=0$ exactly when $\\xiLP\\le1$. Pairs matched within $\\log1.05$ occur up to $\\xiLP\\approx1.04$ (toy evidence) and on MoE ba",
+   "verdict": "exempt",
+   "category": "registered tolerance",
+   "reason": "the registered tolerance"
+  },
+  {
+   "id": "B-009",
+   "file": "sections/03_account.tex",
+   "line": 107,
+   "kind": "word",
+   "match": "up to $\\xiLP\\approx1.04$",
+   "ordinal": 1,
+   "context": "tched within $\\tau$ (theorem), and $\\tauLP=0$ exactly when $\\xiLP\\le1$. Pairs matched within $\\log1.05$ occur up to $\\xiLP\\approx1.04$ (toy evidence) and on MoE base~2 German ($\\xiLP=1.010$). Fo",
+   "verdict": "exempt",
+   "category": "frozen toy result",
+   "reason": "toy evidence of the account (matched pairs up to xi about 1.04)"
+  },
+  {
+   "id": "B-010",
+   "file": "sections/03_account.tex",
+   "line": 113,
+   "kind": "word",
+   "match": "within strata, and let $R^2",
+   "ordinal": 1,
+   "context": "an entanglement form. On the pool experts, let $\\pi=\\pm1$ mark the pool, centre $\\pi$ and the matched weights within strata, and let $R^2_\\pi$ be the fraction of the variance of $\\pi$ explained by",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "'within strata'"
+  },
+  {
+   "id": "B-011",
+   "file": "sections/03_account.tex",
+   "line": 141,
+   "kind": "word",
+   "match": "at most 0.012",
+   "ordinal": 1,
+   "context": ". In a toy with imposed forgetting models and Gumbel-weighted (two-sided) proposals, the fitted intercept was at most 0.012 and the cubic coefficient at most 0.009 in absolute value i",
+   "verdict": "exempt",
+   "category": "frozen toy result",
+   "reason": "toy calibration of the account (fitted intercept)"
+  },
+  {
+   "id": "B-012",
+   "file": "sections/03_account.tex",
+   "line": 141,
+   "kind": "word",
+   "match": "at most 0.009",
+   "ordinal": 1,
+   "context": "s and Gumbel-weighted (two-sided) proposals, the fitted intercept was at most 0.012 and the cubic coefficient at most 0.009 in absolute value in every world; for the registered design",
+   "verdict": "exempt",
+   "category": "frozen toy result",
+   "reason": "toy calibration of the account (cubic coefficient)"
+  },
+  {
+   "id": "B-013",
+   "file": "sections/03_account.tex",
+   "line": 141,
+   "kind": "word",
+   "match": "up to 0.095",
+   "ordinal": 1,
+   "context": "at most 0.009 in absolute value in every world; for the registered design, the same kind of toy gives $|b_3|$ up to 0.095 in stress worlds on a real MoE table. The statements of thi",
+   "verdict": "exempt",
+   "category": "frozen toy result",
+   "reason": "toy calibration of the account (|b3| in stress worlds)"
+  },
+  {
+   "id": "B-014",
+   "file": "sections/03_account.tex",
+   "line": 13,
+   "kind": "symbol",
+   "match": ">0",
+   "ordinal": 1,
+   "context": "moment $w_c(m)=\\E_c[g_m^2]$, the mean gate $\\mu_c(m)=\\E_c[g_m]$ and the selection frequency $\\pi_c(m)=P_c(g_m>0)$. The routing overlap of a subset $S$ is $\\RO_c(S)=\\sum_{m",
+   "verdict": "exempt",
+   "category": "notation or theorem",
+   "reason": "definition of the selection frequency (g_m > 0)"
+  },
+  {
+   "id": "B-015",
+   "file": "sections/03_account.tex",
+   "line": 61,
+   "kind": "symbol",
+   "match": "<0.25",
+   "ordinal": 1,
+   "context": "ealized displacement in a toy with labels sampled from the model. The analysis names five ways in which $\\beta<0.25$ can arise although routing gates forgetting: first-order t",
+   "verdict": "exempt",
+   "category": "notation or theorem",
+   "reason": "the registered margin as a symbol (beta < 0.25)"
+  },
+  {
+   "id": "B-016",
+   "file": "sections/03_account.tex",
+   "line": 104,
+   "kind": "symbol",
+   "match": ">1",
+   "ordinal": 1,
+   "context": "cal{K}\\}, \\label{eq:load} \\end{equation} one linear program with $2Ln_p+1$ variables for $L$ strata. If $\\xiLP>1$, no pair of subsets drawn from the pools matches the targe",
+   "verdict": "exempt",
+   "category": "notation or theorem",
+   "reason": "theorem: no exact match if xi_LP > 1"
+  },
+  {
+   "id": "B-017",
+   "file": "sections/03_account.tex",
+   "line": 108,
+   "kind": "symbol",
+   "match": "<1",
+   "ordinal": 1,
+   "context": "$\\log1.05$ occur up to $\\xiLP\\approx1.04$ (toy evidence) and on MoE base~2 German ($\\xiLP=1.010$). For $\\xiLP<1$ fractional exact matches exist; in every table we checked,",
+   "verdict": "exempt",
+   "category": "notation or theorem",
+   "reason": "theorem: fractional exact matches if xi_LP < 1"
+  },
+  {
+   "id": "B-018",
+   "file": "sections/03_account.tex",
+   "line": 110,
+   "kind": "symbol",
+   "match": ">1",
+   "ordinal": 2,
+   "context": "P$ (toy evidence). On 400 synthetic routing tables (1,200 runs of the registered generator), cells with $\\xiLP>1$ passed the generator's feasibility check in 1 of 425 cases",
+   "verdict": "exempt",
+   "category": "frozen toy result",
+   "reason": "count on the toy tables (1 of 425 feasibility passes with xi_LP > 1 in 1,200 generator runs)"
+  },
+  {
+   "id": "B-019",
+   "file": "sections/04_design.tex",
+   "line": 23,
+   "kind": "word",
+   "match": "over 8",
+   "ordinal": 1,
+   "context": "ads (5, 4, 3, 3, 3, 2 and 2 heads per column by block) over the tokens routed to it and its own frozen router over 8 private experts (top-2 in block~1, top-1 later), 8 shared e",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "'over 8 private experts'"
+  },
+  {
+   "id": "B-020",
+   "file": "sections/04_design.tex",
+   "line": 79,
+   "kind": "word",
+   "match": "below 0.25",
+   "ordinal": 1,
+   "context": "s not replicated across bases. C1 is refuted if the upper 95\\% bounds of $\\bhat$, $\\bpin$ and $\\bsym$ all lie below 0.25 and no base is margin-limited, and the label is then refine",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered refutation rule of C1"
+  },
+  {
+   "id": "B-021",
+   "file": "sections/04_design.tex",
+   "line": 81,
+   "kind": "word",
+   "match": "above about 0.25",
+   "ordinal": 1,
+   "context": "lagged in advance as underpowered), with $\\bhat$ and its interval. A confirmation means an elasticity clearly above about 0.25, because in the registered simulation the rejection rate at",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "reading of the registered margin 0.25"
+  },
+  {
+   "id": "B-022",
+   "file": "sections/04_design.tex",
+   "line": 83,
+   "kind": "word",
+   "match": "exceeds 0.2",
+   "ordinal": 1,
+   "context": "o of interim to final crossover lies outside $[0.67,1.5]$ or is undefined, or if the median first-order share exceeds 0.2. Two wording rules are fixed in advance. If C1 is confirmed",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered rule on the median first-order share"
+  },
+  {
+   "id": "B-023",
+   "file": "sections/04_design.tex",
+   "line": 86,
+   "kind": "word",
+   "match": "at least half",
+   "ordinal": 1,
+   "context": "`interference specific to learned updates'' is not used. If the crossover of the weight-decay-only control is at least half the learned one, the result is qualified as substantially d",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered wording rule on the decay-only crossover"
+  },
+  {
+   "id": "B-024",
+   "file": "sections/04_design.tex",
+   "line": 92,
+   "kind": "word",
+   "match": "below 0.25",
+   "ordinal": 2,
+   "context": "ng \\caption{Three-statistic labelling of a C1 outcome whose standard estimate $\\bhat$ has an upper 95\\% bound below 0.25. ``$<0.25$'': upper 95\\% bound below 0.25; ``$\\ge0.5$'': po",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "notation of the registered three-statistic labels"
+  },
+  {
+   "id": "B-025",
+   "file": "sections/04_design.tex",
+   "line": 92,
+   "kind": "word",
+   "match": "below 0.25",
+   "ordinal": 3,
+   "context": "C1 outcome whose standard estimate $\\bhat$ has an upper 95\\% bound below 0.25. ``$<0.25$'': upper 95\\% bound below 0.25; ``$\\ge0.5$'': point estimate at least 0.5 and lower 95\\% b",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "notation of the registered three-statistic labels"
+  },
+  {
+   "id": "B-026",
+   "file": "sections/04_design.tex",
+   "line": 92,
+   "kind": "word",
+   "match": "at least 0.5",
+   "ordinal": 1,
+   "context": "t$ has an upper 95\\% bound below 0.25. ``$<0.25$'': upper 95\\% bound below 0.25; ``$\\ge0.5$'': point estimate at least 0.5 and lower 95\\% bound above 0.25.} \\label{tab:threestat} \\sm",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "notation of the registered three-statistic labels"
+  },
+  {
+   "id": "B-027",
+   "file": "sections/04_design.tex",
+   "line": 92,
+   "kind": "word",
+   "match": "above 0.25",
+   "ordinal": 1,
+   "context": ".25. ``$<0.25$'': upper 95\\% bound below 0.25; ``$\\ge0.5$'': point estimate at least 0.5 and lower 95\\% bound above 0.25.} \\label{tab:threestat} \\small \\begin{tabularx}{\\linewidth}",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "notation of the registered three-statistic labels"
+  },
+  {
+   "id": "B-028",
+   "file": "sections/04_design.tex",
+   "line": 125,
+   "kind": "word",
+   "match": "below 0.25",
+   "ordinal": 4,
+   "context": "the upper 95\\% bound of the elasticity difference $\\Delta e=\\sum_dI2_d\\,\\Delta_{Q,d}/\\sum_d\\Delta_{Q,d}^2$ is below 0.25, and inconclusive otherwise. If at step 8 the mean SGD disp",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered refutation rule of C2"
+  },
+  {
+   "id": "B-029",
+   "file": "sections/04_design.tex",
+   "line": 126,
+   "kind": "word",
+   "match": "less than half",
+   "ordinal": 1,
+   "context": "\\Delta_{Q,d}^2$ is below 0.25, and inconclusive otherwise. If at step 8 the mean SGD displacement contrast is less than half of the target-usage contrast in mean-gate units, the manipu",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered manipulation check of C2"
+  },
+  {
+   "id": "B-030",
+   "file": "sections/04_design.tex",
+   "line": 131,
+   "kind": "word",
+   "match": "more than 25\\%",
+   "ordinal": 1,
+   "context": "a divergent run is dropped and counted, not replaced, because every registered draw is already in use, and if more than 25\\% of a block's runs diverge, its confirmatory test is inconcl",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered divergence rule (more than 25% of runs)"
+  },
+  {
+   "id": "B-031",
+   "file": "sections/04_design.tex",
+   "line": 132,
+   "kind": "word",
+   "match": "more than 0.5",
+   "ordinal": 1,
+   "context": "step or if the exponential moving average of its training loss, with weight 0.1, exceeds the step-1 value by more than 0.5 nats at an executed step after the 10-step warm-up. The Mu",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered divergence rule E1 (0.5 nats)"
+  },
+  {
+   "id": "B-032",
+   "file": "sections/04_design.tex",
+   "line": 159,
+   "kind": "word",
+   "match": "at most 0.006",
+   "ordinal": 1,
+   "context": "tory \\nestor{} books block (Appendix~\\ref{app:gates}). In simulation the rejection rate of C1 at $\\beta=0$ is at most 0.006 in every scenario, and C2 has power 1.000 at $\\sstar=8$ (Ap",
+   "verdict": "exempt",
+   "category": "frozen pre-registration result",
+   "reason": "simulation result of the frozen pre-registration (rejection rate at most 0.006)"
+  },
+  {
+   "id": "B-033",
+   "file": "sections/04_design.tex",
+   "line": 72,
+   "kind": "symbol",
+   "match": "<3",
+   "ordinal": 1,
+   "context": "Equation~\\eqref{eq:law}), and $J_d=I_d-\\beta_{0,b}P_d$. If any forgetting value of the test is unresolved ($F<3$ SE), every draw uses the registered normalized-difference",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered rule (F < 3 SE is unresolved)"
+  },
+  {
+   "id": "B-034",
+   "file": "sections/04_design.tex",
+   "line": 78,
+   "kind": "symbol",
+   "match": ">0",
+   "ordinal": 1,
+   "context": "ver all $2^D$ sign vectors, with the bases pooled. C1 is confirmed if the Holm-adjusted $p\\le0.05$ and mean $J>0$ in each base; if one base has mean $J\\le0$, the result is",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered confirmation rule of C1 (mean J > 0)"
+  },
+  {
+   "id": "B-035",
+   "file": "sections/04_design.tex",
+   "line": 92,
+   "kind": "symbol",
+   "match": "<0.25",
+   "ordinal": 1,
+   "context": "ee-statistic labelling of a C1 outcome whose standard estimate $\\bhat$ has an upper 95\\% bound below 0.25. ``$<0.25$'': upper 95\\% bound below 0.25; ``$\\ge0.5$'': point estima",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "notation of the registered three-statistic labels"
+  },
+  {
+   "id": "B-036",
+   "file": "sections/04_design.tex",
+   "line": 100,
+   "kind": "symbol",
+   "match": "<0.25",
+   "ordinal": 2,
+   "context": "al includes 1, or $\\ge0.5$ & $\\ge0.5$ & first-order (transfer) regime; second-order law holds; not refuted\\\\ $<0.25$ & $\\ge0.5$ & learned-update law refuted; routing localizat",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "notation of the registered three-statistic labels"
+  },
+  {
+   "id": "B-037",
+   "file": "sections/04_design.tex",
+   "line": 101,
+   "kind": "symbol",
+   "match": "<0.25",
+   "ordinal": 3,
+   "context": "order law holds; not refuted\\\\ $<0.25$ & $\\ge0.5$ & learned-update law refuted; routing localization holds\\\\ $<0.25$ & $<0.25$ & refuted: routing mass does not localize forget",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "notation of the registered three-statistic labels"
+  },
+  {
+   "id": "B-038",
+   "file": "sections/04_design.tex",
+   "line": 101,
+   "kind": "symbol",
+   "match": "<0.25",
+   "ordinal": 4,
+   "context": "holds; not refuted\\\\ $<0.25$ & $\\ge0.5$ & learned-update law refuted; routing localization holds\\\\ $<0.25$ & $<0.25$ & refuted: routing mass does not localize forgetting\\\\ oth",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "notation of the registered three-statistic labels"
+  },
+  {
+   "id": "B-039",
+   "file": "sections/04_design.tex",
+   "line": 125,
+   "kind": "symbol",
+   "match": ">0",
+   "ordinal": 2,
+   "context": "is on the step-24 state and is not the statistic. C2 is confirmed if the Holm-adjusted $p\\le0.05$ and mean $J2>0$ in each base, refuted if the upper 95\\% bound of the elast",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered confirmation rule of C2 (mean J2 > 0)"
+  },
+  {
+   "id": "B-040",
+   "file": "sections/04_design.tex",
+   "line": 149,
+   "kind": "symbol",
+   "match": "<1",
+   "ordinal": 1,
+   "context": "ase~3 with $n_d=3$ (6 runs) and its own margin from the probes at $\\theta_0$, whose three draws cannot give $p<1/8$ and receive a consistency label, and the audit measures",
+   "verdict": "holds",
+   "category": "exact arithmetic",
+   "reason": "three draws give a smallest one-sided sign-flip p of 1/8, so p < 1/8 is impossible",
+   "checks": [
+    {
+     "what": "smallest p with three draws",
+     "direction": "lower",
+     "strict": false,
+     "bound": 0.125,
+     "source": {
+      "type": "exact",
+      "value": 0.125,
+      "how": "2^-3"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-041",
+   "file": "sections/06_results.tex",
+   "line": 22,
+   "kind": "word",
+   "match": "below the operating threshold of 0.67",
+   "ordinal": 1,
+   "context": "e registered generator (Figure~\\ref{fig:entanglement}). At $f=1/2$ the books cells had loads of 0.48 to 0.63, below the operating threshold of 0.67, and the German cells of the MoE bases loads of 0.96 to 1.0",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "largest books load at f = 1/2 in the MoE bases is 0.627",
+   "checks": [
+    {
+     "what": "largest books load at f=1/2, MoE bases",
+     "direction": "upper",
+     "strict": true,
+     "bound": 0.67,
+     "source": {
+      "type": "data",
+      "file": "data/entanglement_results.json",
+      "fields": [
+       "cells[\"moe_b1|c1|books|code|f=0.500\"].point.xi_LP",
+       "cells[\"moe_b1|c1|books|pycode|f=0.500\"].point.xi_LP",
+       "cells[\"moe_b2|c1|books|code|f=0.500\"].point.xi_LP",
+       "cells[\"moe_b2|c1|books|pycode|f=0.500\"].point.xi_LP"
+      ],
+      "op": "max"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-042",
+   "file": "sections/06_results.tex",
+   "line": 35,
+   "kind": "word",
+   "match": "within $\\log1.05$",
+   "ordinal": 1,
+   "context": "orrect. Matched German pairs exist: inside the registered pools an exact integer program finds pairs matched within $\\log1.05$ at $f=1/2$ for every target, code stream and base, so Germa",
+   "verdict": "exempt",
+   "category": "registered tolerance",
+   "reason": "the registered tolerance"
+  },
+  {
+   "id": "B-043",
+   "file": "sections/06_results.tex",
+   "line": 112,
+   "kind": "word",
+   "match": "exceeded them in each draw, by 0.303",
+   "ordinal": 1,
+   "context": "he raw learned updates, so the random directions gave 0.777 of the symmetrized crossover. The learned updates exceeded them in each draw, by 0.303 [0.254, 0.353] on average (95\\% $t$ interval), and the rand",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "smallest per-draw excess 0.053 (base 1, draw 3); positive in 20 of 20 draws",
+   "checks": [
+    {
+     "what": "smallest per-draw excess of the learned updates over norm-matched random directions",
+     "direction": "lower",
+     "strict": true,
+     "bound": 0,
+     "source": {
+      "type": "data",
+      "file": "data/exploratory_values.json",
+      "field": "randdir_20.per_draw_excess_sym.min"
+     }
+    },
+    {
+     "what": "draws with a positive excess",
+     "direction": "equal",
+     "strict": false,
+     "bound": 20,
+     "source": {
+      "type": "data",
+      "file": "data/exploratory_values.json",
+      "field": "randdir_20.per_draw_excess_sym.n_positive"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-044",
+   "file": "sections/06_results.tex",
+   "line": 112,
+   "kind": "word",
+   "match": "above 1",
+   "ordinal": 1,
+   "context": "on ($\\brand\\approx1$ for antithetic pairs; Appendix~\\ref{app:prereg}); in base~1 alone the interval lies just above 1 (Appendix~\\ref{app:exploratory}). \\subsection{C2: optimize",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "random-direction elasticity: base 1 [1.024, 1.165] lies above 1, base 2 [0.933, 1.050] contains 1",
+   "checks": [
+    {
+     "what": "lower end, base 1",
+     "direction": "lower",
+     "strict": true,
+     "bound": 1,
+     "source": {
+      "type": "data",
+      "file": "data/exploratory_values.json",
+      "field": "randdir_20.beta_rand.per_base.moe_b1.lo"
+     }
+    },
+    {
+     "what": "lower end, base 2 (base 1 alone)",
+     "direction": "upper",
+     "strict": false,
+     "bound": 1,
+     "source": {
+      "type": "data",
+      "file": "data/exploratory_values.json",
+      "field": "randdir_20.beta_rand.per_base.moe_b2.lo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-045",
+   "file": "sections/05_reproduction.tex",
+   "line": 17,
+   "kind": "word",
+   "match": "below the dense model on val09,",
+   "ordinal": 1,
+   "context": "ref{tab:stageA} gives the held-out losses. Both MoE bases end below the dense model: MoE base~1 is 0.147 nats below the dense model on val09, against 0.192 nats at 5B tokens in the preprint. At 0.5B to",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "the digit belongs to val09; the difference is stated (0.147 nats)"
+  },
+  {
+   "id": "B-046",
+   "file": "sections/05_reproduction.tex",
+   "line": 18,
+   "kind": "word",
+   "match": "lower than that of the MoE model and 0.222",
+   "ordinal": 1,
+   "context": "~2 and 0.009 nats higher than that of the dense model; at 5B tokens, the preprint reports its loss 0.030 nats lower than that of the MoE model and 0.222 nats lower than that of the dense model. The val10 differen",
+   "verdict": "not a bound",
+   "category": "comparison stated with its values",
+   "reason": "signed differences of the preprint stated with their values"
+  },
+  {
+   "id": "B-047",
+   "file": "sections/05_reproduction.tex",
+   "line": 45,
+   "kind": "word",
+   "match": "Within one",
+   "ordinal": 1,
+   "context": "07--0.09B tokens) our rate is near its peak, while the 5B run is still warming up, at 0.17--0.22 of its peak. Within one run, tokens and learning rate change together, so a last-ha",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "'Within one run'"
+  },
+  {
+   "id": "B-048",
+   "file": "sections/05_reproduction.tex",
+   "line": 60,
+   "kind": "word",
+   "match": "more than the MoE model, by 0.0079",
+   "ordinal": 1,
+   "context": "a 1B dense model adapted for 0.5B tokens at 32k context, the dense model forgets 21\\% more. \\nestor{} forgot more than the MoE model, by 0.0079 nats $[0.0069,0.0089]$ or 7.4\\%, whereas in the preprint it",
+   "verdict": "not a bound",
+   "category": "comparison stated with its values",
+   "reason": "difference stated with its interval"
+  },
+  {
+   "id": "B-049",
+   "file": "sections/05_reproduction.tex",
+   "line": 70,
+   "kind": "word",
+   "match": "below MoE only on mathematics, at $-11.7\\%$",
+   "ordinal": 1,
+   "context": "model forgets $+46.4\\%$ $[45.2,47.7]$ and \\nestor{} $+7.4\\%$ $[6.4,8.3]$ relative to MoE, and \\nestor{} lies below MoE only on mathematics, at $-11.7\\%$ $[-14.8,-8.7]$. The lower facet shows the means of the prep",
+   "verdict": "not a bound",
+   "category": "comparison stated with its values",
+   "reason": "signed difference stated with its interval"
+  },
+  {
+   "id": "B-050",
+   "file": "sections/05_reproduction.tex",
+   "line": 80,
+   "kind": "word",
+   "match": "below the dense model at $S=8{,}192$",
+   "ordinal": 1,
+   "context": "ropies compare the architectures at one length and not one length with the other. The MoE model is 0.136 nats below the dense model at $S=8{,}192$ and 0.129 nats below it at $S=16{,}384$. At $S=16{,}384$ th",
+   "verdict": "not a bound",
+   "category": "comparison stated with its values",
+   "reason": "signed difference stated with its value"
+  },
+  {
+   "id": "B-051",
+   "file": "sections/05_reproduction.tex",
+   "line": 80,
+   "kind": "word",
+   "match": "below it at $S=16{,}384$",
+   "ordinal": 1,
+   "context": "ot one length with the other. The MoE model is 0.136 nats below the dense model at $S=8{,}192$ and 0.129 nats below it at $S=16{,}384$. At $S=16{,}384$ the output head is applied in chunks of 1,",
+   "verdict": "not a bound",
+   "category": "comparison stated with its values",
+   "reason": "signed difference stated with its value"
+  },
+  {
+   "id": "B-052",
+   "file": "sections/05_reproduction.tex",
+   "line": 81,
+   "kind": "word",
+   "match": "within $2.4\\times10^{-8}$",
+   "ordinal": 1,
+   "context": "evaluator does not complete at this length; at $S=8{,}192$ the chunked evaluator reproduces the unchunked one within $2.4\\times10^{-8}$ nats for the dense model and $1.3\\times10^{-8}$ for the MoE",
+   "verdict": "fixed",
+   "category": "measured value",
+   "reason": "chunked minus unchunked evaluator at S = 8,192: dense 2.35e-8 (the bound 2.4e-8 holds), MoE 1.237e-8 (now 1.3e-8)",
+   "checks": [
+    {
+     "what": "dense model",
+     "direction": "upper",
+     "strict": false,
+     "bound": 2.4e-08,
+     "source": {
+      "type": "absdiff",
+      "a": {
+       "type": "data",
+       "file": "data/stageC_results.json",
+       "field": "rows[0].ce_chunked_eval"
+      },
+      "b": {
+       "type": "external",
+       "path": "results/continual.jsonl",
+       "sha256": "00e81106f62849562bc31d836d451ba7be3031bff37d7133020cf280762e17b2",
+       "value": 4.7707588859914845,
+       "how": "line C|dense_100m|8192|equal_tokens, field ce (unchunked evaluator)"
+      }
+     }
+    },
+    {
+     "what": "MoE model",
+     "direction": "upper",
+     "strict": false,
+     "bound": 1.3e-08,
+     "source": {
+      "type": "absdiff",
+      "a": {
+       "type": "data",
+       "file": "data/stageC_results.json",
+       "field": "rows[2].ce_chunked_eval"
+      },
+      "b": {
+       "type": "external",
+       "path": "results/continual.jsonl",
+       "sha256": "00e81106f62849562bc31d836d451ba7be3031bff37d7133020cf280762e17b2",
+       "value": 4.634778981647158,
+       "how": "line C|moe_100m|8192|equal_tokens, field ce (unchunked evaluator)"
+      }
+     },
+     "phrase": "$1.3\\times10^{-8}$ for the MoE"
+    }
+   ],
+   "fixed_from": {
+    "text": "$1.2\\times10^{-8}$ for the MoE model",
+    "printed": 1.2e-08,
+    "issue": "maximum rounded down",
+    "version": "1.7.1"
+   }
+  },
+  {
+   "id": "B-053",
+   "file": "tables/stageC.tex",
+   "line": 4,
+   "kind": "word",
+   "match": "within $2.4\\times10^{-8}$",
+   "ordinal": 1,
+   "context": "lues come from the chunked-head copy of the evaluator, which reproduces the original evaluator at $S=8{,}192$ within $2.4\\times10^{-8}$ nats. \\nestor{}: every extension run ran out of memory on t",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "the caption bound covers both models (2.35e-8 and 1.24e-8)",
+   "checks": [
+    {
+     "what": "dense model",
+     "direction": "upper",
+     "strict": false,
+     "bound": 2.4e-08,
+     "source": {
+      "type": "absdiff",
+      "a": {
+       "type": "data",
+       "file": "data/stageC_results.json",
+       "field": "rows[0].ce_chunked_eval"
+      },
+      "b": {
+       "type": "external",
+       "path": "results/continual.jsonl",
+       "sha256": "00e81106f62849562bc31d836d451ba7be3031bff37d7133020cf280762e17b2",
+       "value": 4.7707588859914845,
+       "how": "line C|dense_100m|8192|equal_tokens, field ce (unchunked evaluator)"
+      }
+     }
+    },
+    {
+     "what": "MoE model",
+     "direction": "upper",
+     "strict": false,
+     "bound": 2.4e-08,
+     "source": {
+      "type": "absdiff",
+      "a": {
+       "type": "data",
+       "file": "data/stageC_results.json",
+       "field": "rows[2].ce_chunked_eval"
+      },
+      "b": {
+       "type": "external",
+       "path": "results/continual.jsonl",
+       "sha256": "00e81106f62849562bc31d836d451ba7be3031bff37d7133020cf280762e17b2",
+       "value": 4.634778981647158,
+       "how": "line C|moe_100m|8192|equal_tokens, field ce (unchunked evaluator)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-054",
+   "file": "sections/07_discussion.tex",
+   "line": 62,
+   "kind": "word",
+   "match": "over six",
+   "ordinal": 1,
+   "context": "y-driven was poorly specified: when most decay-only values are unresolved, it divides a normalized difference over six draws (2.795) by a log ratio over 20 draws (1.684), so it c",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "'over six draws'"
+  },
+  {
+   "id": "B-055",
+   "file": "sections/07_discussion.tex",
+   "line": 62,
+   "kind": "word",
+   "match": "over 20",
+   "ordinal": 1,
+   "context": "st decay-only values are unresolved, it divides a normalized difference over six draws (2.795) by a log ratio over 20 draws (1.684), so it can fire, as it did here, although dec",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "'over 20 draws'"
+  },
+  {
+   "id": "B-056",
+   "file": "sections/07_discussion.tex",
+   "line": 62,
+   "kind": "word",
+   "match": "at most 0.0007",
+   "ordinal": 1,
+   "context": "y a log ratio over 20 draws (1.684), so it can fire, as it did here, although decay alone changed the loss by at most 0.0007 nats, against 0.004 to 0.059 nats of forgetting in the adap",
+   "verdict": "fixed",
+   "category": "measured value",
+   "reason": "largest loss change caused by weight decay alone is 0.00063 nats (now 0.0007)",
+   "checks": [
+    {
+     "what": "largest loss change caused by weight decay alone, nats",
+     "direction": "upper",
+     "strict": false,
+     "bound": 0.0007,
+     "source": {
+      "type": "data",
+      "file": "data/supplementary_values.json",
+      "field": "decay_rule.max_abs_F_WD_nats"
+     }
+    }
+   ],
+   "fixed_from": {
+    "text": "at most 0.0006 nats",
+    "printed": 0.0006,
+    "issue": "maximum rounded down",
+    "version": "1.7.1"
+   }
+  },
+  {
+   "id": "B-057",
+   "file": "sections/06b_edge.tex",
+   "line": 20,
+   "kind": "word",
+   "match": "up to 13,423",
+   "ordinal": 1,
+   "context": "GPU; it peaked at a median of 10,502\\,MiB (range 9,855 to 15,977\\,MiB) in the expert-subset runs of C1 and at up to 13,423\\,MiB, the 13.1\\,GiB of Table~\\ref{tab:edgepre}, in the full",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "largest peak memory of the full-adaptation runs without checkpointing is 13,423 MiB",
+   "checks": [
+    {
+     "what": "largest peak memory, MiB",
+     "direction": "upper",
+     "strict": false,
+     "bound": 13423,
+     "source": {
+      "type": "data",
+      "file": "data/edge_pre_freeze.json",
+      "field": "adaptation_96_steps.moe_full_runs_no_ckpt.peak_mem_mib_max"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-058",
+   "file": "sections/06b_edge.tex",
+   "line": 29,
+   "kind": "word",
+   "match": "Within 96",
+   "ordinal": 1,
+   "context": "t those of the frozen routers. Table~\\ref{tab:tradeoff} compares the three kinds of update in the gate runs. Within 96 steps the expert subset gained about a third of what full a",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "'Within 96 steps' (during the runs)"
+  },
+  {
+   "id": "B-059",
+   "file": "sections/06b_edge.tex",
+   "line": 54,
+   "kind": "word",
+   "match": "fewer than three",
+   "ordinal": 1,
+   "context": "l RTX 4080 SUPER (16\\,GB): medians with ranges over the covered runs, or the individual values for cells with fewer than three runs. Energy is GPU board energy; throughput is the steady-",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "table convention (cells with fewer than three runs)"
+  },
+  {
+   "id": "B-060",
+   "file": "sections/A_prereg.tex",
+   "line": 13,
+   "kind": "word",
+   "match": "over 105",
+   "ordinal": 1,
+   "context": "f1ed91643491715429846ac125b416b282c07d2a5b1caf2b6c1c}. It records 30 parameters and a hash list of 66 entries over 105 files; 64 entries were verified, none was waived, and the t",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "'over 105 files'"
+  },
+  {
+   "id": "B-061",
+   "file": "sections/A_prereg.tex",
+   "line": 36,
+   "kind": "word",
+   "match": "within $10",
+   "ordinal": 1,
+   "context": "run of the amended scripts on one evaluation at $\\theta_0$ (500 DCLM windows) agreed with the earlier version within $10^{-6}$ nats per token in every window. Condition labels are",
+   "verdict": "holds",
+   "category": "tolerance of a passed check",
+   "reason": "amendment A-1 equivalence run: the largest per-window difference was 0 (500 of 500 windows bitwise equal in each variant)",
+   "checks": [
+    {
+     "what": "largest per-window difference, nats per token",
+     "direction": "upper",
+     "strict": false,
+     "bound": 1e-06,
+     "source": {
+      "type": "external",
+      "path": "results/r8_eval_equivalence_20261115b/r8_result.json",
+      "sha256": "60645c7bc51e067ae6b09c242134866a62df4fb974d8593f3a4ffa9ef4f96de5",
+      "value": 0.0,
+      "how": "max over compare.*.max_abs_window_diff (variants ckpt, pinned, reflect)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-062",
+   "file": "sections/A_prereg.tex",
+   "line": 38,
+   "kind": "word",
+   "match": "within the registered envelope of 120",
+   "ordinal": 1,
+   "context": "disclosed below. The planned compute, together with the hours already spent and a contingency of 15\\%, stayed within the registered envelope of 120 GPU-hours, so no block was cut (Appendix~\\ref{app:power}).",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "planned total with contingency at the freeze is 119.171 GPU-hours",
+   "checks": [
+    {
+     "what": "planned total with contingency, GPU-hours",
+     "direction": "upper",
+     "strict": false,
+     "bound": 120,
+     "source": {
+      "type": "external",
+      "path": "freeze/freeze_record.json",
+      "sha256": "41861741cb40ad202c23c081429b6e6dd2ea0ab6d282106f37b263e5565bbfdd",
+      "value": 119.171,
+      "how": "parameters[\"planned budget total\"].value.with_contingency_gpu_h"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-063",
+   "file": "sections/A_prereg.tex",
+   "line": 42,
+   "kind": "word",
+   "match": "within one",
+   "ordinal": 1,
+   "context": "s with extrapolations to one and two times the trained tokens. Because tokens and learning rate are collinear within one run (Section~\\ref{sec:reproduction}), no fit or extrapolati",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "'within one run'"
+  },
+  {
+   "id": "B-064",
+   "file": "sections/A_prereg.tex",
+   "line": 122,
+   "kind": "word",
+   "match": "above, then $F_c=0$",
+   "ordinal": 1,
+   "context": "at if $S$ has exactly zero effective gate on every token of every evaluated old sequence under the conditions above, then $F_c=0$ for every $\\theta_S$ (\\labT; used as an implementation audi",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "'the conditions above' (no number)"
+  },
+  {
+   "id": "B-065",
+   "file": "sections/A_prereg.tex",
+   "line": 127,
+   "kind": "word",
+   "match": "above 1",
+   "ordinal": 1,
+   "context": "mily with top-1 routing, at 2 for uniform dense gates with shared features and between 1 and 2 otherwise, and above 1 with token mixing even for top-1 (\\labC). P5 states that wi",
+   "verdict": "exempt",
+   "category": "pre-registered prediction",
+   "reason": "pre-registered statement (labC)"
+  },
+  {
+   "id": "B-066",
+   "file": "sections/A_prereg.tex",
+   "line": 129,
+   "kind": "word",
+   "match": "less than most-used one",
+   "ordinal": 1,
+   "context": "e and decay off (\\labD). P6 conjectures that least-used subsets forget less than random subsets, which forget less than most-used ones, at matched displacement, and P7 that second-order forecas",
+   "verdict": "exempt",
+   "category": "pre-registered prediction",
+   "reason": "pre-registered prediction P6"
+  },
+  {
+   "id": "B-067",
+   "file": "sections/A_prereg.tex",
+   "line": 159,
+   "kind": "word",
+   "match": "above $\\xiLP\\approx0.6$",
+   "ordinal": 1,
+   "context": "tratum drags are proportional (\\labD), and L-4 states that the success of the registered search falls steeply above $\\xiLP\\approx0.6$, with operating thresholds of 0.67 at the registered tolera",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered statement L-4"
+  },
+  {
+   "id": "B-068",
+   "file": "sections/A_prereg.tex",
+   "line": 163,
+   "kind": "word",
+   "match": "below 0.001",
+   "ordinal": 1,
+   "context": "in-subset tilt covariances and a chance term of known size (\\labD), and on AU-2, which bounds the Jensen term below 0.001 for 72-module subsets, so that the G0-7 imbalance $D\\approx",
+   "verdict": "exempt",
+   "category": "frozen pre-registration result",
+   "reason": "audit statement AU-2 of the frozen pre-registration"
+  },
+  {
+   "id": "B-069",
+   "file": "sections/A_prereg.tex",
+   "line": 137,
+   "kind": "symbol",
+   "match": ">0",
+   "ordinal": 1,
+   "context": "sitive (\\labT{} under B1--B4, with B2 pinning selections and gate values). The sign statement C1-a predicts $I>0$ for draws with $\\Delta_W>0$, and the symmetrized sign is r",
+   "verdict": "exempt",
+   "category": "pre-registered prediction",
+   "reason": "pre-registered prediction C1-a"
+  },
+  {
+   "id": "B-070",
+   "file": "sections/A_prereg.tex",
+   "line": 137,
+   "kind": "symbol",
+   "match": ">0",
+   "ordinal": 2,
+   "context": ", with B2 pinning selections and gate values). The sign statement C1-a predicts $I>0$ for draws with $\\Delta_W>0$, and the symmetrized sign is reported too (\\labD). C1-b st",
+   "verdict": "exempt",
+   "category": "pre-registered prediction",
+   "reason": "pre-registered prediction C1-a"
+  },
+  {
+   "id": "B-071",
+   "file": "sections/A_prereg.tex",
+   "line": 145,
+   "kind": "symbol",
+   "match": ">0",
+   "ordinal": 3,
+   "context": "in mean-gate units, with $D_{\\mathrm{SGD}}/\\DQ\\ge0.5$ at the earliest checkpoint (\\labD). C2-b predicts $\\Iopt>0$ with $R_{\\mathrm{SGD}}(\\sstar)\\approx\\hat e_FD_{\\mathrm{SG",
+   "verdict": "exempt",
+   "category": "pre-registered prediction",
+   "reason": "pre-registered prediction C2-b"
+  },
+  {
+   "id": "B-072",
+   "file": "sections/A_prereg.tex",
+   "line": 146,
+   "kind": "symbol",
+   "match": "\\gtrsim0.8",
+   "ordinal": 1,
+   "context": "cribes the decay of the optimizer contrast with effective time: it is approximately constant while $\\bar\\kappa\\gtrsim0.8$ and falls as $\\bar\\kappa$ falls (\\labE, descriptive). C2-c",
+   "verdict": "exempt",
+   "category": "pre-registered prediction",
+   "reason": "pre-registered descriptive statement C2-b"
+  },
+  {
+   "id": "B-073",
+   "file": "sections/A_prereg.tex",
+   "line": 147,
+   "kind": "symbol",
+   "match": "<1",
+   "ordinal": 1,
+   "context": "rsim0.8$ and falls as $\\bar\\kappa$ falls (\\labE, descriptive). C2-c, the Muon equivalence $|b_{\\mathrm{Muon}}|<1/3$, is \\labC{} and exploratory, and C2-d, the within-module",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered equivalence margin (|b_Muon| < 1/3)"
+  },
+  {
+   "id": "B-074",
+   "file": "sections/A_prereg.tex",
+   "line": 158,
+   "kind": "symbol",
+   "match": ">1",
+   "ordinal": 1,
+   "context": "on~\\ref{sec:load} are L-1, that no pair of pool subsets matches the target and DCLM masses exactly when $\\xiLP>1$ (\\labT{}, for exact matching), L-1$'$, that no pair of poo",
+   "verdict": "exempt",
+   "category": "notation or theorem",
+   "reason": "theorem L-1"
+  },
+  {
+   "id": "B-075",
+   "file": "sections/B_gates.tex",
+   "line": 17,
+   "kind": "word",
+   "match": "up to two",
+   "ordinal": 1,
+   "context": "g metrics; the draw of a divergent run is dropped and counted, not replaced (version 1.3; version 1.2 allowed up to two replacement draws per cell). Infrastructure and audit failu",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "history of the registered replacement rule"
+  },
+  {
+   "id": "B-076",
+   "file": "sections/B_gates.tex",
+   "line": 40,
+   "kind": "word",
+   "match": "at most two",
+   "ordinal": 1,
+   "context": "$p\\ge2^k/256$. Table~\\ref{tab:signflip} shows that confirmation at Holm's first step (level 0.025) tolerates at most two negative draws. \\paragraph{\\nestor{}-books at gate G1-3.}",
+   "verdict": "holds",
+   "category": "exact arithmetic",
+   "reason": "with eight draws, k negative values give p >= 2^k/256: 4/256 <= 0.025 for k = 2 and 8/256 > 0.025 for k = 3",
+   "checks": [
+    {
+     "what": "p bound with two negative draws",
+     "direction": "upper",
+     "strict": false,
+     "bound": 0.025,
+     "source": {
+      "type": "exact",
+      "value": 0.015625,
+      "how": "2^2/256"
+     }
+    },
+    {
+     "what": "p bound with three negative draws",
+     "direction": "lower",
+     "strict": true,
+     "bound": 0.025,
+     "source": {
+      "type": "exact",
+      "value": 0.03125,
+      "how": "2^3/256"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-077",
+   "file": "sections/B_gates.tex",
+   "line": 43,
+   "kind": "word",
+   "match": "at least 0.005",
+   "ordinal": 1,
+   "context": "$F_{\\mathrm{code}}=-0.0055$ (SE 0.0004) and $F_{\\mathrm{math}}=0.0013$ (SE 0.0005), where gate G1-3 requires at least 0.005 nats and 10 standard errors on both corpora, so the block i",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered gate rule G1-3"
+  },
+  {
+   "id": "B-078",
+   "file": "sections/B_gates.tex",
+   "line": 15,
+   "kind": "symbol",
+   "match": ">2",
+   "ordinal": 1,
+   "context": "athrm{odd}}=\\half[F(\\theta_0+\\delta)-F(\\theta_0-\\delta)]$, and a run counts only when $|\\hat F_{\\mathrm{odd}}|>2\\,\\mathrm{SE}(\\hat F_{\\mathrm{odd}})$. A one-sided flag mark",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered resolution rule"
+  },
+  {
+   "id": "B-079",
+   "file": "sections/B_gates.tex",
+   "line": 16,
+   "kind": "symbol",
+   "match": "<0",
+   "ordinal": 1,
+   "context": "thrm{odd}})$. A one-sided flag marks $F^{\\mathrm{sym,pin}}\\le0$ when $\\hat F^{\\mathrm{sym,pin}}+2\\,\\mathrm{SE}<0$; a negative live $\\Fsym$ is reported as curvature or route",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered sign rule"
+  },
+  {
+   "id": "B-080",
+   "file": "tables/gates_full.tex",
+   "line": 13,
+   "kind": "word",
+   "match": "over 1,000",
+   "ordinal": 1,
+   "context": "Gate & Measurement & Threshold & Action if not met\\\\ \\midrule \\endhead \\bottomrule \\endfoot G0-1 & Median $P$ over 1,000 accepted generator draws per architecture and C1 target, fo",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "'over 1,000 accepted generator draws'"
+  },
+  {
+   "id": "B-081",
+   "file": "tables/gates_full.tex",
+   "line": 14,
+   "kind": "word",
+   "match": "within 800",
+   "ordinal": 1,
+   "context": "he MoE is replaced by the other target\\\\ G0-2 & Rejection-sampling acceptance; convergence of the swap search within 800 iterations & acceptance $\\ge10^{-3}$, or $\\ge50\\%$ of swap",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered gate rule G0-2"
+  },
+  {
+   "id": "B-082",
+   "file": "tables/gates_full.tex",
+   "line": 22,
+   "kind": "word",
+   "match": "more than half",
+   "ordinal": 1,
+   "context": "9L & Routing-health and balancing-bias diagnostics of all bases & ranges of \\citep[App.~C.6]{chu2026nested} & more than half of \\nestor{}'s routers outside the ranges: \\nestor{}-books",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered gate rule G0-6"
+  },
+  {
+   "id": "B-083",
+   "file": "tables/gates_full.tex",
+   "line": 25,
+   "kind": "symbol",
+   "match": "<0.5",
+   "ordinal": 1,
+   "context": "0.005$ nats and $\\ge10$ SE & with $r$ the smallest ratio to these thresholds: $r\\ge0.5$, 192 steps; $0.25\\le r<0.5$, $q=1/2$ and 192 steps; $r<0.25$, C1 not confirmatory\\\\ G1",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered gate rule G1-2"
+  },
+  {
+   "id": "B-084",
+   "file": "tables/gates_full.tex",
+   "line": 25,
+   "kind": "symbol",
+   "match": "<0.25",
+   "ordinal": 1,
+   "context": "h $r$ the smallest ratio to these thresholds: $r\\ge0.5$, 192 steps; $0.25\\le r<0.5$, $q=1/2$ and 192 steps; $r<0.25$, C1 not confirmatory\\\\ G1-3 & \\nestor{} books A/A subset (",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered gate rule G1-2"
+  },
+  {
+   "id": "B-085",
+   "file": "tables/gates_full.tex",
+   "line": 30,
+   "kind": "symbol",
+   "match": "<0.80",
+   "ordinal": 1,
+   "context": "ulated power $\\ge0.80$ at $D=12$ and level $0.05/m$ & $n_d=5$; flagged underpowered at $\\beta=0.75$ if power $<0.80$ at $D=20$\\\\ G2-2 & 3 SGD runs on the German A/A subset of",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered gate rule G2-1"
+  },
+  {
+   "id": "B-086",
+   "file": "tables/gates_full.tex",
+   "line": 32,
+   "kind": "symbol",
+   "match": ">8",
+   "ordinal": 1,
+   "context": ",000 tokens at steps 8, 24 and 48 & $\\ge0.005$ nats and $\\ge10$ SE & $\\sstar$ = earliest passing step; $\\sstar>8$: C2 exploratory with 4 draws; none: C2 exploratory\\\\ G2-4",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered gate rule G2-3"
+  },
+  {
+   "id": "B-087",
+   "file": "sections/C_power_budget.tex",
+   "line": 37,
+   "kind": "word",
+   "match": "at most 0.006",
+   "ordinal": 1,
+   "context": "($D=20$) & \\\\ \\bottomrule \\end{tabular} \\end{table} \\paragraph{Reading.} The rejection rate at $\\beta=0$ is at most 0.006 in every scenario. With the registered $P_d$ fixed, the rat",
+   "verdict": "exempt",
+   "category": "frozen pre-registration result",
+   "reason": "simulation result of the frozen pre-registration"
+  },
+  {
+   "id": "B-088",
+   "file": "sections/C_power_budget.tex",
+   "line": 39,
+   "kind": "word",
+   "match": "above about 0.25",
+   "ordinal": 1,
+   "context": "ealized elasticity that differs from the generative one. A confirmation therefore means an elasticity clearly above about 0.25. The power columns are planning values at registration for",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "reading of the registered margin 0.25"
+  },
+  {
+   "id": "B-089",
+   "file": "sections/C_power_budget.tex",
+   "line": 65,
+   "kind": "word",
+   "match": "above 0.4292",
+   "ordinal": 1,
+   "context": "firmatory ($m=2$, $\\alpha=0.025$), $n_d=3$ if $\\hat\\sigma_I\\le0.3236$ and $n_d=5$ if $\\hat\\sigma_I\\le0.4292$; above 0.4292 the study is flagged as underpowered at $\\beta=0.75$. With",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered sample-size rule"
+  },
+  {
+   "id": "B-090",
+   "file": "sections/C_power_budget.tex",
+   "line": 67,
+   "kind": "word",
+   "match": "above 0.4292",
+   "ordinal": 2,
+   "context": "4914. Gate G2-1 gave $\\hat\\sigma_I=0.434$ from three A/A pairs ($I_{AA}=-0.282$, $-0.393$ and $+0.576$), just above 0.4292, so $n_d=5$ with the flag `underpowered at $\\beta=0.75$', a",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "sigma_I from three A/A pairs is 0.4343",
+   "checks": [
+    {
+     "what": "sigma_I",
+     "direction": "lower",
+     "strict": true,
+     "bound": 0.4292,
+     "source": {
+      "type": "data",
+      "file": "data/gate_record_G2.json",
+      "field": "gates.G2-1.values.sigma_I"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-091",
+   "file": "sections/C_power_budget.tex",
+   "line": 77,
+   "kind": "word",
+   "match": "exceeds 120",
+   "ordinal": 1,
+   "context": "PU. \\input{tables/budget_final} \\paragraph{Cut order.} At the freeze, if the planned total with contingency exceeds 120 GPU-hours, blocks are cut in the order SEC, contingency fro",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered cut order"
+  },
+  {
+   "id": "B-092",
+   "file": "sections/C_power_budget.tex",
+   "line": 46,
+   "kind": "symbol",
+   "match": "<1",
+   "ordinal": 1,
+   "context": "-only matching, eight draws, 1,000 replications) at $\\alpha=0.025$ / 0.05. The four-draw block cannot reach $p<1/16$ and is exploratory by rule.} \\label{tab:powerc2} \\small",
+   "verdict": "holds",
+   "category": "exact arithmetic",
+   "reason": "four draws give a smallest one-sided sign-flip p of 1/16",
+   "checks": [
+    {
+     "what": "smallest p with four draws",
+     "direction": "lower",
+     "strict": false,
+     "bound": 0.0625,
+     "source": {
+      "type": "exact",
+      "value": 0.0625,
+      "how": "2^-4"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-093",
+   "file": "sections/D_entanglement.tex",
+   "line": 8,
+   "kind": "word",
+   "match": "at least 0.001",
+   "ordinal": 1,
+   "context": "ection sampling followed by four rounds of greedy swap search, and gate G0-2 passes if the acceptance rate is at least 0.001 or at least half of the swap chains converge. \\paragraph{D",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered gate rule G0-2"
+  },
+  {
+   "id": "B-094",
+   "file": "sections/D_entanglement.tex",
+   "line": 8,
+   "kind": "word",
+   "match": "at least half",
+   "ordinal": 1,
+   "context": "llowed by four rounds of greedy swap search, and gate G0-2 passes if the acceptance rate is at least 0.001 or at least half of the swap chains converge. \\paragraph{Drag, capacity and",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered gate rule G0-2"
+  },
+  {
+   "id": "B-095",
+   "file": "sections/D_entanglement.tex",
+   "line": 31,
+   "kind": "word",
+   "match": "at most $P_{\\max}\\approx P_0",
+   "ordinal": 1,
+   "context": "_0$ at a German-like 0.62. Any generator that chooses $k$ modules per stratum under the same matching reaches at most $P_{\\max}\\approx P_0(\\bar\\imath_q/i_f)\\sqrt{1-R^2}$, with $\\bar\\imath_q=1.224$ f",
+   "verdict": "exempt",
+   "category": "notation or theorem",
+   "reason": "approximation of the account (P_max)"
+  },
+  {
+   "id": "B-096",
+   "file": "sections/D_entanglement.tex",
+   "line": 33,
+   "kind": "word",
+   "match": "within $\\log1.05$",
+   "ordinal": 1,
+   "context": "ty of the registered search: within the registered pools, an exact integer program finds German pairs matched within $\\log1.05$ in both MoE bases and in \\nestor{}, and the matching constr",
+   "verdict": "exempt",
+   "category": "registered tolerance",
+   "reason": "the registered tolerance"
+  },
+  {
+   "id": "B-097",
+   "file": "sections/D_entanglement.tex",
+   "line": 39,
+   "kind": "word",
+   "match": "below $\\log1.05$",
+   "ordinal": 1,
+   "context": "$. For German in base~2, $\\tauLP$ is 0.0149 with the code stream and 0.0060 with the Python-code stream, both below $\\log1.05$ although the loads exceed 1. These results are from the ver",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "tau_LP values of the verification report, 0.0149 and 0.0060, against log 1.05 = 0.0488",
+   "checks": [
+    {
+     "what": "largest tau_LP, German, base 2",
+     "direction": "upper",
+     "strict": true,
+     "bound": 0.04879016416943204,
+     "source": {
+      "type": "recorded",
+      "value": 0.0149,
+      "how": "largest of the two values in the verification report (0.0149 code stream, 0.0060 Python-code stream)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-098",
+   "file": "sections/D_entanglement.tex",
+   "line": 39,
+   "kind": "word",
+   "match": "exceed 1",
+   "ordinal": 1,
+   "context": "0.0149 with the code stream and 0.0060 with the Python-code stream, both below $\\log1.05$ although the loads exceed 1. These results are from the verification report. \\paragrap",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "German loads in base 2 at f = 1/2 are 1.010 and 1.005",
+   "checks": [
+    {
+     "what": "smallest German load, base 2",
+     "direction": "lower",
+     "strict": true,
+     "bound": 1,
+     "source": {
+      "type": "data",
+      "file": "data/entanglement_results.json",
+      "fields": [
+       "cells[\"moe_b2|c1|german|code|f=0.500\"].point.xi_LP",
+       "cells[\"moe_b2|c1|german|pycode|f=0.500\"].point.xi_LP"
+      ],
+      "op": "min"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-099",
+   "file": "sections/D_entanglement.tex",
+   "line": 47,
+   "kind": "word",
+   "match": "at most 0.05",
+   "ordinal": 1,
+   "context": ".67 and 0.70 for all bases; with the expert-count-specific toy calibration, the German pass probabilities are at most 0.05, and those of the MoE books cells lie at 0.57--0.87 (toy ev",
+   "verdict": "exempt",
+   "category": "frozen toy result",
+   "reason": "toy calibration of the pass probabilities"
+  },
+  {
+   "id": "B-100",
+   "file": "sections/D_entanglement.tex",
+   "line": 82,
+   "kind": "word",
+   "match": "below the operating threshold of 0.67",
+   "ordinal": 1,
+   "context": "books cells had loads of 0.53 and 0.48 in base~1 (code and Python-code streams) and 0.60 and 0.63 in base~2, below the operating threshold of 0.67. The German cells had loads of 0.96 in base~1 and 1.01 and",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "largest books load at f = 1/2 in the MoE bases is 0.627",
+   "checks": [
+    {
+     "what": "largest books load at f=1/2, MoE bases",
+     "direction": "upper",
+     "strict": true,
+     "bound": 0.67,
+     "source": {
+      "type": "data",
+      "file": "data/entanglement_results.json",
+      "fields": [
+       "cells[\"moe_b1|c1|books|code|f=0.500\"].point.xi_LP",
+       "cells[\"moe_b1|c1|books|pycode|f=0.500\"].point.xi_LP",
+       "cells[\"moe_b2|c1|books|code|f=0.500\"].point.xi_LP",
+       "cells[\"moe_b2|c1|books|pycode|f=0.500\"].point.xi_LP"
+      ],
+      "op": "max"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-101",
+   "file": "sections/D_entanglement.tex",
+   "line": 85,
+   "kind": "word",
+   "match": "at most 0.005",
+   "ordinal": 1,
+   "context": "entangle}: the squared partial correlation $\\rho^2_{\\pi T\\cdot D}$ was 0.057--0.103 for German and French and at most 0.005 for books. Books routing shares move with DCLM routing shar",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "largest rho^2 of the six books cells is 0.0046",
+   "checks": [
+    {
+     "what": "largest books rho^2",
+     "direction": "upper",
+     "strict": false,
+     "bound": 0.005,
+     "source": {
+      "type": "data",
+      "file": "data/entanglement_results.json",
+      "fields": [
+       "cells[\"moe_b1|c1|books|code|f=0.500\"].point.rho2_piT_D",
+       "cells[\"moe_b1|c1|books|pycode|f=0.500\"].point.rho2_piT_D",
+       "cells[\"moe_b2|c1|books|code|f=0.500\"].point.rho2_piT_D",
+       "cells[\"moe_b2|c1|books|pycode|f=0.500\"].point.rho2_piT_D",
+       "cells[\"nestor|c1|books|code|f=0.500\"].point.rho2_piT_D",
+       "cells[\"nestor|c1|books|pycode|f=0.500\"].point.rho2_piT_D"
+      ],
+      "op": "max"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-102",
+   "file": "sections/D_entanglement.tex",
+   "line": 61,
+   "kind": "symbol",
+   "match": "<0.67",
+   "ordinal": 1,
+   "context": "aragraph{Calibration of the search rule and its intervals.} The rule for the registered search, pass if $\\xiLP<0.67$ at the registered tolerance and $\\xiLP<0.70$ at the relaxe",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered search rule"
+  },
+  {
+   "id": "B-103",
+   "file": "sections/D_entanglement.tex",
+   "line": 61,
+   "kind": "symbol",
+   "match": "<0.70",
+   "ordinal": 1,
+   "context": "ts intervals.} The rule for the registered search, pass if $\\xiLP<0.67$ at the registered tolerance and $\\xiLP<0.70$ at the relaxed tolerance $\\log1.10$, was calibrated on syn",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered search rule"
+  },
+  {
+   "id": "B-104",
+   "file": "sections/D_entanglement.tex",
+   "line": 63,
+   "kind": "symbol",
+   "match": ">1",
+   "ordinal": 1,
+   "context": "72 runs of the registered search, each time a pass where the rule predicts failure. No cell passed with $\\xiLP>1$. The registered search found 1 and 8 matched German pairs",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "the largest load among the six passing agreement rows is 0.627",
+   "checks": [
+    {
+     "what": "largest load of a passing cell",
+     "direction": "upper",
+     "strict": false,
+     "bound": 1,
+     "source": {
+      "type": "data",
+      "file": "data/entanglement_results.json",
+      "op": "join_max",
+      "rows": "agreement.rows",
+      "where": "g0_2_pass",
+      "key": "cell",
+      "lookup": "cells[\"{key}\"].point.xi_LP"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-105",
+   "file": "sections/F_compute.tex",
+   "line": 16,
+   "kind": "word",
+   "match": "at most 5",
+   "ordinal": 1,
+   "context": "uction runs of stage B are excluded, and a run enters only if consecutive power samples inside its window are at most 5\\,s apart; the one excluded run is named in the paragraph on",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "inclusion rule of the power analysis (samples at most 5 s apart)"
+  },
+  {
+   "id": "B-106",
+   "file": "sections/F_compute.tex",
+   "line": 37,
+   "kind": "word",
+   "match": "over seven",
+   "ordinal": 1,
+   "context": "96-step full or all-expert adaptation without activation checkpointing took a median of 0.248\\,h and 54.0\\,Wh over seven runs. With its released implementation, \\nestor{} fit in me",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "'over seven runs'"
+  },
+  {
+   "id": "B-107",
+   "file": "tables/edgepre.tex",
+   "line": 4,
+   "kind": "word",
+   "match": "below for seven",
+   "ordinal": 1,
+   "context": "runs take 96 steps of 262,144 tokens and extension runs 48 steps of 1,048,576 tokens. Medians with [min, max] below for seven runs, both values for two runs, sums for out-of-memory atte",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "'below' refers to the table rows"
+  },
+  {
+   "id": "B-108",
+   "file": "tables/core_variants.tex",
+   "line": 4,
+   "kind": "word",
+   "match": "below 0.5",
+   "ordinal": 1,
+   "context": "every decision. C1-b counts as refuted only if the 95\\% bootstrap interval of the pooled ratio lies entirely below 0.5 or entirely above 2 (pre-registration, version 1.2, Section",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered criterion (pre-registration v1.2)"
+  },
+  {
+   "id": "B-109",
+   "file": "tables/core_variants.tex",
+   "line": 4,
+   "kind": "word",
+   "match": "above 2",
+   "ordinal": 1,
+   "context": "counts as refuted only if the 95\\% bootstrap interval of the pooled ratio lies entirely below 0.5 or entirely above 2 (pre-registration, version 1.2, Section 9, item 2, which ve",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered criterion (pre-registration v1.2)"
+  },
+  {
+   "id": "B-110",
+   "file": "tables/core_variants.tex",
+   "line": 13,
+   "kind": "word",
+   "match": "within $\\log1.1$",
+   "ordinal": 1,
+   "context": "atio of the DCLM routing overlaps of $B_d$ and $A_d$, 90\\% $t$-interval & 0.010 [$-$0.005, 0.025]; equivalent within $\\log1.1$: yes\\\\ C1-e & within-base $R^2$ of $I_d$ on the frequency c",
+   "verdict": "exempt",
+   "category": "registered tolerance",
+   "reason": "registered equivalence margin log 1.1; the printed interval [-0.005, 0.025] lies inside it"
+  },
+  {
+   "id": "B-111",
+   "file": "tables/core_variants.tex",
+   "line": 14,
+   "kind": "word",
+   "match": "within-base $R^2$",
+   "ordinal": 1,
+   "context": "ps of $B_d$ and $A_d$, 90\\% $t$-interval & 0.010 [$-$0.005, 0.025]; equivalent within $\\log1.1$: yes\\\\ C1-e & within-base $R^2$ of $I_d$ on the frequency contrast, 95\\% bootstrap interval",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "'within-base R^2' (label)"
+  },
+  {
+   "id": "B-112",
+   "file": "tables/core_variants.tex",
+   "line": 15,
+   "kind": "word",
+   "match": "within-base $R^2$",
+   "ordinal": 2,
+   "context": "equency contrast, 95\\% bootstrap interval & base~1 0.038 [0.000, 0.683]; base~2 0.022 [0.000, 0.615]\\\\ C1-e & within-base $R^2$ of $I_d$ on the mean gate contrast, 95\\% bootstrap interval",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "'within-base R^2' (label)"
+  },
+  {
+   "id": "B-113",
+   "file": "tables/core_variants.tex",
+   "line": 16,
+   "kind": "word",
+   "match": "within-base $R^2$",
+   "ordinal": 3,
+   "context": "an gate contrast, 95\\% bootstrap interval & base~1 0.336 [0.005, 0.825]; base~2 0.069 [0.000, 0.710]\\\\ C1-e & within-base $R^2$ of $I_d$ on the second moment contrast, 95\\% bootstrap inte",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "'within-base R^2' (label)"
+  },
+  {
+   "id": "B-114",
+   "file": "tables/core_e1.tex",
+   "line": 6,
+   "kind": "word",
+   "match": "more than 0.5",
+   "ordinal": 1,
+   "context": "analysis. Clause (ii) of rule E1 marks a run whose EMA(0.1) of the training loss exceeds its step-1 value by more than 0.5 nats after the 10-step warm-up; all three runs stop at step",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered divergence rule E1"
+  },
+  {
+   "id": "B-115",
+   "file": "tables/full_forecasts.tex",
+   "line": 9,
+   "kind": "word",
+   "match": "within}}$\\\\ \\midrule RO only & 0.443",
+   "ordinal": 1,
+   "context": "ar}{@{}lrrrrrr@{}} \\toprule Forecaster & $R^2_{\\mathrm{oos}}$ & $\\rho$ & Median & Slope & $n$ & $R^2_{\\mathrm{within}}$\\\\ \\midrule RO only & 0.443 & 0.739 & 0.597 & 1.384 & 263 & $-$2.265\\\\ $Q_E$ only & 0.2",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "column label R^2 within"
+  },
+  {
+   "id": "B-116",
+   "file": "tables/full_audit.tex",
+   "line": 4,
+   "kind": "word",
+   "match": "below 0.1",
+   "ordinal": 1,
+   "context": "r corpus: median of $r$ and share of cells with $r\\ge 0.2$. Registered labels: B5 ``approximately separable'' below 0.1, ``moderately non-separable'' from 0.1 to 0.3 and ``non-sep",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered label of the assumption audit"
+  },
+  {
+   "id": "B-117",
+   "file": "tables/full_audit.tex",
+   "line": 4,
+   "kind": "word",
+   "match": "above 0.3",
+   "ordinal": 1,
+   "context": "B5 ``approximately separable'' below 0.1, ``moderately non-separable'' from 0.1 to 0.3 and ``non-separable'' above 0.3; B6 ``homogeneous'' if the CV is below 0.25, otherwise ``he",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered label of the assumption audit"
+  },
+  {
+   "id": "B-118",
+   "file": "tables/full_audit.tex",
+   "line": 4,
+   "kind": "word",
+   "match": "below 0.25",
+   "ordinal": 1,
+   "context": "``moderately non-separable'' from 0.1 to 0.3 and ``non-separable'' above 0.3; B6 ``homogeneous'' if the CV is below 0.25, otherwise ``heterogeneous, uncorrelated'' if the interval",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered label of the assumption audit"
+  },
+  {
+   "id": "B-119",
+   "file": "tables/full_audit.tex",
+   "line": 4,
+   "kind": "word",
+   "match": "at most 0.25",
+   "ordinal": 1,
+   "context": "val of $\\rho$ contains 0 and ``heterogeneous, correlated'' if not; ``A0 approximately holds'' if the share is at most 0.25; the pre-registration names no label for a larger share, fo",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered label of the assumption audit"
+  },
+  {
+   "id": "B-120",
+   "file": "tables/full_audit.tex",
+   "line": 4,
+   "kind": "symbol",
+   "match": "\\le 0",
+   "ordinal": 1,
+   "context": "ting the expected noise, with its 95\\% window-bootstrap interval (2,000 resamples), and the cells with $Q_c(g)\\le 0$, which B5 and A0 exclude. (b)~B6, per subset: coefficient",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "definition of the excluded cells (Q <= 0)"
+  },
+  {
+   "id": "B-121",
+   "file": "tables/full_audit.tex",
+   "line": 4,
+   "kind": "symbol",
+   "match": "\\ge 0.2",
+   "ordinal": 1,
+   "context": "$\\log\\mathrm{mean}(e^{a_g})-\\mathrm{mean}(a_g)$. (c)~A0, per corpus: median of $r$ and share of cells with $r\\ge 0.2$. Registered labels: B5 ``approximately separable'' below 0",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "definition of the A0 share (r >= 0.2)"
+  },
+  {
+   "id": "B-122",
+   "file": "tables/full_audit.tex",
+   "line": 9,
+   "kind": "symbol",
+   "match": "\\le 0",
+   "ordinal": 2,
+   "context": "@{}lrll>{\\raggedright\\arraybackslash}X@{}} \\toprule (a) B5 & Interaction share & 95\\% interval & Cells with $Q\\le 0$ & Label\\\\ \\midrule MoE base~1 & 0.360 & [0.000, 0.508] & 1",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "column definition (cells with Q <= 0)"
+  },
+  {
+   "id": "B-123",
+   "file": "tables/full_audit.tex",
+   "line": 29,
+   "kind": "symbol",
+   "match": "\\ge 0.2",
+   "ordinal": 2,
+   "context": "ularx}{\\linewidth}{@{}llrr>{\\raggedright\\arraybackslash}X@{}} \\toprule (c) A0 & Corpus & Median $r$ & Share $r\\ge 0.2$ & Label\\\\ \\midrule MoE base~1 & DCLM & 0.110 & 0.304 & A0",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "column definition (share of cells with r >= 0.2)"
+  },
+  {
+   "id": "B-124",
+   "file": "sections/H_exploratory.tex",
+   "line": 18,
+   "kind": "word",
+   "match": "exceeded them by 0.243",
+   "ordinal": 1,
+   "context": "raws exactly. In base~1 the random directions gave 0.819 of the symmetrized crossover and the learned updates exceeded them by 0.243 [0.162, 0.324]; in base~2 the values were 0.737 and 0.364 [",
+   "verdict": "not a bound",
+   "category": "comparison stated with its values",
+   "reason": "difference stated with its interval"
+  },
+  {
+   "id": "B-125",
+   "file": "sections/H_exploratory.tex",
+   "line": 26,
+   "kind": "word",
+   "match": "at most 5.7\\%",
+   "ordinal": 1,
+   "context": "8 of base~2, from $-0.034$ to 0.055 with mean 0.016, so the displacement norms of the two subsets differed by at most 5.7\\%; the same range holds for the five draws of the test. The s",
+   "verdict": "fixed",
+   "category": "measured value",
+   "reason": "largest norm difference of the two subsets after step 2 is 5.63% (now 5.7%)",
+   "checks": [
+    {
+     "what": "largest norm difference, %",
+     "direction": "upper",
+     "strict": false,
+     "bound": 5.7,
+     "source": {
+      "type": "data",
+      "file": "data/exploratory_values.json",
+      "field": "dmuon_step2.max_norm_ratio_pct"
+     }
+    }
+   ],
+   "fixed_from": {
+    "text": "at most 5.6\\%",
+    "printed": 5.6,
+    "issue": "maximum rounded down",
+    "version": "1.7.1"
+   }
+  },
+  {
+   "id": "B-126",
+   "file": "fills/full_fills.tex",
+   "line": 18,
+   "kind": "word",
+   "match": "at most 97.52",
+   "ordinal": 1,
+   "context": "stered queue and their totals; the three overrun guards, before M12-b, the dose-response and C1-DE, projected at most 97.52 GPU-hours against the envelope of 120.0 GPU-hours. With the",
+   "verdict": "fixed",
+   "category": "measured value",
+   "reason": "largest projection of the three overrun guards is 97.5134 GPU-hours (now 97.52; scripts/fill_full.py rounds this bound up)",
+   "checks": [
+    {
+     "what": "largest guard projection, GPU-hours",
+     "direction": "upper",
+     "strict": false,
+     "bound": 97.52,
+     "source": {
+      "type": "data",
+      "file": "data/full_results.json",
+      "field": "derived.guards.projected_max"
+     }
+    }
+   ],
+   "fixed_from": {
+    "text": "at most 97.51 GPU-hours",
+    "printed": 97.51,
+    "issue": "maximum rounded down",
+    "version": "1.7.1"
+   }
+  },
+  {
+   "id": "B-127",
+   "file": "fills/full_fills.tex",
+   "line": 18,
+   "kind": "word",
+   "match": "below the envelope of 120",
+   "ordinal": 1,
+   "context": "asured compute came to 105.3 GPU-hours, or 108.9 with the exploratory hours (Appendix~\\ref{app:exploratory}), below the envelope of 120.} \\setfill{FULL.dev.D2}{The pre-registration runs the assum",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "measured total with the exploratory hours is 108.88 GPU-hours",
+   "checks": [
+    {
+     "what": "measured total with the exploratory hours",
+     "direction": "upper",
+     "strict": true,
+     "bound": 120,
+     "source": {
+      "type": "data",
+      "file": "data/full_results.json",
+      "field": "derived.compute.measured_total_with_exploratory"
+     }
+    },
+    {
+     "what": "envelope",
+     "direction": "equal",
+     "strict": false,
+     "bound": 120,
+     "source": {
+      "type": "data",
+      "file": "data/full_results.json",
+      "field": "derived.compute.envelope"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-128",
+   "file": "fills/full_fills.tex",
+   "line": 25,
+   "kind": "word",
+   "match": "within level and base, gave [1.493",
+   "ordinal": 1,
+   "context": "ed on base~1 and 2 of 2 on base~2 (Table~\\ref{tab:fulldose}). The stratified bootstrap, which resamples draws within level and base, gave [1.493, 2.003] for $b_1$ and [$-$0.326, 0.149] for $b_3$, and with",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "'within level and base'"
+  },
+  {
+   "id": "B-129",
+   "file": "fills/exp_fills.tex",
+   "line": 6,
+   "kind": "word",
+   "match": "more than 5\\%",
+   "ordinal": 1,
+   "context": "me, with the two models trained one after the other unless training them together shortened the projection by more than 5\\%. Measured alone, a step took 1.80 s for the MoE model and 3",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "decision rule of the exploratory extension (more than 5%)"
+  },
+  {
+   "id": "B-130",
+   "file": "fills/exp_fills.tex",
+   "line": 12,
+   "kind": "word",
+   "match": "within $1\\times10^{-12}$",
+   "ordinal": 1,
+   "context": "re those of the registered stage B, and the analysis script first recomputed the 128 registered window values within $1\\times10^{-12}$ before it applied the same resamples to the new runs, so th",
+   "verdict": "holds",
+   "category": "tolerance of a passed check",
+   "reason": "the analysis script reproduced all 128 registered window values at tolerance 1e-12",
+   "checks": [
+    {
+     "what": "reproduced registered values",
+     "direction": "equal",
+     "strict": false,
+     "bound": 128,
+     "source": {
+      "type": "data",
+      "file": "data/exp5b_facts.json",
+      "field": "stageB.registered_values_reproduced"
+     }
+    },
+    {
+     "what": "tolerance of the check",
+     "direction": "upper",
+     "strict": false,
+     "bound": 1e-12,
+     "source": {
+      "type": "data",
+      "file": "data/exp5b_facts.json",
+      "field": "stageB.reproduction_tolerance"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-131",
+   "file": "fills/exp_fills.tex",
+   "line": 17,
+   "kind": "word",
+   "match": "within the markers) and val10",
+   "ordinal": 1,
+   "context": "e checkpoints after 0.5B, 1B, 2B, 3B and 5B tokens, on val09 (filled; the 95\\% window-bootstrap intervals lie within the markers) and val10 (open); only the last checkpoint has a fully decayed learni",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "the digit belongs to val10; visual statement about the markers"
+  },
+  {
+   "id": "B-132",
+   "file": "fills/exp_fills.tex",
+   "line": 19,
+   "kind": "word",
+   "match": "within 0.0025",
+   "ordinal": 1,
+   "context": "ifference $7.7\\times10^{-7}$ nats), and the training losses of short reference runs matched the recorded ones within 0.0025 nats (Appendix~\\ref{app:exp5b}).} \\setfill{EXP.stageB}{Stag",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "largest training-loss difference of the short reference runs is 0.0024999999999995 nats",
+   "checks": [
+    {
+     "what": "largest training-loss difference",
+     "direction": "upper",
+     "strict": false,
+     "bound": 0.0025,
+     "source": {
+      "type": "data",
+      "file": "data/exp5b_values.json",
+      "field": "s0.max_train_abs_diff"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-133",
+   "file": "fills/exp_fills.tex",
+   "line": 20,
+   "kind": "word",
+   "match": "exceeds that from the 0.5",
+   "ordinal": 1,
+   "context": "tor{} forgot $+0.0187$ nats $[0.0178, 0.0196]$ more, $+9.7\\%$ $[9.2, 10.2]$ of the MoE value, and this excess exceeds that from the 0.5B-token bases by 2.3 percentage points $[1.3, 3.4]$ on the s",
+   "verdict": "not a bound",
+   "category": "comparison stated with its values",
+   "reason": "difference stated with its interval"
+  },
+  {
+   "id": "B-134",
+   "file": "fills/exp_fills.tex",
+   "line": 20,
+   "kind": "word",
+   "match": "more than the MoE model on all four",
+   "ordinal": 1,
+   "context": "ds that from the 0.5B-token bases by 2.3 percentage points $[1.3, 3.4]$ on the same windows. \\nestor{} forgot more than the MoE model on all four corpora, including mathematics, where it had forgotten less",
+   "verdict": "not a bound",
+   "category": "comparison stated with its values",
+   "reason": "per-corpus comparison; the values are in the exploratory stage-B table"
+  },
+  {
+   "id": "B-135",
+   "file": "fills/exp_fills.tex",
+   "line": 20,
+   "kind": "word",
+   "match": "larger than this one",
+   "ordinal": 1,
+   "context": "ematics can therefore arise between two seeds of one architecture, whereas the four-corpus mean difference is larger than this one between-seed difference. Both models forgot more and gained",
+   "verdict": "not a bound",
+   "category": "comparison stated with its values",
+   "reason": "comparison of two stated differences (0.9% against 9.7%); scripts/fill_exp.py asserts it"
+  },
+  {
+   "id": "B-136",
+   "file": "../cover_letter/cover_letter.tex",
+   "line": 31,
+   "kind": "word",
+   "match": "within 0.003",
+   "ordinal": 1,
+   "context": "recent preprint, on that preprint's full budget of 5B tokens: their held-out losses agree with the preprint's within 0.003 nats, with \\textsc{Nestor} lower as reported, yet after the",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "largest held-out difference from the preprint at 5B tokens is 0.0021 nats",
+   "checks": [
+    {
+     "what": "largest |difference| to the preprint",
+     "direction": "upper",
+     "strict": false,
+     "bound": 0.003,
+     "source": {
+      "type": "data",
+      "file": "data/exp5b_values.json",
+      "field": "pre5.max_abs"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-137",
+   "file": "../cover_letter/cover_fill.tex",
+   "line": 2,
+   "kind": "word",
+   "match": "above the value of one",
+   "ordinal": 1,
+   "context": "lt}{In the registered analysis, forgetting tracked the routing mass of the adapted experts with an elasticity above the value of one derived under exact assumptions, although norm-matched rand",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "lower end of the pooled C1 interval is 1.585",
+   "checks": [
+    {
+     "what": "lower end of the pooled C1 interval (raw estimator)",
+     "direction": "lower",
+     "strict": true,
+     "bound": 1,
+     "source": {
+      "type": "external",
+      "path": "results/analysis_core/analysis_confirm.json",
+      "sha256": "859849244c70fa5ac4ddd8a73ab574ec97cdec33c3de1d5da00da7c6811f09a1",
+      "value": 1.5852690118056967,
+      "how": "C1.estimators.raw.overall.lo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-138",
+   "file": "fills/core_fills.tex",
+   "line": 5,
+   "kind": "word",
+   "match": "above the exact-assumption value 1",
+   "ordinal": 1,
+   "context": "\\setfill{ABS.C1}{Forgetting tracked routing mass with elasticity 1.65 [1.59, 1.73], above the exact-assumption value 1; across all 20 draws, norm-matched random updates of those",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "lower end of the pooled C1 interval is 1.585",
+   "checks": [
+    {
+     "what": "lower end of the pooled C1 interval (raw estimator)",
+     "direction": "lower",
+     "strict": true,
+     "bound": 1,
+     "source": {
+      "type": "external",
+      "path": "results/analysis_core/analysis_confirm.json",
+      "sha256": "859849244c70fa5ac4ddd8a73ab574ec97cdec33c3de1d5da00da7c6811f09a1",
+      "value": 1.5852690118056967,
+      "how": "C1.estimators.raw.overall.lo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-139",
+   "file": "fills/core_fills.tex",
+   "line": 15,
+   "kind": "word",
+   "match": "over 20",
+   "ordinal": 1,
+   "context": "\\setfill{C1.matchedgain}{At matched gain the mean crossover $I_G$ was 1.937 (95\\% $t$-interval [1.794, 2.080] over 20 draws; base~1 1.717; base~2 2.157).} \\setfill{C1.meanJ}{1.3",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "'over 20 draws'"
+  },
+  {
+   "id": "B-140",
+   "file": "fills/core_fills.tex",
+   "line": 17,
+   "kind": "word",
+   "match": "above the margin of 0.25",
+   "ordinal": 1,
+   "context": "6}$; $\\hat\\beta=1.654$ [1.585, 1.726]). The registered test is directional and asks for an elasticity clearly above the margin of 0.25. The interval also lies above the value of 1 that the accou",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "the registered margin 0.25"
+  },
+  {
+   "id": "B-141",
+   "file": "fills/core_fills.tex",
+   "line": 17,
+   "kind": "word",
+   "match": "above the value of 1",
+   "ordinal": 1,
+   "context": "tered test is directional and asks for an elasticity clearly above the margin of 0.25. The interval also lies above the value of 1 that the account derives under its exact assumptions B1 to",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "lower end of the pooled C1 interval is 1.585",
+   "checks": [
+    {
+     "what": "lower end of the pooled C1 interval (raw estimator)",
+     "direction": "lower",
+     "strict": true,
+     "bound": 1,
+     "source": {
+      "type": "external",
+      "path": "results/analysis_core/analysis_confirm.json",
+      "sha256": "859849244c70fa5ac4ddd8a73ab574ec97cdec33c3de1d5da00da7c6811f09a1",
+      "value": 1.5852690118056967,
+      "how": "C1.estimators.raw.overall.lo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-142",
+   "file": "fills/core_fills.tex",
+   "line": 17,
+   "kind": "word",
+   "match": "below 0.5",
+   "ordinal": 1,
+   "context": "under the registered rule it is refuted only if the 95\\% bootstrap interval of the pooled ratio lies entirely below 0.5 or entirely above 2, and the ratio was 1.655 [1.596, 1.716]",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered criterion of the variant analysis"
+  },
+  {
+   "id": "B-143",
+   "file": "fills/core_fills.tex",
+   "line": 17,
+   "kind": "word",
+   "match": "above 2,",
+   "ordinal": 1,
+   "context": "ule it is refuted only if the 95\\% bootstrap interval of the pooled ratio lies entirely below 0.5 or entirely above 2, and the ratio was 1.655 [1.596, 1.716] raw and 1.338 [1.314",
+   "verdict": "exempt",
+   "category": "registered rule",
+   "reason": "registered criterion of the variant analysis"
+  },
+  {
+   "id": "B-144",
+   "file": "fills/core_fills.tex",
+   "line": 17,
+   "kind": "word",
+   "match": "at most 0.0007",
+   "ordinal": 1,
+   "context": "was 1.660 times the mean learned crossover of 1.684 over the 20 draws; weight decay alone changed the loss by at most 0.0007 nats in any cell, and Section~\\ref{sec:limitations} explain",
+   "verdict": "fixed",
+   "category": "measured value",
+   "reason": "largest loss change caused by weight decay alone is 0.00063 nats (now 0.0007)",
+   "checks": [
+    {
+     "what": "largest loss change caused by weight decay alone, nats",
+     "direction": "upper",
+     "strict": false,
+     "bound": 0.0007,
+     "source": {
+      "type": "data",
+      "file": "data/supplementary_values.json",
+      "field": "decay_rule.max_abs_F_WD_nats"
+     }
+    }
+   ],
+   "fixed_from": {
+    "text": "at most 0.0006 nats",
+    "printed": 0.0006,
+    "issue": "maximum rounded down",
+    "version": "1.7.1"
+   }
+  },
+  {
+   "id": "B-145",
+   "file": "fills/core_fills.tex",
+   "line": 17,
+   "kind": "word",
+   "match": "below the registered limit of 0.2",
+   "ordinal": 1,
+   "context": "n base~2, inside the registered range of 0.67 to 1.5, and the median first-order shares (0.07 to 0.15) stayed below the registered limit of 0.2.} \\setfill{C2.T}{4.286; $p=1/32=0.03125$ (smallest attainab",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "largest median first-order share is 0.148",
+   "checks": [
+    {
+     "what": "largest median first-order share",
+     "direction": "upper",
+     "strict": true,
+     "bound": 0.2,
+     "source": {
+      "type": "external",
+      "path": "results/analysis_core/analysis_confirm.json",
+      "sha256": "859849244c70fa5ac4ddd8a73ab574ec97cdec33c3de1d5da00da7c6811f09a1",
+      "value": 0.1480110463113293,
+      "how": "max over C1.ood.moe_b{1,2}.first_order.{code,math}.median_resolved_share"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-146",
+   "file": "fills/core_fills.tex",
+   "line": 22,
+   "kind": "word",
+   "match": "exceeds the first Holm level of 0.025",
+   "ordinal": 1,
+   "context": "e positive, so the one-sided sign-flip $p$ is $1/32=0.03125$, the smallest value that five draws can give. It exceeds the first Holm level of 0.025 and is significant at the second level of 0.05, which appli",
+   "verdict": "holds",
+   "category": "exact arithmetic",
+   "reason": "p = 1/32 = 0.03125",
+   "checks": [
+    {
+     "what": "p of the C2 test",
+     "direction": "lower",
+     "strict": true,
+     "bound": 0.025,
+     "source": {
+      "type": "exact",
+      "value": 0.03125,
+      "how": "2^-5"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-147",
+   "file": "fills/core_fills.tex",
+   "line": 22,
+   "kind": "word",
+   "match": "less than 0.001",
+   "ordinal": 1,
+   "context": "got 0.039 to 0.438 nats of DCLM at step 8, against 0.0005 to 0.0011 nats for SGD on the low-usage subsets and less than 0.001 nats in every Muon run. At that step these five SGD runs ha",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "largest step-8 forgetting of the ten Muon runs is 0.00087 nats",
+   "checks": [
+    {
+     "what": "largest step-8 DCLM forgetting of the ten Muon runs (five analysed draws)",
+     "direction": "upper",
+     "strict": true,
+     "bound": 0.001,
+     "source": {
+      "type": "external",
+      "path": "results/analysis_core/analysis_confirm.json",
+      "sha256": "859849244c70fa5ac4ddd8a73ab574ec97cdec33c3de1d5da00da7c6811f09a1",
+      "value": 0.0008678356799450589,
+      "how": "max over C2.per_draw[*].F_DCLM.muon-H and muon-L"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-148",
+   "file": "fills/core_fills.tex",
+   "line": 27,
+   "kind": "word",
+   "match": "above the value of 1",
+   "ordinal": 2,
+   "context": "mathematics after books adaptation tracked their routing mass through the adapted experts, with an elasticity above the value of 1 that the account derives under exact assumptions. Norm-matc",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "lower end of the pooled C1 interval is 1.585",
+   "checks": [
+    {
+     "what": "lower end of the pooled C1 interval (raw estimator)",
+     "direction": "lower",
+     "strict": true,
+     "bound": 1,
+     "source": {
+      "type": "external",
+      "path": "results/analysis_core/analysis_confirm.json",
+      "sha256": "859849244c70fa5ac4ddd8a73ab574ec97cdec33c3de1d5da00da7c6811f09a1",
+      "value": 1.5852690118056967,
+      "how": "C1.estimators.raw.overall.lo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-149",
+   "file": "fills/core_fills.tex",
+   "line": 36,
+   "kind": "word",
+   "match": "exceeded them in each draw, by 0.30",
+   "ordinal": 1,
+   "context": "ns, as expected if the routing weights scale the effect of any displacement of an expert. The learned updates exceeded them in each draw, by 0.30 on average (0.238 [0.091, 0.385] on the six registered cont",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "smallest per-draw excess 0.053 (base 1, draw 3); positive in 20 of 20 draws",
+   "checks": [
+    {
+     "what": "smallest per-draw excess of the learned updates over norm-matched random directions",
+     "direction": "lower",
+     "strict": true,
+     "bound": 0,
+     "source": {
+      "type": "data",
+      "file": "data/exploratory_values.json",
+      "field": "randdir_20.per_draw_excess_sym.min"
+     }
+    },
+    {
+     "what": "draws with a positive excess",
+     "direction": "equal",
+     "strict": false,
+     "bound": 20,
+     "source": {
+      "type": "data",
+      "file": "data/exploratory_values.json",
+      "field": "randdir_20.per_draw_excess_sym.n_positive"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-150",
+   "file": "fills/core_fills.tex",
+   "line": 36,
+   "kind": "word",
+   "match": "at most 0.0007",
+   "ordinal": 2,
+   "context": "ule qualifies the C1 result as substantially decay-driven; decay alone changed the loss of the old corpora by at most 0.0007 nats, and Section~\\ref{sec:limitations} explains why the ru",
+   "verdict": "fixed",
+   "category": "measured value",
+   "reason": "largest loss change caused by weight decay alone is 0.00063 nats (now 0.0007)",
+   "checks": [
+    {
+     "what": "largest loss change caused by weight decay alone, nats",
+     "direction": "upper",
+     "strict": false,
+     "bound": 0.0007,
+     "source": {
+      "type": "data",
+      "file": "data/supplementary_values.json",
+      "field": "decay_rule.max_abs_F_WD_nats"
+     }
+    }
+   ],
+   "fixed_from": {
+    "text": "at most 0.0006 nats",
+    "printed": 0.0006,
+    "issue": "maximum rounded down",
+    "version": "1.7.1"
+   }
+  },
+  {
+   "id": "B-151",
+   "file": "fills/core_fills.tex",
+   "line": 36,
+   "kind": "word",
+   "match": "within the margin of one",
+   "ordinal": 1,
+   "context": "nce either: its elasticity estimate at step 8 was 0.341, and the step-8 equivalence analysis did not place it within the margin of one third (90\\% interval [0.256, 0.419]).} \\setfill{E1.outcome}",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "upper end of the 90% interval of the step-8 equivalence analysis is 0.419",
+   "checks": [
+    {
+     "what": "upper end of the 90% interval",
+     "direction": "lower",
+     "strict": true,
+     "bound": 0.3333333333333333,
+     "source": {
+      "type": "external",
+      "path": "results/analysis_core/analysis_confirm.json",
+      "sha256": "859849244c70fa5ac4ddd8a73ab574ec97cdec33c3de1d5da00da7c6811f09a1",
+      "value": 0.41916528811622034,
+      "how": "C2.C2_eq.t90.hi"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-152",
+   "file": "fills/core_fills.tex",
+   "line": 39,
+   "kind": "word",
+   "match": "below 0.001",
+   "ordinal": 1,
+   "context": "ets (0.0005 to 0.0011 nats), before they had learned the target, while under Muon both kinds of subset stayed below 0.001 nats. SGD at this learning rate was thus unstable on the ex",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "largest step-8 forgetting of the ten Muon runs is 0.00087 nats",
+   "checks": [
+    {
+     "what": "largest step-8 DCLM forgetting of the ten Muon runs (five analysed draws)",
+     "direction": "upper",
+     "strict": true,
+     "bound": 0.001,
+     "source": {
+      "type": "external",
+      "path": "results/analysis_core/analysis_confirm.json",
+      "sha256": "859849244c70fa5ac4ddd8a73ab574ec97cdec33c3de1d5da00da7c6811f09a1",
+      "value": 0.0008678356799450589,
+      "how": "max over C2.per_draw[*].F_DCLM.muon-H and muon-L"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B-153",
+   "file": "fills/core_fills.tex",
+   "line": 40,
+   "kind": "word",
+   "match": "over 40",
+   "ordinal": 1,
+   "context": "e not covered.} \\setfill{EDGE.cost}{The median expert-subset run of MoE bases 1--2 took 0.257\\,h and 54.5\\,Wh over 40 runs (0.256\\,h and 54.4\\,Wh over the 35 runs not slowed by",
+   "verdict": "not a bound",
+   "category": "preposition, label or table convention",
+   "reason": "'over 40 runs'"
+  },
+  {
+   "id": "B-154",
+   "file": "fills/core_fills.tex",
+   "line": 44,
+   "kind": "word",
+   "match": "above the value of 1",
+   "ordinal": 3,
+   "context": "athematics tracked their routing mass through the adapted experts with an elasticity of 1.654 [1.585, 1.726], above the value of 1 that the account derives under exact assumptions. Norm-matc",
+   "verdict": "holds",
+   "category": "measured value",
+   "reason": "lower end of the pooled C1 interval is 1.585",
+   "checks": [
+    {
+     "what": "lower end of the pooled C1 interval (raw estimator)",
+     "direction": "lower",
+     "strict": true,
+     "bound": 1,
+     "source": {
+      "type": "external",
+      "path": "results/analysis_core/analysis_confirm.json",
+      "sha256": "859849244c70fa5ac4ddd8a73ab574ec97cdec33c3de1d5da00da7c6811f09a1",
+      "value": 1.5852690118056967,
+      "how": "C1.estimators.raw.overall.lo"
+     }
+    }
+   ]
+  }
+ ]
+}

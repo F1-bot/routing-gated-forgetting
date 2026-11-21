@@ -1,0 +1,9 @@
+[2026-11-21T16:56:03Z] stage 2: target 5B = 19080 steps (warm-up 1526), mode sequential, micro MoE 16 / NESTOR 16, NESTOR varlen 0
+[2026-11-21T16:56:03Z] data /rgf/data/dclm/dclm_train_g01_000_046.bin (1277733 windows); checkpoints every 477 steps; milestones 1908,3816,7632,11448; deadline 2026-11-23T11:00:00Z
+[2026-11-21T16:56:04Z] sequential: MoE deadline 2026-11-22T17:22:34Z (NESTOR reserve 63446 s)
+[2026-11-22T02:41:14Z] moe_100m: training complete
+[2026-11-22T02:41:20Z] moe_100m: final slim export written
+[2026-11-22T19:53:37Z] nestor_100m: training complete
+[2026-11-22T19:53:44Z] nestor_100m: final slim export written
+{"exit": {"moe": "0", "nestor": "0"}, "exports": ["moe_100m_lt5b_final_slim.pt", "moe_100m_lt5b_step00001908_slim.pt", "moe_100m_lt5b_step00003816_slim.pt", "moe_100m_lt5b_step00007632_slim.pt", "moe_100m_lt5b_step00011448_slim.pt", "nestor_100m_lt5b_final_slim.pt", "nestor_100m_lt5b_step00001908_slim.pt", "nestor_100m_lt5b_step00003816_slim.pt", "nestor_100m_lt5b_step00007632_slim.pt", "nestor_100m_lt5b_step00011448_slim.pt"]}
+[2026-11-22T19:53:44Z] stage 2 done (MoE exit 0, NESTOR exit 0). Next: bash /rgf/code/rgf_code/scripts/final_eval.sh

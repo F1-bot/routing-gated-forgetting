@@ -1,0 +1,1901 @@
+{
+"label": "before",
+"utc_start": "2026-11-22T22:23:21Z",
+"utc_end": "2026-11-22T22:23:30Z",
+"hash_roots": [
+"/rgf/outputs/continual",
+"/rgf/results/export",
+"/rgf/results/export_stage1",
+"/rgf/code/rgf_code"
+],
+"hash_globs": [
+"/rgf/results/stageC_mi300x_*.jsonl",
+"/rgf/results/evals_stage2.jsonl",
+"/rgf/results/summary_mi300x.*",
+"/rgf/results/logs/cont_*.log",
+"/rgf/results/logs/continual_driver.log",
+"/rgf/results/logs/stage1_*.log",
+"/rgf/results/logs/export_stage1.log"
+],
+"stat_roots": [
+"/rgf/outputs/stage2"
+],
+"n_hashed": 307,
+"bytes_hashed": 44426669327,
+"n_stat_only": 84,
+"files": {
+"/rgf/code/rgf_code/CODE_SHA256SUMS": {
+"size": 23525,
+"mtime_ns": 1795269624664382461,
+"sha256": "7fb8bf0bee460afef1eee534a77f0e0b33f4bf87ceeeb279276a3582d76b1c0c"
+},
+"/rgf/code/rgf_code/cache/tiktoken/9b5ad71b2ce5302211f9c61530b329a4922fc6a4": {
+"size": 1681126,
+"mtime_ns": 1795219200000000000,
+"sha256": "223921b76ee99bde995b7ff738513eef100fb51d18c93597a113bcffe865b2a7"
+},
+"/rgf/code/rgf_code/compat.py": {
+"size": 4008,
+"mtime_ns": 1795219200000000000,
+"sha256": "33a34c09b1d75180fb4a877ea0ee8a8ad64d285cce5416bc5b28c18683f81903"
+},
+"/rgf/code/rgf_code/conftest.py": {
+"size": 520,
+"mtime_ns": 1795219200000000000,
+"sha256": "93497ae432770eb1374cc081ee554407a69df1aed54c682f7fe94421c093fdef"
+},
+"/rgf/code/rgf_code/dl_dclm2.py": {
+"size": 1429,
+"mtime_ns": 1795219200000000000,
+"sha256": "246fe2c8a9b6b1e5616d09bc953b69b580049f82b637d7d640af129c6a84e70f"
+},
+"/rgf/code/rgf_code/docs/plan_mi300x_exploratory.md": {
+"size": 10902,
+"mtime_ns": 1795219200000000000,
+"sha256": "8e529b0499244cd32d11f657ffe4b5d34efe2ca3acc59235e424d9052da07d1f"
+},
+"/rgf/code/rgf_code/eval_ckpt.py": {
+"size": 3981,
+"mtime_ns": 1795219200000000000,
+"sha256": "6a610c2a69fc0b1cf311bcba5640b6e3412537c77d75d284e89869d28045beae"
+},
+"/rgf/code/rgf_code/eval_ckpt_chunked.py": {
+"size": 5063,
+"mtime_ns": 1795219200000000000,
+"sha256": "d5fa4612cd6baf73a024114059b68bbd4482335354a86864ea66fa691dd831aa"
+},
+"/rgf/code/rgf_code/parse_logs.py": {
+"size": 1770,
+"mtime_ns": 1795219200000000000,
+"sha256": "e7d3b994c8eb54e8c2186df402950feefd909f367b29f03470565fbaae679f2d"
+},
+"/rgf/code/rgf_code/ref/reference_values.json": {
+"size": 23797,
+"mtime_ns": 1795219200000000000,
+"sha256": "64a19166655591955c5c3673c26d47af964f6a199e206348340166d50b1933f3"
+},
+"/rgf/code/rgf_code/repo/.env.example": {
+"size": 17,
+"mtime_ns": 1795219200000000000,
+"sha256": "babe1542cf47f67da513619c4dc68dee2b0dbc91a9e50107cd219155b5c1187b"
+},
+"/rgf/code/rgf_code/repo/.github/workflows/pages.yml": {
+"size": 1117,
+"mtime_ns": 1795219200000000000,
+"sha256": "56d2e3b5435ba1b452d7c1c8a15faeeaae8e98e4c20d582a23a8e70290fe7a93"
+},
+"/rgf/code/rgf_code/repo/.gitignore": {
+"size": 297,
+"mtime_ns": 1795219200000000000,
+"sha256": "3d538e52355f94fac79b35b6c40ab18e0436f6ae3bb655d2b32b158461f66886"
+},
+"/rgf/code/rgf_code/repo/README.md": {
+"size": 3500,
+"mtime_ns": 1795219200000000000,
+"sha256": "ced54d8ca4292f1d4530b3cf9d84389081a10c385c0928da5e40e6e028b98f53"
+},
+"/rgf/code/rgf_code/repo/conftest.py": {
+"size": 520,
+"mtime_ns": 1795265506321071684,
+"sha256": "93497ae432770eb1374cc081ee554407a69df1aed54c682f7fe94421c093fdef"
+},
+"/rgf/code/rgf_code/repo/nestor/__init__.py": {
+"size": 764,
+"mtime_ns": 1795219200000000000,
+"sha256": "3ed1538b590b328329ce6e354d4e1a2660af716fccaa5577a904e288adc7acb6"
+},
+"/rgf/code/rgf_code/repo/nestor/adapters/__init__.py": {
+"size": 261,
+"mtime_ns": 1795219200000000000,
+"sha256": "8c3db62d9377d93143f53c6e4101f09c44a7aca8af41d309d3a4a9b51ea52f71"
+},
+"/rgf/code/rgf_code/repo/nestor/adapters/base.py": {
+"size": 3175,
+"mtime_ns": 1795219200000000000,
+"sha256": "32423c09d96411a7355b0b8abc32ba97a8df4f2fae10653aa2435ce411fde969"
+},
+"/rgf/code/rgf_code/repo/nestor/adapters/text.py": {
+"size": 7306,
+"mtime_ns": 1795219200000000000,
+"sha256": "6e669b09fecfde35a124d25a32131be76eff9f259afa2309a8ffc9cbb04dfca7"
+},
+"/rgf/code/rgf_code/repo/nestor/backbones/__init__.py": {
+"size": 926,
+"mtime_ns": 1795219200000000000,
+"sha256": "55c190e77e7c761728bd3b0be22ba13e3b01ef7a3bf54894199cd825636e9d71"
+},
+"/rgf/code/rgf_code/repo/nestor/backbones/attention_residual.py": {
+"size": 32590,
+"mtime_ns": 1795219200000000000,
+"sha256": "32536522796a34acf8cd90c1a8f9ace8fbba21bbf927bbe1c87b79b6b3918a13"
+},
+"/rgf/code/rgf_code/repo/nestor/backbones/base.py": {
+"size": 5720,
+"mtime_ns": 1795219200000000000,
+"sha256": "a49d3686e5c024db0567e3a3608925dced130bc90dfe43f7952e8e946787d0e1"
+},
+"/rgf/code/rgf_code/repo/nestor/backbones/batched_router.py": {
+"size": 10315,
+"mtime_ns": 1795219200000000000,
+"sha256": "d3de9c7ad3b0badfa2f15d9525a9903b9ba4510b89ca670038609325420f423f"
+},
+"/rgf/code/rgf_code/repo/nestor/backbones/expert_bank_stack.py": {
+"size": 13109,
+"mtime_ns": 1795219200000000000,
+"sha256": "abdcead4de8c19c6ac11ae948165501cd0145f4d873ee50b4d84bf2914711dd1"
+},
+"/rgf/code/rgf_code/repo/nestor/backbones/expert_pool_dispatch.py": {
+"size": 9351,
+"mtime_ns": 1795219200000000000,
+"sha256": "d0749c3e221419cd558d17aa0d3df8da2c8192da5d53c6f86b5cc307280e38d5"
+},
+"/rgf/code/rgf_code/repo/nestor/backbones/expert_pools.py": {
+"size": 51640,
+"mtime_ns": 1795219200000000000,
+"sha256": "8a18436ec963cb6fc7f0f1008b722d36881d2db47f6f9fdc4f12ce91523abc74"
+},
+"/rgf/code/rgf_code/repo/nestor/backbones/grouped_mm.py": {
+"size": 26747,
+"mtime_ns": 1795219200000000000,
+"sha256": "3bcba93f871f292a877d058debb6d520e677354b0da18b1663f9a963a053284a"
+},
+"/rgf/code/rgf_code/repo/nestor/backbones/nestor.py": {
+"size": 493239,
+"mtime_ns": 1795219200000000000,
+"sha256": "7ced1968e5dc2704296caa280f4c0af816dc4f8c56f80ad9afe312554436abe6"
+},
+"/rgf/code/rgf_code/repo/nestor/backbones/packed_pointwise.py": {
+"size": 8276,
+"mtime_ns": 1795219200000000000,
+"sha256": "56c2a14cede5c93278d47ff769d26898fa917f90de2ccbaa95dbf3700f800b44"
+},
+"/rgf/code/rgf_code/repo/nestor/backbones/triton_dispatch.py": {
+"size": 6458,
+"mtime_ns": 1795219200000000000,
+"sha256": "55027c09ce09838bac2d205599c099445eff63a2e261a6d9f4ca56b9c7064d46"
+},
+"/rgf/code/rgf_code/repo/nestor/backbones/triton_expert.py": {
+"size": 26270,
+"mtime_ns": 1795219200000000000,
+"sha256": "cc9be615d3ddf1fcd32ebce84a63dd1c24ee6145de64947669795d9937b2d3f0"
+},
+"/rgf/code/rgf_code/repo/nestor/backbones/triton_packed.py": {
+"size": 36374,
+"mtime_ns": 1795219200000000000,
+"sha256": "05288c9ba396433b20cbf4db868278d0b0b8986bf0cd14e879e4882a0deb132c"
+},
+"/rgf/code/rgf_code/repo/nestor/cli.py": {
+"size": 5617,
+"mtime_ns": 1795219200000000000,
+"sha256": "8fa4ecf38773fff08f138057acbc9258e0c16176518f998301b24c8a8d0a39f8"
+},
+"/rgf/code/rgf_code/repo/nestor/configs/__init__.py": {
+"size": 32,
+"mtime_ns": 1795219200000000000,
+"sha256": "04e1cb04c54e5342d836fc3e03ee40f027da2d094aa1c40486f9f1f6ca628bde"
+},
+"/rgf/code/rgf_code/repo/nestor/configs/adapters.py": {
+"size": 1622,
+"mtime_ns": 1795219200000000000,
+"sha256": "fa79895d117727ea2aa5430d975e471af826c153ee79895265435b960d5b3c38"
+},
+"/rgf/code/rgf_code/repo/nestor/configs/data.py": {
+"size": 3262,
+"mtime_ns": 1795219200000000000,
+"sha256": "14407ffcb709491cd25fd7583e1b64b6ecd0d044955170599735069eb4f06c7d"
+},
+"/rgf/code/rgf_code/repo/nestor/configs/distributed.py": {
+"size": 2055,
+"mtime_ns": 1795219200000000000,
+"sha256": "5910a492c757996628e454e70283cd9c2c5ffc84babd762a7d0b08d2d1b76e7c"
+},
+"/rgf/code/rgf_code/repo/nestor/configs/evals.py": {
+"size": 1766,
+"mtime_ns": 1795219200000000000,
+"sha256": "19d1289805d711dac85aa2b422b18cade9da4cee9a922a15f46e7aa2b1930279"
+},
+"/rgf/code/rgf_code/repo/nestor/configs/experiment.py": {
+"size": 834,
+"mtime_ns": 1795219200000000000,
+"sha256": "a0b1f27399e23a7d3e45804b6c5caaa1308127dc6fcce1ab47c7c05fa0dfe0c3"
+},
+"/rgf/code/rgf_code/repo/nestor/configs/jobs.py": {
+"size": 5983,
+"mtime_ns": 1795219200000000000,
+"sha256": "18b911e53a1463e5c815eaad2c98110bfd0502e216d180f1f14dd4e60bf99054"
+},
+"/rgf/code/rgf_code/repo/nestor/configs/losses.py": {
+"size": 2495,
+"mtime_ns": 1795219200000000000,
+"sha256": "d914b78ba626cfdf91decaef77702f6530608f039ad4a1c3122da6600bdf32f3"
+},
+"/rgf/code/rgf_code/repo/nestor/configs/optim.py": {
+"size": 3398,
+"mtime_ns": 1795219200000000000,
+"sha256": "61e301b440da0bd4fe9b07ffe1478778cc6061ffc711d9f4bf214235fbe2283d"
+},
+"/rgf/code/rgf_code/repo/nestor/configs/reference_mup.py": {
+"size": 4039,
+"mtime_ns": 1795219200000000000,
+"sha256": "eea13991180633619ec816f67bdffb096f613bad10fafb73fe4510f974f12aed"
+},
+"/rgf/code/rgf_code/repo/nestor/configs/sched.py": {
+"size": 3746,
+"mtime_ns": 1795219200000000000,
+"sha256": "3f6aadc1bd3d89379e12f3c785ae1e0312c5b7f0454cd7aab3fde040993eb4ad"
+},
+"/rgf/code/rgf_code/repo/nestor/constants.py": {
+"size": 69,
+"mtime_ns": 1795219200000000000,
+"sha256": "31a584981dc331447ca31c32553840094cf7e8bfd5d15e89391b023335c1e4a7"
+},
+"/rgf/code/rgf_code/repo/nestor/continual/__init__.py": {
+"size": 1245,
+"mtime_ns": 1795219200000000000,
+"sha256": "d6ca702f395ccf49e31eeaecd5cdaf1384d651203d27dec459815bd96e705bed"
+},
+"/rgf/code/rgf_code/repo/nestor/continual/adaptation.py": {
+"size": 11239,
+"mtime_ns": 1795219200000000000,
+"sha256": "457058fb9752f9e2030c9b824583b2d99f0a54772767afc2a216d6cda642123f"
+},
+"/rgf/code/rgf_code/repo/nestor/continual/extension.py": {
+"size": 15134,
+"mtime_ns": 1795219200000000000,
+"sha256": "bbdb955042198c4bb29448220cf013217e4b15118338e6d8ea8904b9ca3edf06"
+},
+"/rgf/code/rgf_code/repo/nestor/continual/flops.py": {
+"size": 9740,
+"mtime_ns": 1795219200000000000,
+"sha256": "800620bf87036421f56d4f83fe4b18859b465ec3a66270fdb94bffabc3c4b0f8"
+},
+"/rgf/code/rgf_code/repo/nestor/data/__init__.py": {
+"size": 321,
+"mtime_ns": 1795219200000000000,
+"sha256": "95f1a860cf47004cf31e4a2e970c85ff56075f2dd4e908b2e1cd5683d2ad6366"
+},
+"/rgf/code/rgf_code/repo/nestor/data/datasets.py": {
+"size": 5653,
+"mtime_ns": 1795219200000000000,
+"sha256": "e7389c6ee3200b0cb765758a9623958d952dd8e2d372f1d0e42c6526833fa85f"
+},
+"/rgf/code/rgf_code/repo/nestor/data/seen_subset.py": {
+"size": 13729,
+"mtime_ns": 1795219200000000000,
+"sha256": "6acdf6abd595979e20be8aa830c6b1383697c50b7d76e92f5e7e403e9953da12"
+},
+"/rgf/code/rgf_code/repo/nestor/data/token_documents.py": {
+"size": 10288,
+"mtime_ns": 1795219200000000000,
+"sha256": "d82704ff1c9ec4a7b137e72b08a3cba31ee97549720c4f1d327569afd566ad5c"
+},
+"/rgf/code/rgf_code/repo/nestor/eval/__init__.py": {
+"size": 477,
+"mtime_ns": 1795219200000000000,
+"sha256": "f61904e49be9a49c78b479539294e2f1713b219cef720fd4a561d28c4f647963"
+},
+"/rgf/code/rgf_code/repo/nestor/eval/checkpoint.py": {
+"size": 4392,
+"mtime_ns": 1795219200000000000,
+"sha256": "1ef4a6b827bf9bc4334ad021b43f3555b3bb536ff6a04c68bf1c551ef866293a"
+},
+"/rgf/code/rgf_code/repo/nestor/eval/long_context.py": {
+"size": 10040,
+"mtime_ns": 1795219200000000000,
+"sha256": "2f568b9a19537801fd0a7758854d1f5ee27a02c671c0869472b84b0841cf2a34"
+},
+"/rgf/code/rgf_code/repo/nestor/eval/metrics.py": {
+"size": 10858,
+"mtime_ns": 1795219200000000000,
+"sha256": "956e58c92cc720acde76e731449a41f37b7c69b8f2bf19d6c64cc6b5bf3ff595"
+},
+"/rgf/code/rgf_code/repo/nestor/eval/suite.py": {
+"size": 8909,
+"mtime_ns": 1795219200000000000,
+"sha256": "007162d7147e391e88e319a9b1253fc473776e47c7f3e6f20a9fc418a7b8a610"
+},
+"/rgf/code/rgf_code/repo/nestor/experiments/__init__.py": {
+"size": 256,
+"mtime_ns": 1795219200000000000,
+"sha256": "1db49526ef96cc0932052b684ddd41849df321f0799d61a7d95b3b00b3839773"
+},
+"/rgf/code/rgf_code/repo/nestor/experiments/pretrain.py": {
+"size": 23724,
+"mtime_ns": 1795219200000000000,
+"sha256": "7376b60e9770a98c671408c33519520a2d8917a12b3c12670511f271af9ab35c"
+},
+"/rgf/code/rgf_code/repo/nestor/experiments/registry.py": {
+"size": 2284,
+"mtime_ns": 1795219200000000000,
+"sha256": "a90eba7e01f957c5090eeb9c75ac3fdf6af086c0f0383cfa24ba1d2838b7bb35"
+},
+"/rgf/code/rgf_code/repo/nestor/heads/__init__.py": {
+"size": 377,
+"mtime_ns": 1795219200000000000,
+"sha256": "d9e411cac4053e3ab0dc7c5fe6177ebb364cc86468294e2b5d985f62c3ae51a7"
+},
+"/rgf/code/rgf_code/repo/nestor/heads/base.py": {
+"size": 2864,
+"mtime_ns": 1795219200000000000,
+"sha256": "c17738afcf3f910f9ceeec057c99cb608ec819ce6ee840be02b7245aa3506aa0"
+},
+"/rgf/code/rgf_code/repo/nestor/heads/language_modeling.py": {
+"size": 4104,
+"mtime_ns": 1795219200000000000,
+"sha256": "0c1f8efd12221322e8b233b789e218efce3baac01c53ed990d82a0f06c90ff81"
+},
+"/rgf/code/rgf_code/repo/nestor/models/__init__.py": {
+"size": 475,
+"mtime_ns": 1795219200000000000,
+"sha256": "dec7fa4adca3b5ab5b4e1c5a8fd6d85a9f9ad4f06119fcae23dc3232b5dde03f"
+},
+"/rgf/code/rgf_code/repo/nestor/models/base.py": {
+"size": 5121,
+"mtime_ns": 1795219200000000000,
+"sha256": "e2028c89fdea75cacfe623c9a690147edeaaf792ee26a18e5bf35b3b1914ba9b"
+},
+"/rgf/code/rgf_code/repo/nestor/models/sequence.py": {
+"size": 6200,
+"mtime_ns": 1795219200000000000,
+"sha256": "886d1b5a0e1f00ab9b615ef8c466dd7f95e4939b1cfae0345dbf450cb2c1e4ab"
+},
+"/rgf/code/rgf_code/repo/nestor/pipelines/__init__.py": {
+"size": 250,
+"mtime_ns": 1795219200000000000,
+"sha256": "852d033cf58d6a5f5e4ac2663272be964a6b4502e2a1dec41d046c8e2e2a4bab"
+},
+"/rgf/code/rgf_code/repo/nestor/pipelines/base.py": {
+"size": 8358,
+"mtime_ns": 1795219200000000000,
+"sha256": "9b757204d5c363233b4e19aac2d8f7e87536fff7d3216fe6f8096377b3b75943"
+},
+"/rgf/code/rgf_code/repo/nestor/pipelines/eval.py": {
+"size": 4964,
+"mtime_ns": 1795219200000000000,
+"sha256": "c244de1ae459e6fe77911784d1dd36ef89d6d7c583f37228342942e4232d282b"
+},
+"/rgf/code/rgf_code/repo/nestor/pipelines/train.py": {
+"size": 20042,
+"mtime_ns": 1795219200000000000,
+"sha256": "c3e7c367e7dbed6796b7b062fb7cd54880c009aa0ccacfbf1943ebf86c213881"
+},
+"/rgf/code/rgf_code/repo/nestor/scaling/__init__.py": {
+"size": 955,
+"mtime_ns": 1795219200000000000,
+"sha256": "3dffc9eaf58a4ad8a675c11711996f8d4647f9499c4ebf39dbb5d20f5ff594c9"
+},
+"/rgf/code/rgf_code/repo/nestor/scaling/bf16_master.py": {
+"size": 10368,
+"mtime_ns": 1795219200000000000,
+"sha256": "3917cfd377cf942e539c04ff224631cf0f93300493907f8f98198a7b2ff0850a"
+},
+"/rgf/code/rgf_code/repo/nestor/scaling/blocks.py": {
+"size": 16692,
+"mtime_ns": 1795219200000000000,
+"sha256": "8bce5eaf494cf9d20b23fafbc0a2a95aef1e8a6b123fe2f7bbeb5a63fd37d6bb"
+},
+"/rgf/code/rgf_code/repo/nestor/scaling/muon.py": {
+"size": 30760,
+"mtime_ns": 1795219200000000000,
+"sha256": "7ca725ca34850066c5c2ddd76fadec107f1bcc1ae14603783a8692216eedfea6"
+},
+"/rgf/code/rgf_code/repo/nestor/scaling/reference_mup.py": {
+"size": 14111,
+"mtime_ns": 1795219200000000000,
+"sha256": "9037cfcf060d8c8dbe92b8ebffe5961b4d08799c475a5f5ae40993fef4ab36ca"
+},
+"/rgf/code/rgf_code/repo/nestor/train/__init__.py": {
+"size": 27,
+"mtime_ns": 1795219200000000000,
+"sha256": "5c11171767fcbe7763d98d5f1e0dce5b2e4f8fe151c577bfcf3d4564b05ae57f"
+},
+"/rgf/code/rgf_code/repo/nestor/train/activation_offload.py": {
+"size": 14668,
+"mtime_ns": 1795219200000000000,
+"sha256": "49755ac2ee0d9c76f45e03d4de88dc8d97bf00802d0ae1462a1e93da57cc513b"
+},
+"/rgf/code/rgf_code/repo/nestor/train/checkpoint.py": {
+"size": 14479,
+"mtime_ns": 1795219200000000000,
+"sha256": "3d098eafc8c3159fdf1f9478ec6f324949702cd271f8432ef7b2b435fc4a2841"
+},
+"/rgf/code/rgf_code/repo/nestor/train/flop_formulas.py": {
+"size": 3383,
+"mtime_ns": 1795219200000000000,
+"sha256": "ad40e5f94502592ab79fe9a57a107646ed3340b794e0bf002cc2b42a812dff2c"
+},
+"/rgf/code/rgf_code/repo/nestor/train/frozen_routers.py": {
+"size": 7376,
+"mtime_ns": 1795219200000000000,
+"sha256": "3bf5795e91902478c4ec031c1b4a1780216543c48c945b03dd4e739bd6ae20cf"
+},
+"/rgf/code/rgf_code/repo/nestor/train/losses.py": {
+"size": 18905,
+"mtime_ns": 1795219200000000000,
+"sha256": "de8c0d3a462014a6533e609e75a169c01b14cedf70ac0efd0954b87ea14ef537"
+},
+"/rgf/code/rgf_code/repo/nestor/train/oom_snapshot.py": {
+"size": 5601,
+"mtime_ns": 1795219200000000000,
+"sha256": "78b4a0c511d45c25cbc71c3128a58a47fd4287eb32bea463e79dd752a2bdce87"
+},
+"/rgf/code/rgf_code/repo/nestor/train/optim.py": {
+"size": 17742,
+"mtime_ns": 1795219200000000000,
+"sha256": "bb3db55e3ffe927f956caf4bd18eaed94fe869cb24c3c64502af14cb44c28506"
+},
+"/rgf/code/rgf_code/repo/nestor/train/trainer.py": {
+"size": 57313,
+"mtime_ns": 1795219200000000000,
+"sha256": "c83b44266ca4c9c4f772a085d3dfa7a872bd1956e6c110a4069332fc46c3a4c2"
+},
+"/rgf/code/rgf_code/repo/nestor/utils/__init__.py": {
+"size": 811,
+"mtime_ns": 1795219200000000000,
+"sha256": "62d986ce0c6514ed6fd66dec9845881c7123e5bc177fa6205c148e682813621a"
+},
+"/rgf/code/rgf_code/repo/nestor/utils/batches.py": {
+"size": 2205,
+"mtime_ns": 1795219200000000000,
+"sha256": "c250767d53e67ef8403015790817f55097077bde06b4e5df185463e397029b24"
+},
+"/rgf/code/rgf_code/repo/nestor/utils/distributed.py": {
+"size": 19077,
+"mtime_ns": 1795219200000000000,
+"sha256": "e068447f0ecf457368f1f7ec1eb288c5749c82fd3b4f5203350f1f430d7dc7b8"
+},
+"/rgf/code/rgf_code/repo/nestor/utils/logging.py": {
+"size": 2068,
+"mtime_ns": 1795219200000000000,
+"sha256": "6382341e983571218ab12522fda5a304310616430e887a2fdd0d52ad4cef826d"
+},
+"/rgf/code/rgf_code/repo/nestor/utils/mlp.py": {
+"size": 3977,
+"mtime_ns": 1795219200000000000,
+"sha256": "3f39eeceba94bcb940b98876d83661f08669d19b28e76b269261ab084757a22f"
+},
+"/rgf/code/rgf_code/repo/nestor/utils/repo_snapshot.py": {
+"size": 2656,
+"mtime_ns": 1795219200000000000,
+"sha256": "b158d09dbea97bbbb77a2b8e8a0ef2a8e805ddb9b1e19170f0316a05fd2a4271"
+},
+"/rgf/code/rgf_code/repo/nestor/utils/seed.py": {
+"size": 1068,
+"mtime_ns": 1795219200000000000,
+"sha256": "4146cd92b423f23fe4cd2c00894464cee14a20f6462e3280e4cfef2b9d935163"
+},
+"/rgf/code/rgf_code/repo/nestor/utils/timing.py": {
+"size": 493,
+"mtime_ns": 1795219200000000000,
+"sha256": "f43f82b241f7d1af0929223ef338d3089e5b0f9063c2fa2eaf511abc91250dfe"
+},
+"/rgf/code/rgf_code/repo/pyproject.toml": {
+"size": 985,
+"mtime_ns": 1795219200000000000,
+"sha256": "7d37c6d1c117db2178e21a5c53320a3e7fc2ca9af220c4e82c929cc54e8da574"
+},
+"/rgf/code/rgf_code/repo/scripts/build_replay_mix.py": {
+"size": 2263,
+"mtime_ns": 1795219200000000000,
+"sha256": "45b7656db4cfd6ef3d9c77398ad807a7b9fc75fbf94ad2057f6f7a5e39a7fe5e"
+},
+"/rgf/code/rgf_code/repo/scripts/build_seen_subset.py": {
+"size": 3987,
+"mtime_ns": 1795219200000000000,
+"sha256": "ffb8b7699ad7824dead23c26f2e9f0f0974f11c527b8a0db5e705247006d8180"
+},
+"/rgf/code/rgf_code/repo/scripts/check_frozen_routers.py": {
+"size": 5659,
+"mtime_ns": 1795219200000000000,
+"sha256": "0363e2ca4f59e6e791ce02ada206224cd9458586f7eead5017b84635056f52d5"
+},
+"/rgf/code/rgf_code/repo/scripts/eval_heldout.py": {
+"size": 3933,
+"mtime_ns": 1795219200000000000,
+"sha256": "56b911842c812d2225610bf19d034565491aedf3a14a83b00889e74bb9fecbdb"
+},
+"/rgf/code/rgf_code/repo/scripts/eval_long_context.py": {
+"size": 6768,
+"mtime_ns": 1795219200000000000,
+"sha256": "9ce41ab6284498204ad6d39f631d416010d982ceab0c28afff83a6910bbec42a"
+},
+"/rgf/code/rgf_code/repo/scripts/lib/speed_stack.sh": {
+"size": 2723,
+"mtime_ns": 1795219200000000000,
+"sha256": "3e1f2eeeea493594169ecd4676cd041193b7c5e81daacc711cb69e5e7b3d1267"
+},
+"/rgf/code/rgf_code/repo/scripts/preprocess_dclm.py": {
+"size": 7881,
+"mtime_ns": 1795219200000000000,
+"sha256": "3520ded6e7dd38e0288936028aea19af7ba0db5741ca0470fbef4bdb97546f35"
+},
+"/rgf/code/rgf_code/repo/scripts/preprocess_text_bin.py": {
+"size": 5141,
+"mtime_ns": 1795219200000000000,
+"sha256": "8979798afba5197c448ecf40a96c211ba06a54ab416e765fe1aa27695e8de629"
+},
+"/rgf/code/rgf_code/repo/scripts/slurm_adapt.sh": {
+"size": 4590,
+"mtime_ns": 1795219200000000000,
+"sha256": "5140421bb4349c79d59e92d0da42b77384cf23fbb3cd6242f896d6ea265736bb"
+},
+"/rgf/code/rgf_code/repo/scripts/slurm_eval.sh": {
+"size": 1479,
+"mtime_ns": 1795219200000000000,
+"sha256": "44a63103e0ecc27b6f5456fd5f2505bb77b696d3e57b9417020cfedf2330a861"
+},
+"/rgf/code/rgf_code/repo/scripts/slurm_eval_long_context.sh": {
+"size": 4885,
+"mtime_ns": 1795219200000000000,
+"sha256": "943b601b6b68910693b3951eb2af5a868703e6fac6cd262665b7dbd209332704"
+},
+"/rgf/code/rgf_code/repo/scripts/slurm_extend.sh": {
+"size": 5219,
+"mtime_ns": 1795219200000000000,
+"sha256": "0161db55ea134ad06579cad4e6e0b7aa28115b2476f6fd9d68270c94dd1a7839"
+},
+"/rgf/code/rgf_code/repo/scripts/slurm_prep_domain_data.sh": {
+"size": 5156,
+"mtime_ns": 1795219200000000000,
+"sha256": "34c8d133e30a02e75421812260156e38e328bcfc0c059302c3657e612535cd33"
+},
+"/rgf/code/rgf_code/repo/scripts/slurm_prep_long_context_data.sh": {
+"size": 3386,
+"mtime_ns": 1795219200000000000,
+"sha256": "260b6c06f061db8c2e7ae0bc8341fdaad3f25bcedf3fbf6b24808e3d90f733ad"
+},
+"/rgf/code/rgf_code/repo/scripts/slurm_preprocess.sh": {
+"size": 1386,
+"mtime_ns": 1795219200000000000,
+"sha256": "4b46aa362d3edc5644971ac08f79db98a684c9325c51c5c9309cb155a075c2c9"
+},
+"/rgf/code/rgf_code/repo/scripts/slurm_pretrain.sh": {
+"size": 2478,
+"mtime_ns": 1795219200000000000,
+"sha256": "330e59409bc0e358128d33edbed7a6e3a6bb921766d307a1cb8b0f370c2f339f"
+},
+"/rgf/code/rgf_code/repo/tests/__init__.py": {
+"size": 25,
+"mtime_ns": 1795219200000000000,
+"sha256": "31256ce878c30fb3e7899c84f6d0cd3836024707bee9703a1ed8af02a4506d40"
+},
+"/rgf/code/rgf_code/repo/tests/test_activation_checkpointing.py": {
+"size": 11184,
+"mtime_ns": 1795219200000000000,
+"sha256": "79d886097ac5bf82fef101412d5a05d3a6987c9d67679715775f923479853968"
+},
+"/rgf/code/rgf_code/repo/tests/test_activation_checkpointing_routed.py": {
+"size": 10367,
+"mtime_ns": 1795219200000000000,
+"sha256": "c367b72483c076fa7ddcc81dd2e88d5345d7120586c2fcb783240dedea0e85b4"
+},
+"/rgf/code/rgf_code/repo/tests/test_activation_offload_cache.py": {
+"size": 3543,
+"mtime_ns": 1795219200000000000,
+"sha256": "864b2fc11a2d2b28214ab7ded6dc4d1a19f7878c8cd51ac2eff18be440f9f5d2"
+},
+"/rgf/code/rgf_code/repo/tests/test_attention_dispatch.py": {
+"size": 5452,
+"mtime_ns": 1795219200000000000,
+"sha256": "c5005c562b3e94e946bf6b80c471227d4cd2fa3000ed09af833f626b85b48204"
+},
+"/rgf/code/rgf_code/repo/tests/test_attention_head_split.py": {
+"size": 3356,
+"mtime_ns": 1795219200000000000,
+"sha256": "2e50b2ce2459d2513cdf393dbbba03d53369274f75c93805e39241dbfb8df185"
+},
+"/rgf/code/rgf_code/repo/tests/test_attn_res.py": {
+"size": 25748,
+"mtime_ns": 1795219200000000000,
+"sha256": "1509f7d0c6317b3f202b919d7c9f69da86e2a47b7370858adab84169bdbbc62a"
+},
+"/rgf/code/rgf_code/repo/tests/test_batched_router.py": {
+"size": 11027,
+"mtime_ns": 1795219200000000000,
+"sha256": "95611bb68abf211bc6ef7af6617b79e6065915f815f3e15db28aa2c6713d187b"
+},
+"/rgf/code/rgf_code/repo/tests/test_bf16_master.py": {
+"size": 11192,
+"mtime_ns": 1795219200000000000,
+"sha256": "2760a3913f61e3b90e63c65337b708f80dfdf32c6a751dda5643c4482ff53aff"
+},
+"/rgf/code/rgf_code/repo/tests/test_block_attention_residual.py": {
+"size": 6849,
+"mtime_ns": 1795219200000000000,
+"sha256": "d0adf6c00f89efe2915cecc225e2fa1d81331c524b8d20d27e81003bc707043b"
+},
+"/rgf/code/rgf_code/repo/tests/test_capacity_bucketing.py": {
+"size": 8422,
+"mtime_ns": 1795219200000000000,
+"sha256": "09a8af9796cbe1519168c5cbc0002531288cd840624c8a9a124181d9eb0fc23d"
+},
+"/rgf/code/rgf_code/repo/tests/test_causal_full_qchunk.py": {
+"size": 2661,
+"mtime_ns": 1795219200000000000,
+"sha256": "7ce330b227b40e0b30370047be97ea31a78b3397904e5b121294162b76246bee"
+},
+"/rgf/code/rgf_code/repo/tests/test_checkpoint_loading.py": {
+"size": 7940,
+"mtime_ns": 1795219200000000000,
+"sha256": "8fec165f23b04b0add31f5e30170ca4cfdc2613f2b4b34a930086582a4b5da53"
+},
+"/rgf/code/rgf_code/repo/tests/test_checkpoint_split.py": {
+"size": 14414,
+"mtime_ns": 1795219200000000000,
+"sha256": "5b4f7970e9481ca8d5720f5929d8e34e3671c759ba5ce54df6871cdbe2e70dce"
+},
+"/rgf/code/rgf_code/repo/tests/test_chunked_ce.py": {
+"size": 4175,
+"mtime_ns": 1795219200000000000,
+"sha256": "306db51764c219bb806b84135db8ac691723c39531f6ac7273ce789215ce8fb7"
+},
+"/rgf/code/rgf_code/repo/tests/test_column_aggregate_residual.py": {
+"size": 26319,
+"mtime_ns": 1795219200000000000,
+"sha256": "13d193ea98c301e6df43f2de20d3b4b696e0232991b2f054a847091f21b9fe09"
+},
+"/rgf/code/rgf_code/repo/tests/test_column_gain_init.py": {
+"size": 34265,
+"mtime_ns": 1795219200000000000,
+"sha256": "dcbd336474e9e32f4e82c93375ab311a693d6509bf2483e5940187b70915167b"
+},
+"/rgf/code/rgf_code/repo/tests/test_column_residual.py": {
+"size": 38679,
+"mtime_ns": 1795219200000000000,
+"sha256": "6229de1a955440bb5a142a3550617817d75119957f7b1e1d89134d1e1475c5aa"
+},
+"/rgf/code/rgf_code/repo/tests/test_column_residual_pools.py": {
+"size": 11730,
+"mtime_ns": 1795219200000000000,
+"sha256": "dd84065ec6fd66969cbf729d811fb5049b5104a04797ca7b43858a3776ad7b50"
+},
+"/rgf/code/rgf_code/repo/tests/test_column_slot_updates.py": {
+"size": 12449,
+"mtime_ns": 1795219200000000000,
+"sha256": "b32b5cbaaa9beef07f4ecaaee0c782dbbd617a0838e23fc147cc9aaec59f7f7c"
+},
+"/rgf/code/rgf_code/repo/tests/test_continual_protocol.py": {
+"size": 16932,
+"mtime_ns": 1795219200000000000,
+"sha256": "a869c5b12c5d24b3089dd5c86e827b5843c351a1dad54c821e3c681d86da8173"
+},
+"/rgf/code/rgf_code/repo/tests/test_dense_tail_attention.py": {
+"size": 9743,
+"mtime_ns": 1795219200000000000,
+"sha256": "cf267df4fe51b2c6dd370c3fe65ad256e33ab1f9c2eaba30b1f6b7dd04015f90"
+},
+"/rgf/code/rgf_code/repo/tests/test_depth_key_cache.py": {
+"size": 21052,
+"mtime_ns": 1795219200000000000,
+"sha256": "a7ddc791121fb0692b6be80a875d783b7122a62ed2727aac14f935a8349381d1"
+},
+"/rgf/code/rgf_code/repo/tests/test_distributed_data.py": {
+"size": 2340,
+"mtime_ns": 1795219200000000000,
+"sha256": "5c2a629e2353e857bcbeb82c8514989064047b3f304aff54a0c03d500cb8fb12"
+},
+"/rgf/code/rgf_code/repo/tests/test_eval_metrics.py": {
+"size": 8024,
+"mtime_ns": 1795219200000000000,
+"sha256": "96a2dce79f5a5ffbc69279e5071744150b516ec969c00ba37df00314bfe41a78"
+},
+"/rgf/code/rgf_code/repo/tests/test_expert_pools.py": {
+"size": 35221,
+"mtime_ns": 1795219200000000000,
+"sha256": "968faf6f68a3f05cb346a8c8949cf558f78831caa76b513fb252ca87e997463c"
+},
+"/rgf/code/rgf_code/repo/tests/test_expert_pools_private_only.py": {
+"size": 28430,
+"mtime_ns": 1795219200000000000,
+"sha256": "68a38d6315c59feca2317a9d276875fe3e1030d30f1b584fa6918a609a6c9c8c"
+},
+"/rgf/code/rgf_code/repo/tests/test_flop_formulas.py": {
+"size": 4765,
+"mtime_ns": 1795219200000000000,
+"sha256": "b481eeb281a3ef88674a7d66befdba1705dda862eaeccb407a02e9f125f1aa8a"
+},
+"/rgf/code/rgf_code/repo/tests/test_frozen_routers.py": {
+"size": 10569,
+"mtime_ns": 1795219200000000000,
+"sha256": "2a7b32b8e518224746f9aca6b5f890e4cff608a03b5cccc70ac4e352e71a4404"
+},
+"/rgf/code/rgf_code/repo/tests/test_fsdp2.py": {
+"size": 5326,
+"mtime_ns": 1795219200000000000,
+"sha256": "dd6e3958bfd7ba0fddf3da0673eb34234e8ede5e81f41ff67c11bfd75c1512b7"
+},
+"/rgf/code/rgf_code/repo/tests/test_fused_head_ce.py": {
+"size": 6134,
+"mtime_ns": 1795219200000000000,
+"sha256": "b1e0702355120ad688112ad5f5cefc7ded1c3e9ea21b5654c1dd764528c43f6a"
+},
+"/rgf/code/rgf_code/repo/tests/test_fused_head_ddp.py": {
+"size": 7136,
+"mtime_ns": 1795219200000000000,
+"sha256": "ec5f218896a06322969a95a5d9da0da1b41f7a7fe71fc9da263e1ced65f1dac3"
+},
+"/rgf/code/rgf_code/repo/tests/test_gathered_causal_flash.py": {
+"size": 16329,
+"mtime_ns": 1795219200000000000,
+"sha256": "aca85f8c7684975ab68e7aee54b2996b6e036caeb020e8e8114bc32cdf2d3649"
+},
+"/rgf/code/rgf_code/repo/tests/test_grouped_attn_bmm.py": {
+"size": 31393,
+"mtime_ns": 1795219200000000000,
+"sha256": "a98a604ec0b25cde8942289e3313d1b530bff433e827c82030269d784b6b878d"
+},
+"/rgf/code/rgf_code/repo/tests/test_grouped_attn_bmm_fallback.py": {
+"size": 16131,
+"mtime_ns": 1795219200000000000,
+"sha256": "765bde49f7041f4dee4374571bfab1830b0221d4ce71f21ec8a0c96e0e63b7d9"
+},
+"/rgf/code/rgf_code/repo/tests/test_grouped_mm_fused_gate.py": {
+"size": 5831,
+"mtime_ns": 1795219200000000000,
+"sha256": "589e9e3fed87cd7544bbf982caf0b23536c24e594959beba84a1eecc3cc4c64a"
+},
+"/rgf/code/rgf_code/repo/tests/test_grouped_proj_bmm.py": {
+"size": 29092,
+"mtime_ns": 1795219200000000000,
+"sha256": "86706904ff0a65f4cae71bc93a3711bdd3388b805916113aec5e31da45a4e6d1"
+},
+"/rgf/code/rgf_code/repo/tests/test_init_state_filter.py": {
+"size": 3261,
+"mtime_ns": 1795219200000000000,
+"sha256": "cf286308143a20039d4f833f91f720339f76e4ebaff128588fa18b055fb2a4d4"
+},
+"/rgf/code/rgf_code/repo/tests/test_kimi_depth_read.py": {
+"size": 34153,
+"mtime_ns": 1795219200000000000,
+"sha256": "0ea56dce92193fbf381a4416cdb9e1916edfe933f4643d46229f4eab3c0f9a50"
+},
+"/rgf/code/rgf_code/repo/tests/test_language_modeling.py": {
+"size": 6032,
+"mtime_ns": 1795219200000000000,
+"sha256": "34778fe0115fb580beff409fa957074b7d947478da290704f2061e0b47f0b800"
+},
+"/rgf/code/rgf_code/repo/tests/test_long_context_eval.py": {
+"size": 7219,
+"mtime_ns": 1795219200000000000,
+"sha256": "fa6ae209945162da93c4a5ee36215fc21dbac0efd8420d06352095e973535362"
+},
+"/rgf/code/rgf_code/repo/tests/test_models.py": {
+"size": 5539,
+"mtime_ns": 1795219200000000000,
+"sha256": "db394366a98b847056c296e6b5599203cdde015ae8e0fd33f4842b1b9474f6da"
+},
+"/rgf/code/rgf_code/repo/tests/test_muon_shard.py": {
+"size": 10390,
+"mtime_ns": 1795219200000000000,
+"sha256": "68bd4484651d9712535d223f8150f051427c2b374f8e3cefe2ccbbfd8f1d5f76"
+},
+"/rgf/code/rgf_code/repo/tests/test_native_stacked_banks.py": {
+"size": 13848,
+"mtime_ns": 1795219200000000000,
+"sha256": "211de4a1313ba4edfd3a9e5565edf20b78e2492b46ff8312ea01260f0ea5d7c9"
+},
+"/rgf/code/rgf_code/repo/tests/test_nestor.py": {
+"size": 26593,
+"mtime_ns": 1795219200000000000,
+"sha256": "57a3a12d0e6e85f7201c3180e027cb75457fae8c35d8e0a17df16c60144c9fc4"
+},
+"/rgf/code/rgf_code/repo/tests/test_nestor_config.py": {
+"size": 2502,
+"mtime_ns": 1795219200000000000,
+"sha256": "34e0d3c5ac48bf2bd902c735e16ec93571d4a23e4f50942dcd07a796d036b0c2"
+},
+"/rgf/code/rgf_code/repo/tests/test_oom_snapshot.py": {
+"size": 3273,
+"mtime_ns": 1795219200000000000,
+"sha256": "71dbcbd490137c70549e1f82a8b06bb8ae5daa13933b95e422ed9cdab34ee6bf"
+},
+"/rgf/code/rgf_code/repo/tests/test_packed_column_attention.py": {
+"size": 26676,
+"mtime_ns": 1795219200000000000,
+"sha256": "42c2126b84913050eb8a2aef73cfb532a0c449ba5ca2ff9a87689e45830f9388"
+},
+"/rgf/code/rgf_code/repo/tests/test_packed_pointwise.py": {
+"size": 8573,
+"mtime_ns": 1795219200000000000,
+"sha256": "14d95707bb5996fce498823b3b9c68d4e040cf163b788b85ba78c33e99e681a1"
+},
+"/rgf/code/rgf_code/repo/tests/test_packed_varlen_layer.py": {
+"size": 12399,
+"mtime_ns": 1795219200000000000,
+"sha256": "c30656b20899ec7c1ce4df2b29fa29e17bf23938aa467a9b4e9b02943e5bf042"
+},
+"/rgf/code/rgf_code/repo/tests/test_pretrain_arms.py": {
+"size": 17838,
+"mtime_ns": 1795219200000000000,
+"sha256": "2987371ca4be18cbf2f88039a78bb3ef5ad15a362ff8b1c7908eb84bc5d8e154"
+},
+"/rgf/code/rgf_code/repo/tests/test_reference_mup.py": {
+"size": 13507,
+"mtime_ns": 1795219200000000000,
+"sha256": "f863d09f54b151dcc1f39c64b7b1fab01b554da297e3a94eaff09dbc5fd8e58b"
+},
+"/rgf/code/rgf_code/repo/tests/test_reference_recipe.py": {
+"size": 3582,
+"mtime_ns": 1795219200000000000,
+"sha256": "82a5d370ae9c0d46d87bbef8ff4f88b7d13fdf7706bef5e0dbc4ec844acb5407"
+},
+"/rgf/code/rgf_code/repo/tests/test_resume_fastforward.py": {
+"size": 3021,
+"mtime_ns": 1795219200000000000,
+"sha256": "cb3513eae59e4db01cef0409d11080fe1c60694da0a091448b63f05e7a4712ed"
+},
+"/rgf/code/rgf_code/repo/tests/test_router_noise_predraw.py": {
+"size": 7632,
+"mtime_ns": 1795219200000000000,
+"sha256": "7dcb61ad0d63c3fca147453a2715349e07402d233f5beacd74b3e058b9362a3e"
+},
+"/rgf/code/rgf_code/repo/tests/test_scaling.py": {
+"size": 8482,
+"mtime_ns": 1795219200000000000,
+"sha256": "6f00d358a17980fcd093d8c0327184064b6c4222b9a49a17f7ac6857c6f8fecf"
+},
+"/rgf/code/rgf_code/repo/tests/test_seen_subset.py": {
+"size": 14027,
+"mtime_ns": 1795219200000000000,
+"sha256": "f46a4a52ce3a22b763b5a6610268dce9605bf1301597d8f82711fe27de83f8fc"
+},
+"/rgf/code/rgf_code/repo/tests/test_stacked_expert_banks.py": {
+"size": 16200,
+"mtime_ns": 1795219200000000000,
+"sha256": "0c58caf1a8ba34ce191a0b26744d00a945247c1268591bd900074339afac51ab"
+},
+"/rgf/code/rgf_code/repo/tests/test_text_pipeline.py": {
+"size": 5380,
+"mtime_ns": 1795219200000000000,
+"sha256": "db2cab95647909193e66e40d69580b957ebe09608a3165b9e2b143eb545a460e"
+},
+"/rgf/code/rgf_code/repo/tests/test_token_documents.py": {
+"size": 5707,
+"mtime_ns": 1795219200000000000,
+"sha256": "5d2b249368dca3757748003fa8bd1266b809ed154dee4084985b34a9be39c107"
+},
+"/rgf/code/rgf_code/repo/tests/test_trainer.py": {
+"size": 3753,
+"mtime_ns": 1795219200000000000,
+"sha256": "bcf040c9ae381f598b106d5f24df5c7c116a3e7c6f4abd1b1efbdf9d2f58a469"
+},
+"/rgf/code/rgf_code/repo/tests/test_trainer_no_sync.py": {
+"size": 5147,
+"mtime_ns": 1795219200000000000,
+"sha256": "4ab9e3bc33938f122246bc1780e9fd0d004ad3f6f1a561b768829be2b555373c"
+},
+"/rgf/code/rgf_code/repo/tests/test_triton_expert_dispatch.py": {
+"size": 21301,
+"mtime_ns": 1795219200000000000,
+"sha256": "500fab566fe74f599cac14914ad97632cc515197cc325ca72e7c25dafdab75d1"
+},
+"/rgf/code/rgf_code/repo/tests/test_triton_index_build.py": {
+"size": 8247,
+"mtime_ns": 1795219200000000000,
+"sha256": "1640a872f564e35bfe536d1d100988e947d762b3f7f2ab483a57456fef15d945"
+},
+"/rgf/code/rgf_code/repo/tests/test_triton_packed_attn.py": {
+"size": 22624,
+"mtime_ns": 1795219200000000000,
+"sha256": "d3d92fd793856612e1e8c7b95f1f7f7ed370ece23b62c6f8d702f37863ed36cf"
+},
+"/rgf/code/rgf_code/repo/tests/test_trivial_mask_contract.py": {
+"size": 12468,
+"mtime_ns": 1795219200000000000,
+"sha256": "0a2b6c55d10a215f8082c8e1319b96c5fc53119cdac5991e75275028064feb11"
+},
+"/rgf/code/rgf_code/repo/tests/test_varlen_gathered.py": {
+"size": 11496,
+"mtime_ns": 1795219200000000000,
+"sha256": "a577581621851192b18e0bb176d50de74646c8e13638fa723275443c01479b8d"
+},
+"/rgf/code/rgf_code/repo/uv.lock": {
+"size": 317111,
+"mtime_ns": 1795219200000000000,
+"sha256": "0ec8253aa3187d947ba05a61a85f7486b709af2864b002d232ca39284b4f35c4"
+},
+"/rgf/code/rgf_code/repo/website/README.md": {
+"size": 2040,
+"mtime_ns": 1795219200000000000,
+"sha256": "890172c4e38cca1d538f6da2fceff976cc8151936acba86a421ae133cb140266"
+},
+"/rgf/code/rgf_code/repo/website/index.html": {
+"size": 1805,
+"mtime_ns": 1795219200000000000,
+"sha256": "05e7071d0aba31936bfce5c1ef50e6dd92884373cce80ecc83979a206698d2fc"
+},
+"/rgf/code/rgf_code/repo/website/package.json": {
+"size": 725,
+"mtime_ns": 1795219200000000000,
+"sha256": "7940908b0c95b3e1ddd4e6194ec5855ecbf0a133a9bddd390ab139cd30a78c1f"
+},
+"/rgf/code/rgf_code/repo/website/pnpm-lock.yaml": {
+"size": 18920,
+"mtime_ns": 1795219200000000000,
+"sha256": "2a3d77346cf538558c191997e4dfcf686c5851ec443e8343db035b354660be78"
+},
+"/rgf/code/rgf_code/repo/website/public/apple-touch-icon.png": {
+"size": 1923,
+"mtime_ns": 1795219200000000000,
+"sha256": "85a625aaefe22f81959453fe8a5b8220297b3e5f7c26c2d87713770f139e963b"
+},
+"/rgf/code/rgf_code/repo/website/public/favicon-32.png": {
+"size": 627,
+"mtime_ns": 1795219200000000000,
+"sha256": "f85cce84eb9e132d0fa15dcfd13a2abe76647e986f2052246882474ce9943ab9"
+},
+"/rgf/code/rgf_code/repo/website/public/favicon.svg": {
+"size": 521,
+"mtime_ns": 1795219200000000000,
+"sha256": "8387eb20fd7ac2e0aa10c5f1c4133d4cb6ef0a0b2b167208ce28da1fcd42b4b0"
+},
+"/rgf/code/rgf_code/repo/website/public/figures/arch.svg": {
+"size": 184075,
+"mtime_ns": 1795219200000000000,
+"sha256": "c1a721b3ab14cd3c00b658f2d8a1ef9f06846777c0642f79ed8fc3efc158a004"
+},
+"/rgf/code/rgf_code/repo/website/public/figures/cpt.svg": {
+"size": 147425,
+"mtime_ns": 1795219200000000000,
+"sha256": "4fe863f68563b7da40e2acd3154841855e659fbb04a390779bcf12e7fbe563e3"
+},
+"/rgf/code/rgf_code/repo/website/public/figures/domain.svg": {
+"size": 90022,
+"mtime_ns": 1795219200000000000,
+"sha256": "9d50a38f611e0592a6d70f312dc4117a24cdddfda4bf678fa90787dec69601e5"
+},
+"/rgf/code/rgf_code/repo/website/public/figures/scaling.svg": {
+"size": 107575,
+"mtime_ns": 1795219200000000000,
+"sha256": "167b4b939e9abdd39136e7de92bc82b0b4c86d02871e6f2dff80d94f2d03197d"
+},
+"/rgf/code/rgf_code/repo/website/public/figures/theory.svg": {
+"size": 135914,
+"mtime_ns": 1795219200000000000,
+"sha256": "64b58518efd5321cf1da4f0630c4d46d38025ae538e7ff65366414ba8ef14073"
+},
+"/rgf/code/rgf_code/repo/website/public/og.png": {
+"size": 148214,
+"mtime_ns": 1795219200000000000,
+"sha256": "7eb4a3951265d9c9a377b5d1d5f7ab4390cb811634fd028b309d25db4f1ec675"
+},
+"/rgf/code/rgf_code/repo/website/src/App.tsx": {
+"size": 18115,
+"mtime_ns": 1795219200000000000,
+"sha256": "6cdfea7d80e3fa9aabbc78428931cb79cd7999366fc558a948d134f0a803e8e6"
+},
+"/rgf/code/rgf_code/repo/website/src/components/BibTeX.tsx": {
+"size": 172,
+"mtime_ns": 1795219200000000000,
+"sha256": "29409978a97584ccc90dce5c70f58bc9665a2032cc7cf8f1c5f3382bbc9ae2fb"
+},
+"/rgf/code/rgf_code/repo/website/src/components/Callout.tsx": {
+"size": 634,
+"mtime_ns": 1795219200000000000,
+"sha256": "0c6a1b1cc95a00652435b9970381b2edff3ab868304ba457b54af4b238a3f426"
+},
+"/rgf/code/rgf_code/repo/website/src/components/CodeBlock.tsx": {
+"size": 793,
+"mtime_ns": 1795219200000000000,
+"sha256": "3bd59799bf64bd9d4583a2762cbf505aab9376e51d58a4e861eafce8714bc1ae"
+},
+"/rgf/code/rgf_code/repo/website/src/components/Figure.tsx": {
+"size": 1426,
+"mtime_ns": 1795219200000000000,
+"sha256": "6ca6035b97e4a7e32b4b5c7712dcddf566b3c731c72a7da9b843dd3dc6411c56"
+},
+"/rgf/code/rgf_code/repo/website/src/components/Hero.tsx": {
+"size": 1580,
+"mtime_ns": 1795219200000000000,
+"sha256": "114ca3351748d0cce07579b7c40f269be40f957315886154bad31134d1f84706"
+},
+"/rgf/code/rgf_code/repo/website/src/components/Math.tsx": {
+"size": 2420,
+"mtime_ns": 1795219200000000000,
+"sha256": "69a7cebed884fc68fb0c6f547fd07a98cc51c4ca63e8c7b821a6a786f1fa74b4"
+},
+"/rgf/code/rgf_code/repo/website/src/components/Section.tsx": {
+"size": 371,
+"mtime_ns": 1795219200000000000,
+"sha256": "e217177faf2ea5bdc4753f13e550144f5052a07a4a76c8404a26055c46cc618c"
+},
+"/rgf/code/rgf_code/repo/website/src/components/Toc.tsx": {
+"size": 1350,
+"mtime_ns": 1795219200000000000,
+"sha256": "611972071c39a971311e77d166db9e27758a7bccfaa4ca23fbc52ecaa46e6719"
+},
+"/rgf/code/rgf_code/repo/website/src/components/arch/ArchFlow.tsx": {
+"size": 23626,
+"mtime_ns": 1795219200000000000,
+"sha256": "fccdf025108efdad0bee3bb90a4d8b1b18649969bb3a68c8658596a1ce8be66f"
+},
+"/rgf/code/rgf_code/repo/website/src/components/arch/model.ts": {
+"size": 3515,
+"mtime_ns": 1795219200000000000,
+"sha256": "a2a817e8fd1ca337443e19e2b87d9ba3fe42c40d112be365c06440a124f90472"
+},
+"/rgf/code/rgf_code/repo/website/src/components/arch/useTimeline.ts": {
+"size": 1951,
+"mtime_ns": 1795219200000000000,
+"sha256": "bde5eba218d46aeee55bcdd17acae38567c52ecedd1f1ff46e2bd4cd1aed52bf"
+},
+"/rgf/code/rgf_code/repo/website/src/content/equations.ts": {
+"size": 1699,
+"mtime_ns": 1795219200000000000,
+"sha256": "7e7a855fcd4817b646e4cd9df9018ad1f686f30c15ee3f297a95e346714cad98"
+},
+"/rgf/code/rgf_code/repo/website/src/content/paper.ts": {
+"size": 1881,
+"mtime_ns": 1795219200000000000,
+"sha256": "9b6c61c1010913694cb4ac9879dc3a3240764ac27580cb38cf195321748a38de"
+},
+"/rgf/code/rgf_code/repo/website/src/main.tsx": {
+"size": 236,
+"mtime_ns": 1795219200000000000,
+"sha256": "a6bcae9c4f04d6ff36406b2966379834342b41b08b83ba7bd0334712d6cf87f0"
+},
+"/rgf/code/rgf_code/repo/website/src/styles.css": {
+"size": 14036,
+"mtime_ns": 1795219200000000000,
+"sha256": "ad11702ed335b46959ac6c17b7cb179f48b41043d3f7b365eef22f6857e649b1"
+},
+"/rgf/code/rgf_code/repo/website/tsconfig.json": {
+"size": 464,
+"mtime_ns": 1795219200000000000,
+"sha256": "d4a5e20dd3e1701ef42fe8860d0a5d97d2e83cd2d3a3394baca837359be87396"
+},
+"/rgf/code/rgf_code/repo/website/vite.config.ts": {
+"size": 480,
+"mtime_ns": 1795219200000000000,
+"sha256": "70b27b69988f5a9a0487e804b73aee75a0e2f8006c5761acf4e7a70a98bcb27c"
+},
+"/rgf/code/rgf_code/run_continual.py": {
+"size": 11015,
+"mtime_ns": 1795219200000000000,
+"sha256": "16b6fdafef15fbd886ed05df8e8876a961fe28286e5c348923c9861ffe7fec6b"
+},
+"/rgf/code/rgf_code/run_exp.py": {
+"size": 3585,
+"mtime_ns": 1795219200000000000,
+"sha256": "523572c82d037af087f1308a55fb99a7b70fbbf8b4658e92371ca8d54b558f09"
+},
+"/rgf/code/rgf_code/scripts/common.sh": {
+"size": 4905,
+"mtime_ns": 1795269624648382682,
+"sha256": "6288878c75185671848dd7a7e111641c49ea1f8ec57177b6348d6226aa08a77d"
+},
+"/rgf/code/rgf_code/scripts/common.sh.orig_bundle": {
+"size": 4873,
+"mtime_ns": 1795219200000000000,
+"sha256": "b18917157b5d451d2d3a4a0c61982aec60368131ef8ec00b4a48485c00504e7b"
+},
+"/rgf/code/rgf_code/scripts/fetch_data.sh": {
+"size": 6491,
+"mtime_ns": 1795219200000000000,
+"sha256": "3ff07eeabfc0868722e88e5ed0a3c4cdb1f09f166b7905fccc63d87616913eda"
+},
+"/rgf/code/rgf_code/scripts/final_eval.sh": {
+"size": 2407,
+"mtime_ns": 1795219200000000000,
+"sha256": "55d16fb5cf89adc21d87a91be2b6697495ab4e5af9fb48dae37bbe8834ec1c5b"
+},
+"/rgf/code/rgf_code/scripts/host_container.sh": {
+"size": 4031,
+"mtime_ns": 1795219200000000000,
+"sha256": "62818c40adf8d68e65662917b412a96013c2d551b3b79737c2c77c28048f7b0e"
+},
+"/rgf/code/rgf_code/scripts/setup.sh": {
+"size": 6371,
+"mtime_ns": 1795219200000000000,
+"sha256": "2b8b212d0735205c30b0d7841a9404bb6b9b741bde24f534af34084ee5182d05"
+},
+"/rgf/code/rgf_code/scripts/stage0_equivalence.sh": {
+"size": 5716,
+"mtime_ns": 1795219200000000000,
+"sha256": "07333e7abafd5f8084a6f2ee96b244d121c0347aa5d9c7f3668c6556f355300b"
+},
+"/rgf/code/rgf_code/scripts/stage0_throughput.sh": {
+"size": 5702,
+"mtime_ns": 1795219200000000000,
+"sha256": "cab2b8c888471506ad44bed9e67d66dc11b31e4a2d0cc591afb38dd474a6cab5"
+},
+"/rgf/code/rgf_code/scripts/stage1_ctxext.sh": {
+"size": 6053,
+"mtime_ns": 1795219200000000000,
+"sha256": "ec634706a83ccc85e39bf0b909316f39cb5373cbfc7703f70fad812179584d81"
+},
+"/rgf/code/rgf_code/scripts/stage2_pretrain.sh": {
+"size": 8993,
+"mtime_ns": 1795219200000000000,
+"sha256": "f45e35ef044d01aec9ef1ddadad5ef795905447b4085c17155e44c7e7dcd9ee1"
+},
+"/rgf/code/rgf_code/scripts/status.sh": {
+"size": 1452,
+"mtime_ns": 1795219200000000000,
+"sha256": "21b9ebf103426119924f3aa8a987071ed595f5088c7da25d38e2c261b742c3f3"
+},
+"/rgf/code/rgf_code/scripts/sync_back.ps1": {
+"size": 5804,
+"mtime_ns": 1795219200000000000,
+"sha256": "2efdad46614e048241a3f4b2fa6370863a6ccc1b9bea467dfb0c008b4eb1a71c"
+},
+"/rgf/code/rgf_code/scripts/upload.ps1": {
+"size": 5330,
+"mtime_ns": 1795219200000000000,
+"sha256": "6421c0cbc4ab22aa6880a1f88721d55b09fe590b6a6151a77b4ad703433e1deb"
+},
+"/rgf/code/rgf_code/shim/nestor/__init__.py": {
+"size": 0,
+"mtime_ns": 1795219200000000000,
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+},
+"/rgf/code/rgf_code/shim/nestor/data/__init__.py": {
+"size": 0,
+"mtime_ns": 1795219200000000000,
+"sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+},
+"/rgf/code/rgf_code/shim/nestor/data/token_documents.py": {
+"size": 10288,
+"mtime_ns": 1795219200000000000,
+"sha256": "d82704ff1c9ec4a7b137e72b08a3cba31ee97549720c4f1d327569afd566ad5c"
+},
+"/rgf/code/rgf_code/tok_files.py": {
+"size": 7202,
+"mtime_ns": 1795219200000000000,
+"sha256": "47104a83dee6c5153511113158a5d8074a4f4f90815becc83c29f8190b340cf6"
+},
+"/rgf/code/rgf_code/tools_mi300x/check_windows.py": {
+"size": 7508,
+"mtime_ns": 1795386182699551350,
+"sha256": "8a2f772680e39e25238da484aa5ac0bbf625780cd53d48871689dc5a3d4c7384"
+},
+"/rgf/code/rgf_code/tools_mi300x/choose_last.py": {
+"size": 2731,
+"mtime_ns": 1795219200000000000,
+"sha256": "9bf0977444d88f7c2bb4da1513e84db44537aadf318385984d1f2bb0ce450a31"
+},
+"/rgf/code/rgf_code/tools_mi300x/choose_target.py": {
+"size": 5134,
+"mtime_ns": 1795219200000000000,
+"sha256": "8d2f522e0c9759f044868515b8a8f057642df3990aee1e5a78993e7f0daadf10"
+},
+"/rgf/code/rgf_code/tools_mi300x/compare_equiv.py": {
+"size": 4928,
+"mtime_ns": 1795219200000000000,
+"sha256": "df790d218c0fa972b070ce5dbdd444fa78a2e3dca3e2c311c28d0fd0ed36e5d7"
+},
+"/rgf/code/rgf_code/tools_mi300x/ctxext_mi300x.py": {
+"size": 4209,
+"mtime_ns": 1795219200000000000,
+"sha256": "0a4df46db63a733d9b1f30913bfe809eaf6c3a4d266766824620af4d9da9d87b"
+},
+"/rgf/code/rgf_code/tools_mi300x/data_build.py": {
+"size": 9120,
+"mtime_ns": 1795219200000000000,
+"sha256": "9da2f0cc1a2eb4db36eba46fa9f0ddee50464fc7cddc6da011fcd0a7d201be10"
+},
+"/rgf/code/rgf_code/tools_mi300x/eval_run.py": {
+"size": 2854,
+"mtime_ns": 1795219200000000000,
+"sha256": "c7e87adcd8f384eecd208836d66907af76efee6055521606861fd80d3bfc48f5"
+},
+"/rgf/code/rgf_code/tools_mi300x/eval_windows.py": {
+"size": 7240,
+"mtime_ns": 1795386180650577998,
+"sha256": "705d53026c2677e67f88a19c7c61bee7510e2fb6b2f182836114fda70459679a"
+},
+"/rgf/code/rgf_code/tools_mi300x/export_slim.py": {
+"size": 2892,
+"mtime_ns": 1795219200000000000,
+"sha256": "dd969e801c84dce3f27ab817a502849611bdeffd7bdb4bf22a222b4ac79f4247"
+},
+"/rgf/code/rgf_code/tools_mi300x/fetch_dclm.py": {
+"size": 7204,
+"mtime_ns": 1795219200000000000,
+"sha256": "2d93387865083dbcee2a026cd16134f40a90633e9ccad26d5e934f74b2b872cb"
+},
+"/rgf/code/rgf_code/tools_mi300x/guard.py": {
+"size": 11156,
+"mtime_ns": 1795219200000000000,
+"sha256": "cc49e5f92575479296c4d314003f79cbbd645ee114bed3445e1499e78c066af5"
+},
+"/rgf/code/rgf_code/tools_mi300x/probe_rocm.py": {
+"size": 17815,
+"mtime_ns": 1795219200000000000,
+"sha256": "3bbb4ec6e5c948285a056d41eadecc35d8aaa7361434f9cea69013ae3e7032bf"
+},
+"/rgf/code/rgf_code/tools_mi300x/run_short.py": {
+"size": 4798,
+"mtime_ns": 1795219200000000000,
+"sha256": "479fa27d7b1ed4fb6befb7cb30003afaf29a0267bd5fd4e929debb34c37e0cca"
+},
+"/rgf/code/rgf_code/tools_mi300x/site/sitecustomize.py": {
+"size": 3570,
+"mtime_ns": 1795219200000000000,
+"sha256": "f852b79758b7d242a5dc68e7fcd99c0127ddd83f1b071e9f0e16b368fdd6850d"
+},
+"/rgf/code/rgf_code/tools_mi300x/smoke_tiny.py": {
+"size": 12171,
+"mtime_ns": 1795219200000000000,
+"sha256": "50964ebb1d6c1fb245e5a86a06a196e4a47230df9c89b122b4e0d0e8edbe9b58"
+},
+"/rgf/code/rgf_code/tools_mi300x/summarize_mi300x.py": {
+"size": 6015,
+"mtime_ns": 1795219200000000000,
+"sha256": "576c1a6ea529d7746b8501a74889911c78457ad06ce0afa4ad2140fc7ce7bda5"
+},
+"/rgf/code/rgf_code/verify_bin.py": {
+"size": 3809,
+"mtime_ns": 1795219200000000000,
+"sha256": "4b901653c72b016d3fc64c8fc83ba2f20390ff85867b47619a6b48bab48d084c"
+},
+"/rgf/outputs/continual/moe_100m_ext16384_equal_tokens_m2/moe_100m_ext16384_equal_tokens/20261121_150901__moe_100m_ext16384_equal_tokens_train/checkpoints/model_final.pt": {
+"size": 3370939837,
+"mtime_ns": 1795274477239015898,
+"sha256": "12d2085083d9bea1b93d0b97c5f76de54c1361c5384d1decb6aab2ea0cd43797"
+},
+"/rgf/outputs/continual/moe_100m_ext16384_equal_tokens_m2/moe_100m_ext16384_equal_tokens/20261121_150901__moe_100m_ext16384_equal_tokens_train/config.json": {
+"size": 14100,
+"mtime_ns": 1795273741828121679,
+"sha256": "763b3ac4b3d395b3f34c5fdb3ce4b0ef83471339175de788b71eb4df04b294ce"
+},
+"/rgf/outputs/continual/moe_100m_ext8192_equal_tokens_m4/moe_100m_ext8192_equal_tokens/20261121_145924__moe_100m_ext8192_equal_tokens_train/checkpoints/model_final.pt": {
+"size": 3370939837,
+"mtime_ns": 1795273702423734469,
+"sha256": "d9e57aeb9748340761ce003deeca9e0119dbe4ab0a86a87e58627f9e8093f3ff"
+},
+"/rgf/outputs/continual/moe_100m_ext8192_equal_tokens_m4/moe_100m_ext8192_equal_tokens/20261121_145924__moe_100m_ext8192_equal_tokens_train/config.json": {
+"size": 14086,
+"mtime_ns": 1795273164355772628,
+"sha256": "de0b35611db456018907203bf83fc37578b077bf5f3ca46136c16d431b0bc12d"
+},
+"/rgf/outputs/continual/nestor_100m_ext16384_equal_flops_new_m2/nestor_100m_ext16384_equal_flops_new/20261121_162342__nestor_100m_ext16384_equal_flops_new_train/checkpoints/model_final.pt": {
+"size": 3407675782,
+"mtime_ns": 1795279432631505868,
+"sha256": "d64f2f2873322f3be779ac4745f3421f3a873e383c1262cf71cdd18702688c08"
+},
+"/rgf/outputs/continual/nestor_100m_ext16384_equal_flops_new_m2/nestor_100m_ext16384_equal_flops_new/20261121_162342__nestor_100m_ext16384_equal_flops_new_train/config.json": {
+"size": 16172,
+"mtime_ns": 1795278222859478522,
+"sha256": "0b91e9f334917ce643796065a09e306d564f5762bef33435dfd727bff6039c92"
+},
+"/rgf/outputs/continual/nestor_100m_ext16384_equal_tokens_m2/nestor_100m_ext16384_equal_tokens/20261121_155951__nestor_100m_ext16384_equal_tokens_train/checkpoints/model_final.pt": {
+"size": 3407675782,
+"mtime_ns": 1795278030662203187,
+"sha256": "774874f224bbeb74e5c15e474e803117cdb6d6579b73af79922ea9518cf870c1"
+},
+"/rgf/outputs/continual/nestor_100m_ext16384_equal_tokens_m2/nestor_100m_ext16384_equal_tokens/20261121_155951__nestor_100m_ext16384_equal_tokens_train/config.json": {
+"size": 16138,
+"mtime_ns": 1795276791765555116,
+"sha256": "325443b4453ed4713098229e5acf2e5e82f57a909ad635b9a40957f16823deac"
+},
+"/rgf/outputs/continual/nestor_100m_ext8192_equal_flops_new_m4/nestor_100m_ext8192_equal_flops_new/20261121_154232__nestor_100m_ext8192_equal_flops_new_train/checkpoints/model_final.pt": {
+"size": 3407675782,
+"mtime_ns": 1795276705699682306,
+"sha256": "bd7e1937b3435c89f49289e9f14ff866e3c92e381c8d82d529942d35b0ae45af"
+},
+"/rgf/outputs/continual/nestor_100m_ext8192_equal_flops_new_m4/nestor_100m_ext8192_equal_flops_new/20261121_154232__nestor_100m_ext8192_equal_flops_new_train/config.json": {
+"size": 16158,
+"mtime_ns": 1795275752122404464,
+"sha256": "572807c3e054779089746c4ebb998f39006967cd9d142f9db507d10efb838d7d"
+},
+"/rgf/outputs/continual/nestor_100m_ext8192_equal_tokens_m4/nestor_100m_ext8192_equal_tokens/20261121_152410__nestor_100m_ext8192_equal_tokens_train/checkpoints/model_final.pt": {
+"size": 3407675782,
+"mtime_ns": 1795275662449525169,
+"sha256": "008730d3277abe33b989803d7e4362d261a4f44aa50a702119ec57e553faeef5"
+},
+"/rgf/outputs/continual/nestor_100m_ext8192_equal_tokens_m4/nestor_100m_ext8192_equal_tokens/20261121_152410__nestor_100m_ext8192_equal_tokens_train/config.json": {
+"size": 16124,
+"mtime_ns": 1795274650281840280,
+"sha256": "8ce753b78b3b673a4a8c8123207c8c703e11acf4d0c50900ed7af02ff6e3fbcd"
+},
+"/rgf/results/evals_stage2.jsonl": {
+"size": 8362,
+"mtime_ns": 1795379837692416352,
+"sha256": "ef3a75d3b8a12219e7edbe92aa6d6353ffb418a661c7721285f3ee6b2dac712c"
+},
+"/rgf/results/export/moe_100m_lt5b_final_slim.pt": {
+"size": 1493622433,
+"mtime_ns": 1795315276640497982,
+"sha256": "9687f679a520ec708719e114cf3309cf27898aba18c805b3bfb0b56321e23842"
+},
+"/rgf/results/export/moe_100m_lt5b_final_slim.pt.json": {
+"size": 697,
+"mtime_ns": 1795315280224448259,
+"sha256": "fd4bbf512c4edd423e4dd3e88736c61c999ccb65300bf18f00010d0f5e6569f3"
+},
+"/rgf/results/export/moe_100m_lt5b_step00001908_slim.pt": {
+"size": 1493623910,
+"mtime_ns": 1795283796768302344,
+"sha256": "40d40622efd9a0ae4a72020e15a467006830168a3bf05c3701dea2e557396453"
+},
+"/rgf/results/export/moe_100m_lt5b_step00001908_slim.pt.json": {
+"size": 706,
+"mtime_ns": 1795283801131243065,
+"sha256": "8304f1a96013d82359ec7b227be9e928e12c1654d1679e56a417d373e72b952e"
+},
+"/rgf/results/export/moe_100m_lt5b_step00003816_slim.pt": {
+"size": 1493623910,
+"mtime_ns": 1795287246616252535,
+"sha256": "e7879bdd8a3ee43b1408a656d612104b9c9e2f73faf1292110a9c8de3b6861b3"
+},
+"/rgf/results/export/moe_100m_lt5b_step00003816_slim.pt.json": {
+"size": 706,
+"mtime_ns": 1795287249984202653,
+"sha256": "6fb1d934dce065019d3245f6aeeb2fac3e2e790a9edccd56213f6791005339a8"
+},
+"/rgf/results/export/moe_100m_lt5b_step00007632_slim.pt": {
+"size": 1493623910,
+"mtime_ns": 1795294210812393244,
+"sha256": "5cc7f0080b5d9e3421bffae42d1defa4ededdc9c48c928e43264a1111d52597b"
+},
+"/rgf/results/export/moe_100m_lt5b_step00007632_slim.pt.json": {
+"size": 707,
+"mtime_ns": 1795294228700155974,
+"sha256": "b9d5779210b908eeb4002e9b8ff0e73735a6af686c9d1d29a88439676af7dfdb"
+},
+"/rgf/results/export/moe_100m_lt5b_step00011448_slim.pt": {
+"size": 1493623910,
+"mtime_ns": 1795301260709343650,
+"sha256": "c4e5cc38e9d987ee0ec1f16fb25304c4df4b0cd61b025d99bc1f82b33c950f3f"
+},
+"/rgf/results/export/moe_100m_lt5b_step00011448_slim.pt.json": {
+"size": 707,
+"mtime_ns": 1795301264714291477,
+"sha256": "adffbfa33704e053f277f23c7b19e8f5d7d17f3e0306a3081f79b59a13956102"
+},
+"/rgf/results/export/nestor_100m_lt5b_final_slim.pt": {
+"size": 1510336192,
+"mtime_ns": 1795377220352475788,
+"sha256": "3d934eea4c78676a85722d93ee99d9a9fdc72fbff5c6741326df4a1f559c8ebd"
+},
+"/rgf/results/export/nestor_100m_lt5b_final_slim.pt.json": {
+"size": 706,
+"mtime_ns": 1795377224462421369,
+"sha256": "2ac09e81ae8af2c3d98b4590a324ce0b7a60d0539bab66ad737e1b52630b0c14"
+},
+"/rgf/results/export/nestor_100m_lt5b_step00001908_slim.pt": {
+"size": 1510342247,
+"mtime_ns": 1795321523083477710,
+"sha256": "6439a92e8ab3d4e02fdc9513f1a55a265867dc673421263451bf20e9649f0191"
+},
+"/rgf/results/export/nestor_100m_lt5b_step00001908_slim.pt.json": {
+"size": 715,
+"mtime_ns": 1795321526558431344,
+"sha256": "249f26bc8b004c5d6d1302522779f4e0f6a48e94e35ade5d8781f59f1b372b39"
+},
+"/rgf/results/export/nestor_100m_lt5b_step00003816_slim.pt": {
+"size": 1510342247,
+"mtime_ns": 1795327704261053815,
+"sha256": "27ae40b3ae4b2732272ce771f23f8783a3c8a9282105e1768324bc39240c5db8"
+},
+"/rgf/results/export/nestor_100m_lt5b_step00003816_slim.pt.json": {
+"size": 715,
+"mtime_ns": 1795327708812993105,
+"sha256": "4d38ad3e5b75c50b08d4d207a45a100d30af7e7cd78a1ccb855d73738eeb019e"
+},
+"/rgf/results/export/nestor_100m_lt5b_step00007632_slim.pt": {
+"size": 1510342247,
+"mtime_ns": 1795340096584473282,
+"sha256": "14957b33b7a9da1b0960733f767f6b13afb4d20bfc6f1091687dfce233d71799"
+},
+"/rgf/results/export/nestor_100m_lt5b_step00007632_slim.pt.json": {
+"size": 715,
+"mtime_ns": 1795340100441425826,
+"sha256": "edadda2080dcab3520bb6a6ddeddbbaab8cc228112aa660fbd8a899045452436"
+},
+"/rgf/results/export/nestor_100m_lt5b_step00011448_slim.pt": {
+"size": 1510342247,
+"mtime_ns": 1795352491549663305,
+"sha256": "6645dcf0402f10fea228cf2e435772c51b889c202038fe9e361ee975df8e5892"
+},
+"/rgf/results/export/nestor_100m_lt5b_step00011448_slim.pt.json": {
+"size": 717,
+"mtime_ns": 1795352504307492515,
+"sha256": "30b2f3ebda0315f1de494ecf0f6fd158f2faa8a73cef781243f0ddbf84ecbba9"
+},
+"/rgf/results/export_stage1/moe_100m_ext16384_equal_tokens_m2_final_slim.pt": {
+"size": 1493627421,
+"mtime_ns": 1795384495816541519,
+"sha256": "1d8b72aeb96f5586476ac82bce94c78e83f35a73f0ab462e2a2c20ea59428352"
+},
+"/rgf/results/export_stage1/moe_100m_ext16384_equal_tokens_m2_final_slim.pt.json": {
+"size": 806,
+"mtime_ns": 1795384500220482418,
+"sha256": "732b968d9af21f0cc5d97ca5ad6abddd68fa2cd805462a3c6dc7204a14c67536"
+},
+"/rgf/results/export_stage1/moe_100m_ext8192_equal_tokens_m4_final_slim.pt": {
+"size": 1493627210,
+"mtime_ns": 1795384503329440698,
+"sha256": "33403cc57916aabf79fa9e6f054c047c6fa2e48477af36dbc457cc7297b07efe"
+},
+"/rgf/results/export_stage1/moe_100m_ext8192_equal_tokens_m4_final_slim.pt.json": {
+"size": 802,
+"mtime_ns": 1795384507669382461,
+"sha256": "03beffa21865075a710c6f19399fd7eabc3e69ae237f84634e05f42716da1000"
+},
+"/rgf/results/export_stage1/nestor_100m_ext16384_equal_flops_new_m2_final_slim.pt": {
+"size": 1510364023,
+"mtime_ns": 1795384510364346299,
+"sha256": "580cf10d8474b502e6e0f982010b3b2d5fb565ae6eaa6541f0a1c6a491d4ca92"
+},
+"/rgf/results/export_stage1/nestor_100m_ext16384_equal_flops_new_m2_final_slim.pt.json": {
+"size": 830,
+"mtime_ns": 1795384514312293326,
+"sha256": "1786b9a8749a4e1c0a55a8877d0cd2e624a7f3a6ee0e96eb161194a4605df938"
+},
+"/rgf/results/export_stage1/nestor_100m_ext16384_equal_tokens_m2_final_slim.pt": {
+"size": 1510361428,
+"mtime_ns": 1795384517060256455,
+"sha256": "ad080b4780a7623ebec7fce7721090931f73e318833ad46f4f83299d6657c93f"
+},
+"/rgf/results/export_stage1/nestor_100m_ext16384_equal_tokens_m2_final_slim.pt.json": {
+"size": 818,
+"mtime_ns": 1795384520975203928,
+"sha256": "3aaee21c0e83f56114bff503aad1e19388b41b9447e4a6b132e13d015c84d067"
+},
+"/rgf/results/export_stage1/nestor_100m_ext8192_equal_flops_new_m4_final_slim.pt": {
+"size": 1510363158,
+"mtime_ns": 1795384524311159171,
+"sha256": "72f95e425100b722c33f571773adf17fedd3f699a87eb3def9842e39e152cb33"
+},
+"/rgf/results/export_stage1/nestor_100m_ext8192_equal_flops_new_m4_final_slim.pt.json": {
+"size": 826,
+"mtime_ns": 1795384528607101536,
+"sha256": "a0888c2941f47e4bc2520dfa556cf17202e5a5494a2e1828f4caa69084fa469d"
+},
+"/rgf/results/export_stage1/nestor_100m_ext8192_equal_tokens_m4_final_slim.pt": {
+"size": 1510360563,
+"mtime_ns": 1795384531811058553,
+"sha256": "6709017b2da477c460aa81af784a163f9583b4ddbcf3a7b47b63bf21dcc26104"
+},
+"/rgf/results/export_stage1/nestor_100m_ext8192_equal_tokens_m4_final_slim.pt.json": {
+"size": 814,
+"mtime_ns": 1795384536418996738,
+"sha256": "8d619ec956bb87a7e0ad4dba689767a3b8e8174ca862339bb19ecc5f74d6097c"
+},
+"/rgf/results/logs/cont_moe_100m_ext16384_equal_tokens_m2.log": {
+"size": 8478,
+"mtime_ns": 1795274477240015885,
+"sha256": "117b26152e7951d3236b716e24dbf24a2a8a82f82d9898ff95df203a31a00566"
+},
+"/rgf/results/logs/cont_moe_100m_ext8192_equal_tokens_m4.log": {
+"size": 8430,
+"mtime_ns": 1795273702424734453,
+"sha256": "efe7c3dbfb0a4b13a0f110894e18a04eb56efb352f7d37e36787a827da726916"
+},
+"/rgf/results/logs/cont_nestor_100m_ext16384_equal_flops_new_m2.log": {
+"size": 14335,
+"mtime_ns": 1795279432634505826,
+"sha256": "af5c4ddccdebbf238d4f36f49b2145047e7b78df20791b5dd95302cfc5ebe241"
+},
+"/rgf/results/logs/cont_nestor_100m_ext16384_equal_tokens_m2.log": {
+"size": 13745,
+"mtime_ns": 1795278030666203130,
+"sha256": "ce54fba2199612e18badde1f95e5b9daf141e04ce48cec6ed9e817c7c497bd62"
+},
+"/rgf/results/logs/cont_nestor_100m_ext8192_equal_flops_new_m4.log": {
+"size": 14295,
+"mtime_ns": 1795276705702682269,
+"sha256": "3f2f51d7369d204cf0a7e6c6b4cfdb2e133e23af67ad3b877a9095ff2f9d17cf"
+},
+"/rgf/results/logs/cont_nestor_100m_ext8192_equal_tokens_m4.log": {
+"size": 13706,
+"mtime_ns": 1795275662452525131,
+"sha256": "6bbc69ac62000ee6e134ee360678a09d504537ee910971e919e193399d49b171"
+},
+"/rgf/results/logs/continual_driver.log": {
+"size": 4206,
+"mtime_ns": 1795280162881448883,
+"sha256": "ac5139e18ba666042633d18776bdd1b932f082bc31b94d193a8ad4d507fe0e9b"
+},
+"/rgf/results/logs/export_stage1.log": {
+"size": 453,
+"mtime_ns": 1795384536810991479,
+"sha256": "d2ab039a209a8f0427fa5b37aa44e4d4bef6f7e1121f1e2ac84f470e7a941aa0"
+},
+"/rgf/results/logs/stage1_ctxext_20261121_145916.log": {
+"size": 1161,
+"mtime_ns": 1795280163774436681,
+"sha256": "ca962aad291ff5b0290343d89b2703ba7c6e09d11fb8c8d68013d938b4289933"
+},
+"/rgf/results/logs/stage1_moe.log": {
+"size": 1936,
+"mtime_ns": 1795274644635910638,
+"sha256": "80def7ee76bc9fa83cb3752ec21f1905e5e64fdaa6784682184b4bacf6a750e2"
+},
+"/rgf/results/logs/stage1_nestor.log": {
+"size": 2616,
+"mtime_ns": 1795280162881448883,
+"sha256": "401e2f0d4820d3b68cff90a81041eaac7e446d4f0225cbb03ad9f9254044432d"
+},
+"/rgf/results/stageC_mi300x_moe.jsonl": {
+"size": 861,
+"mtime_ns": 1795274544967159329,
+"sha256": "222338fc1be41d653925403a4e85699d700d5272f40f630a40b0d073389d73c9"
+},
+"/rgf/results/stageC_mi300x_moe_chunked.jsonl": {
+"size": 1131,
+"mtime_ns": 1795274644635910638,
+"sha256": "597758bb2fccb68d91b4321a9c0f42fff27cba41395c9cf5514c24c2209f217f"
+},
+"/rgf/results/stageC_mi300x_nestor.jsonl": {
+"size": 1842,
+"mtime_ns": 1795279621586882485,
+"sha256": "faff9d9661d1b076527a4d4ab4af5b5c3e6e9ee97438b213be6ffd242af1f2c2"
+},
+"/rgf/results/stageC_mi300x_nestor_chunked.jsonl": {
+"size": 2384,
+"mtime_ns": 1795280162881448883,
+"sha256": "6f43910a3b7988b739beac45fcfa82752291edc7bea1d1d4e6879302c5af5ea2"
+},
+"/rgf/results/summary_mi300x.json": {
+"size": 42639,
+"mtime_ns": 1795379837752415538,
+"sha256": "3fdf55a4b8251ec0913b11500d11b6bf75be7f468bd52c2dfa0545cba1cf42a8"
+},
+"/rgf/results/summary_mi300x.md": {
+"size": 1282,
+"mtime_ns": 1795379837752415538,
+"sha256": "1a3482d3f1152220b85e06d3c7a84939e970011acd2a02dd5ba1b7e36fb432a7"
+}
+},
+"stat_only": {
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00000477.pt": {
+"size": 3370941320,
+"mtime_ns": 1795281154597758712
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00000954.pt": {
+"size": 3370941320,
+"mtime_ns": 1795282023778213993
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00001431.pt": {
+"size": 3370941320,
+"mtime_ns": 1795282895212023403
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00001908.pt": {
+"size": 3370941320,
+"mtime_ns": 1795283766738710715
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00002385.pt": {
+"size": 3370941320,
+"mtime_ns": 1795284638491014853
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00002862.pt": {
+"size": 3370941320,
+"mtime_ns": 1795285505488626853
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00003339.pt": {
+"size": 3370941320,
+"mtime_ns": 1795286371408232750
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00003816.pt": {
+"size": 3370941320,
+"mtime_ns": 1795287238032379804
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00004293.pt": {
+"size": 3370941320,
+"mtime_ns": 1795288104293142744
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00004770.pt": {
+"size": 3370941320,
+"mtime_ns": 1795288970447375164
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00005247.pt": {
+"size": 3370941320,
+"mtime_ns": 1795289836633634500
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00005724.pt": {
+"size": 3370941320,
+"mtime_ns": 1795290703022982423
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00006201.pt": {
+"size": 3370941320,
+"mtime_ns": 1795291570244881296
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00006678.pt": {
+"size": 3370941320,
+"mtime_ns": 1795292443757489216
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00007155.pt": {
+"size": 3370941320,
+"mtime_ns": 1795293321882805974
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00007632.pt": {
+"size": 3370941320,
+"mtime_ns": 1795294203471490572
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00008109.pt": {
+"size": 3370941320,
+"mtime_ns": 1795295085750678208
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00008586.pt": {
+"size": 3370941320,
+"mtime_ns": 1795295963971063641
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00009063.pt": {
+"size": 3370941320,
+"mtime_ns": 1795296844389274808
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00009540.pt": {
+"size": 3370941320,
+"mtime_ns": 1795297728661530573
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00010017.pt": {
+"size": 3370941320,
+"mtime_ns": 1795298609673944126
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00010494.pt": {
+"size": 3370941320,
+"mtime_ns": 1795299490368636374
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00010971.pt": {
+"size": 3370941320,
+"mtime_ns": 1795300368101778749
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00011448.pt": {
+"size": 3370941320,
+"mtime_ns": 1795301247745512503
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00011925.pt": {
+"size": 3370941320,
+"mtime_ns": 1795302123411850960
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00012402.pt": {
+"size": 3370941320,
+"mtime_ns": 1795303002403223944
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00012879.pt": {
+"size": 3370941320,
+"mtime_ns": 1795303879748625268
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00013356.pt": {
+"size": 3370941320,
+"mtime_ns": 1795304762317966136
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00013833.pt": {
+"size": 3370941320,
+"mtime_ns": 1795305639383460547
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00014310.pt": {
+"size": 3370941320,
+"mtime_ns": 1795306512262120700
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00014787.pt": {
+"size": 3370941320,
+"mtime_ns": 1795307383586705327
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00015264.pt": {
+"size": 3370941320,
+"mtime_ns": 1795308255117313903
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00015741.pt": {
+"size": 3370941320,
+"mtime_ns": 1795309126034478403
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00016218.pt": {
+"size": 3370941320,
+"mtime_ns": 1795310001984833844
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00016695.pt": {
+"size": 3370941320,
+"mtime_ns": 1795310875594227073
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00017172.pt": {
+"size": 3370941320,
+"mtime_ns": 1795311747266560463
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00017649.pt": {
+"size": 3370941320,
+"mtime_ns": 1795312618785792762
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00018126.pt": {
+"size": 3370941320,
+"mtime_ns": 1795313494056062062
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00018603.pt": {
+"size": 3370941320,
+"mtime_ns": 1795314367337258815
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00019080.pt": {
+"size": 3370941320,
+"mtime_ns": 1795315242172976298
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_final.pt": {
+"size": 3370939901,
+"mtime_ns": 1795315245323932562
+},
+"/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/config.json": {
+"size": 13832,
+"mtime_ns": 1795280166895394036
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00000477.pt": {
+"size": 3407681519,
+"mtime_ns": 1795316964295041905
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00000954.pt": {
+"size": 3407681519,
+"mtime_ns": 1795318469447331645
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00001431.pt": {
+"size": 3407681519,
+"mtime_ns": 1795319995430042627
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00001908.pt": {
+"size": 3407681519,
+"mtime_ns": 1795321520295514910
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00002385.pt": {
+"size": 3407681519,
+"mtime_ns": 1795323061241587959
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00002862.pt": {
+"size": 3407681519,
+"mtime_ns": 1795324605122322035
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00003339.pt": {
+"size": 3407681519,
+"mtime_ns": 1795326134295062508
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00003816.pt": {
+"size": 3407681519,
+"mtime_ns": 1795327688300266691
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00004293.pt": {
+"size": 3407681519,
+"mtime_ns": 1795329238211888654
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00004770.pt": {
+"size": 3407681519,
+"mtime_ns": 1795330779396786354
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00005247.pt": {
+"size": 3407681519,
+"mtime_ns": 1795332333054126902
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00005724.pt": {
+"size": 3407681519,
+"mtime_ns": 1795333897104906214
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00006201.pt": {
+"size": 3407681519,
+"mtime_ns": 1795335452728502045
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00006678.pt": {
+"size": 3407681519,
+"mtime_ns": 1795337000472994866
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00007155.pt": {
+"size": 3407681519,
+"mtime_ns": 1795338537888101249
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00007632.pt": {
+"size": 3407681519,
+"mtime_ns": 1795340083033639969
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00008109.pt": {
+"size": 3407681519,
+"mtime_ns": 1795341617976842804
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00008586.pt": {
+"size": 3407681519,
+"mtime_ns": 1795343177982562811
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00009063.pt": {
+"size": 3407681519,
+"mtime_ns": 1795344731879860143
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00009540.pt": {
+"size": 3407681519,
+"mtime_ns": 1795346276317421104
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00010017.pt": {
+"size": 3407681519,
+"mtime_ns": 1795347820565197266
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00010494.pt": {
+"size": 3407681519,
+"mtime_ns": 1795349368195400536
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00010971.pt": {
+"size": 3407681519,
+"mtime_ns": 1795350917507686193
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00011448.pt": {
+"size": 3407681519,
+"mtime_ns": 1795352473192909045
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00011925.pt": {
+"size": 3407681519,
+"mtime_ns": 1795354034617056928
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00012402.pt": {
+"size": 3407681519,
+"mtime_ns": 1795355579804010413
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00012879.pt": {
+"size": 3407681519,
+"mtime_ns": 1795357122775465820
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00013356.pt": {
+"size": 3407681519,
+"mtime_ns": 1795358663678760712
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00013833.pt": {
+"size": 3407681519,
+"mtime_ns": 1795360209954650947
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00014310.pt": {
+"size": 3407681519,
+"mtime_ns": 1795361740383219559
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00014787.pt": {
+"size": 3407681519,
+"mtime_ns": 1795363287148316622
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00015264.pt": {
+"size": 3407681519,
+"mtime_ns": 1795364833550569432
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00015741.pt": {
+"size": 3407681519,
+"mtime_ns": 1795366378124547834
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00016218.pt": {
+"size": 3407681519,
+"mtime_ns": 1795367920122181398
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00016695.pt": {
+"size": 3407681519,
+"mtime_ns": 1795369455524872453
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00017172.pt": {
+"size": 3407681519,
+"mtime_ns": 1795371001954550195
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00017649.pt": {
+"size": 3407681519,
+"mtime_ns": 1795372547311705890
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00018126.pt": {
+"size": 3407681519,
+"mtime_ns": 1795374094407050717
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00018603.pt": {
+"size": 3407681519,
+"mtime_ns": 1795375651470340355
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00019080.pt": {
+"size": 3407681519,
+"mtime_ns": 1795377198233768624
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_final.pt": {
+"size": 3407676038,
+"mtime_ns": 1795377201599724065
+},
+"/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/config.json": {
+"size": 15869,
+"mtime_ns": 1795315283102408333
+}
+}
+}

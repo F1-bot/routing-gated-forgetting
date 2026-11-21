@@ -1,0 +1,2 @@
+common.sh: gpu_monitor_start now disowns the monitor loop (bare 'wait' in stage scripts deadlocked on it); sha b18917157b5d451d2d3a4a0c61982aec60368131ef8ec00b4a48485c00504e7b -> 6288878c75185671848dd7a7e111641c49ea1f8ec57177b6348d6226aa08a77d
+2026-11-21T14:47:26Z stage 0: concurrent pair re-measured (r1; r0 had no overlap); stage0_throughput.json and stage2_decision.json rebuilt; r0 copies in results/throughput_superseded

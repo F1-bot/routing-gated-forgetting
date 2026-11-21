@@ -1,0 +1,18 @@
+{
+ "a": "before",
+ "b": "after",
+ "utc": "2026-11-23T01:14:27Z",
+ "files": {
+  "compared": 307,
+  "changed": [],
+  "missing": [],
+  "added": []
+ },
+ "stat_only": {
+  "compared": 84,
+  "changed": [],
+  "missing": [],
+  "added": []
+ },
+ "unchanged": true
+}

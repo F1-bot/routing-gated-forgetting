@@ -1,0 +1,9 @@
+............                                                             [100%]
+=============================== warnings summary ===============================
+tests/test_column_slot_updates.py: 10 warnings
+  /rgf/code/rgf_code/repo/nestor/backbones/expert_pools.py:278: RuntimeWarning: Router(num_choices=2, top-1, gate_mode='renorm'): the gate is the constant 1.0 with ZERO gradient; without an aux balance loss this router will NOT train (it routes as a random hash). Pass gate_mode='switch' for a trainable top-1 router.
+    return Router(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+12 passed, 10 warnings in 1.63s
+

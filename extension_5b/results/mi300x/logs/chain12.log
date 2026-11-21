@@ -1,0 +1,74 @@
+[2026-11-21T14:59:16Z] chain start
+[2026-11-21T14:59:18Z] stage 1 mode: sequential
+[2026-11-21T14:59:18Z] stage 1 time cap: 3.5 h (until 18:29:18Z)
+[2026-11-21T15:24:05Z] stage 1 moe finished (exit 0)
+[2026-11-21T16:56:03Z] stage 1 nestor finished (exit 0)
+[stage1] C|moe_100m|8192|equal_tokens: ce=4.634761 steps=48 r_S=1.0000 (local MoE base 1: 4.634779)
+[stage1] C|moe_100m|16384|equal_tokens: ce=4.625941 steps=48 r_S=1.0000 (local MoE base 1: 4.625955)
+[stage1] chunked C|moe_100m|8192|equal_tokens: ce=4.634761
+[stage1] chunked C|moe_100m|16384|equal_tokens: ce=4.625941
+[stage1] C|nestor_100m|8192|equal_tokens: ce=4.807535 steps=48 r_S=1.0000
+[stage1] C|nestor_100m|8192|equal_flops_new: ce=4.805046 steps=52 r_S=0.9402
+[stage1] C|nestor_100m|16384|equal_tokens: ce=4.812465 steps=48 r_S=1.0000
+[stage1] C|nestor_100m|16384|equal_flops_new: ce=4.808366 steps=54 r_S=0.8952
+[stage1] chunked C|nestor_100m|8192|equal_tokens: ce=4.807535
+[stage1] chunked C|nestor_100m|8192|equal_flops_new: ce=4.805046
+[stage1] chunked C|nestor_100m|16384|equal_tokens: ce=4.812465
+[stage1] chunked C|nestor_100m|16384|equal_flops_new: ce=4.808366
+[stage1] missing: none
+[2026-11-21T16:56:03Z] stage 1 done
+[2026-11-21T16:56:03Z] stage 1 exit 0
+[2026-11-21T16:56:03Z] stage 2: target 5B = 19080 steps (warm-up 1526), mode sequential, micro MoE 16 / NESTOR 16, NESTOR varlen 0
+[2026-11-21T16:56:03Z] data /rgf/data/dclm/dclm_train_g01_000_046.bin (1277733 windows); checkpoints every 477 steps; milestones 1908,3816,7632,11448; deadline 2026-11-23T11:00:00Z
+[2026-11-21T16:56:04Z] sequential: MoE deadline 2026-11-22T17:22:34Z (NESTOR reserve 63446 s)
+[2026-11-22T02:41:14Z] moe_100m: training complete
+[2026-11-22T02:41:20Z] moe_100m: final slim export written
+[2026-11-22T19:53:37Z] nestor_100m: training complete
+[2026-11-22T19:53:44Z] nestor_100m: final slim export written
+{"exit": {"moe": "0", "nestor": "0"}, "exports": ["moe_100m_lt5b_final_slim.pt", "moe_100m_lt5b_step00001908_slim.pt", "moe_100m_lt5b_step00003816_slim.pt", "moe_100m_lt5b_step00007632_slim.pt", "moe_100m_lt5b_step00011448_slim.pt", "nestor_100m_lt5b_final_slim.pt", "nestor_100m_lt5b_step00001908_slim.pt", "nestor_100m_lt5b_step00003816_slim.pt", "nestor_100m_lt5b_step00007632_slim.pt", "nestor_100m_lt5b_step00011448_slim.pt"]}
+[2026-11-22T19:53:44Z] stage 2 done (MoE exit 0, NESTOR exit 0). Next: bash /rgf/code/rgf_code/scripts/final_eval.sh
+[2026-11-22T19:53:44Z] stage 2 exit 0
+[eval] moe val09 local_flags: ce=3.387632924 tokens=10,004,085 (165.7s)
+[eval] moe val10 local_flags: ce=3.462376132 tokens=5,004,090 (188.2s)
+[eval] moe val10 local_flags: ce=4.768191374 tokens=5,004,090 (96.9s)
+[eval] moe val09 local_flags: ce=4.729966459 tokens=10,004,085 (356.2s)
+[eval] moe val10 local_flags: ce=4.154159311 tokens=5,004,090 (141.3s)
+[eval] moe val09 local_flags: ce=4.115297050 tokens=10,004,085 (227.5s)
+[eval] moe val10 local_flags: ce=3.857180708 tokens=5,004,090 (91.6s)
+[eval] moe val09 local_flags: ce=3.656253751 tokens=10,004,085 (207.0s)
+[eval] moe val10 local_flags: ce=3.715036861 tokens=5,004,090 (161.3s)
+[eval] moe val09 local_flags: ce=3.809109686 tokens=10,004,085 (310.2s)
+[eval] nestor val10 local_flags: ce=3.433459542 tokens=5,004,090 (267.8s)
+[eval] nestor val09 local_flags: ce=4.830408074 tokens=10,004,085 (634.7s)
+[eval] nestor val10 local_flags: ce=4.868756382 tokens=5,004,090 (459.0s)
+[eval] nestor val09 local_flags: ce=3.358067038 tokens=10,004,085 (1046.2s)
+[eval] nestor val10 local_flags: ce=4.141510522 tokens=5,004,090 (410.8s)
+[eval] nestor val09 local_flags: ce=4.103946587 tokens=10,004,085 (721.7s)
+[eval] nestor val10 local_flags: ce=3.819827010 tokens=5,004,090 (379.6s)
+[eval] nestor val09 local_flags: ce=3.769170943 tokens=10,004,085 (800.2s)
+[eval] nestor val10 local_flags: ce=3.672223703 tokens=5,004,090 (413.3s)
+[eval] nestor val09 local_flags: ce=3.612518323 tokens=10,004,085 (589.8s)
+# MI300X exploratory extension: summary (EXPLORATORY, outside the registered study)
+
+## Stage 2: held-out cross-entropy (fp32, 4,096-token windows)
+
+| step | tokens (B) | MoE val09 | NESTOR val09 | gap val09 | MoE val10 | NESTOR val10 | gap val10 |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1908 | 0.5002 | 4.7300 | 4.8304 | 0.1004 | 4.7682 | 4.8688 | 0.1006 |
+| 3816 | 1.0003 | 4.1153 | 4.1039 | -0.0114 | 4.1542 | 4.1415 | -0.0126 |
+| 7632 | 2.0007 | 3.8091 | 3.7692 | -0.0399 | 3.8572 | 3.8198 | -0.0374 |
+| 11448 | 3.001 | 3.6563 | 3.6125 | -0.0437 | 3.7150 | 3.6722 | -0.0428 |
+| 19080 | 5.0017 | 3.3876 | 3.3581 | -0.0296 | 3.4624 | 3.4335 | -0.0289 |
+
+## Stage 1: context extension (first S tokens of 200 held-out documents, chunked-head fp32)
+
+| model | S | setting | steps | CE | minus MoE (MI300X) | MoE local |
+|---|---:|---|---:|---:|---:|---:|
+| moe_100m | 8192 | equal_tokens | 48 | 4.6348 | 0.0000 | 4.6348 |
+| nestor_100m | 8192 | equal_tokens | 48 | 4.8075 | 0.1728 | 4.6348 |
+| nestor_100m | 8192 | equal_flops_new | 52 | 4.8050 | 0.1703 | 4.6348 |
+| moe_100m | 16384 | equal_tokens | 48 | 4.6259 | 0.0000 | 4.6260 |
+| nestor_100m | 16384 | equal_tokens | 48 | 4.8125 | 0.1865 | 4.6260 |
+| nestor_100m | 16384 | equal_flops_new | 54 | 4.8084 | 0.1824 | 4.6260 |
+[2026-11-22T20:37:28Z] results: 178 files, 14G; READY FOR COPY-BACK (sync_back.ps1)
+[2026-11-22T20:37:28Z] final_eval exit 0

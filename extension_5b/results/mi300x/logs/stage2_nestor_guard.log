@@ -1,0 +1,85 @@
+[guard 2026-11-22T02:41:20Z] start: pid 22069, steps 19080, stop_by 2026-11-23T11:00:00Z, milestones [1908, 3816, 7632, 11448]
+[guard 2026-11-22T03:09:50Z] checkpoint step 477: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00000477.pt
+[guard 2026-11-22T03:09:50Z] projection at step 477: 3.180 s/step -> finish 2026-11-22T19:50:35Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T03:34:50Z] checkpoint step 954: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00000954.pt
+[guard 2026-11-22T03:34:50Z] projection at step 954: 3.162 s/step -> finish 2026-11-22T19:44:46Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T04:00:20Z] checkpoint step 1431: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00001431.pt
+[guard 2026-11-22T04:00:20Z] projection at step 1431: 3.177 s/step -> finish 2026-11-22T19:49:39Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T04:25:21Z] checkpoint step 1908: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00001908.pt
+[guard 2026-11-22T04:25:21Z] milestone 1908: slim export started -> /rgf/results/export/nestor_100m_lt5b_step00001908_slim.pt
+[guard 2026-11-22T04:25:21Z] projection at step 1908: 3.200 s/step -> finish 2026-11-22T19:55:47Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T04:51:21Z] checkpoint step 2385: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00002385.pt
+[guard 2026-11-22T04:51:21Z] projection at step 2385: 3.210 s/step -> finish 2026-11-22T19:59:01Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T05:16:51Z] checkpoint step 2862: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00002862.pt
+[guard 2026-11-22T05:16:51Z] projection at step 2862: 3.222 s/step -> finish 2026-11-22T20:02:02Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T05:42:21Z] checkpoint step 3339: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00003339.pt
+[guard 2026-11-22T05:42:21Z] projection at step 3339: 3.218 s/step -> finish 2026-11-22T20:00:54Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T06:08:21Z] checkpoint step 3816: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00003816.pt
+[guard 2026-11-22T06:08:21Z] milestone 3816: slim export started -> /rgf/results/export/nestor_100m_lt5b_step00003816_slim.pt
+[guard 2026-11-22T06:08:21Z] projection at step 3816: 3.225 s/step -> finish 2026-11-22T20:02:48Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T06:34:21Z] checkpoint step 4293: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00004293.pt
+[guard 2026-11-22T06:34:21Z] projection at step 4293: 3.247 s/step -> finish 2026-11-22T20:08:31Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T06:59:52Z] checkpoint step 4770: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00004770.pt
+[guard 2026-11-22T06:59:52Z] projection at step 4770: 3.233 s/step -> finish 2026-11-22T20:04:45Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T07:25:52Z] checkpoint step 5247: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00005247.pt
+[guard 2026-11-22T07:25:52Z] projection at step 5247: 3.231 s/step -> finish 2026-11-22T20:04:31Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T07:51:52Z] checkpoint step 5724: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00005724.pt
+[guard 2026-11-22T07:51:52Z] projection at step 5724: 3.256 s/step -> finish 2026-11-22T20:10:16Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T08:17:53Z] checkpoint step 6201: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00006201.pt
+[guard 2026-11-22T08:17:53Z] projection at step 6201: 3.264 s/step -> finish 2026-11-22T20:12:02Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T08:43:23Z] checkpoint step 6678: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00006678.pt
+[guard 2026-11-22T08:43:23Z] projection at step 6678: 3.247 s/step -> finish 2026-11-22T20:07:53Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T09:09:23Z] checkpoint step 7155: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00007155.pt
+[guard 2026-11-22T09:09:23Z] projection at step 7155: 3.231 s/step -> finish 2026-11-22T20:04:41Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T09:34:54Z] checkpoint step 7632: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00007632.pt
+[guard 2026-11-22T09:34:54Z] milestone 7632: slim export started -> /rgf/results/export/nestor_100m_lt5b_step00007632_slim.pt
+[guard 2026-11-22T09:34:54Z] projection at step 7632: 3.225 s/step -> finish 2026-11-22T20:03:18Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T10:00:24Z] checkpoint step 8109: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00008109.pt
+[guard 2026-11-22T10:00:24Z] projection at step 8109: 3.226 s/step -> finish 2026-11-22T20:03:13Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T10:26:24Z] checkpoint step 8586: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00008586.pt
+[guard 2026-11-22T10:26:24Z] projection at step 8586: 3.245 s/step -> finish 2026-11-22T20:06:51Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T10:52:25Z] checkpoint step 9063: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00009063.pt
+[guard 2026-11-22T10:52:25Z] projection at step 9063: 3.255 s/step -> finish 2026-11-22T20:08:31Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T11:18:25Z] checkpoint step 9540: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00009540.pt
+[guard 2026-11-22T11:18:25Z] projection at step 9540: 3.242 s/step -> finish 2026-11-22T20:06:31Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T11:43:56Z] checkpoint step 10017: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00010017.pt
+[guard 2026-11-22T11:43:56Z] projection at step 10017: 3.231 s/step -> finish 2026-11-22T20:04:21Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T12:09:56Z] checkpoint step 10494: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00010494.pt
+[guard 2026-11-22T12:09:56Z] projection at step 10494: 3.231 s/step -> finish 2026-11-22T20:04:34Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T12:35:27Z] checkpoint step 10971: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00010971.pt
+[guard 2026-11-22T12:35:27Z] projection at step 10971: 3.237 s/step -> finish 2026-11-22T20:05:10Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T13:01:27Z] checkpoint step 11448: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00011448.pt
+[guard 2026-11-22T13:01:27Z] milestone 11448: slim export started -> /rgf/results/export/nestor_100m_lt5b_step00011448_slim.pt
+[guard 2026-11-22T13:01:27Z] projection at step 11448: 3.245 s/step -> finish 2026-11-22T20:06:21Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T13:27:28Z] checkpoint step 11925: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00011925.pt
+[guard 2026-11-22T13:27:28Z] projection at step 11925: 3.258 s/step -> finish 2026-11-22T20:07:53Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T13:53:28Z] checkpoint step 12402: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00012402.pt
+[guard 2026-11-22T13:53:28Z] projection at step 12402: 3.249 s/step -> finish 2026-11-22T20:06:55Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T14:18:59Z] checkpoint step 12879: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00012879.pt
+[guard 2026-11-22T14:18:59Z] projection at step 12879: 3.229 s/step -> finish 2026-11-22T20:04:20Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T14:44:29Z] checkpoint step 13356: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00013356.pt
+[guard 2026-11-22T14:44:29Z] projection at step 13356: 3.227 s/step -> finish 2026-11-22T20:03:51Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T15:10:30Z] checkpoint step 13833: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00013833.pt
+[guard 2026-11-22T15:10:30Z] projection at step 13833: 3.229 s/step -> finish 2026-11-22T20:04:16Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T15:36:00Z] checkpoint step 14310: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00014310.pt
+[guard 2026-11-22T15:36:00Z] projection at step 14310: 3.227 s/step -> finish 2026-11-22T20:03:50Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T16:01:31Z] checkpoint step 14787: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00014787.pt
+[guard 2026-11-22T16:01:31Z] projection at step 14787: 3.227 s/step -> finish 2026-11-22T20:03:35Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T16:27:32Z] checkpoint step 15264: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00015264.pt
+[guard 2026-11-22T16:27:32Z] projection at step 15264: 3.234 s/step -> finish 2026-11-22T20:04:13Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T16:53:02Z] checkpoint step 15741: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00015741.pt
+[guard 2026-11-22T16:53:02Z] projection at step 15741: 3.230 s/step -> finish 2026-11-22T20:03:41Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T17:19:03Z] checkpoint step 16218: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00016218.pt
+[guard 2026-11-22T17:19:03Z] projection at step 16218: 3.228 s/step -> finish 2026-11-22T20:03:47Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T17:44:34Z] checkpoint step 16695: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00016695.pt
+[guard 2026-11-22T17:44:34Z] projection at step 16695: 3.222 s/step -> finish 2026-11-22T20:03:17Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T18:10:04Z] checkpoint step 17172: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00017172.pt
+[guard 2026-11-22T18:10:04Z] projection at step 17172: 3.225 s/step -> finish 2026-11-22T20:03:09Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T18:36:05Z] checkpoint step 17649: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00017649.pt
+[guard 2026-11-22T18:36:05Z] projection at step 17649: 3.231 s/step -> finish 2026-11-22T20:03:32Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T19:01:36Z] checkpoint step 18126: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00018126.pt
+[guard 2026-11-22T19:01:36Z] projection at step 18126: 3.232 s/step -> finish 2026-11-22T20:03:14Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T19:27:37Z] checkpoint step 18603: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00018603.pt
+[guard 2026-11-22T19:27:37Z] projection at step 18603: 3.246 s/step -> finish 2026-11-22T20:03:33Z; deadline 2026-11-23T11:00:00Z
+[guard 2026-11-22T19:53:37Z] checkpoint step 19080: /rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00019080.pt
+[guard 2026-11-22T19:53:37Z] trainer exited

@@ -1,0 +1,29 @@
+{
+ "src": "/rgf/code/rgf_code/outputs/continual/nestor_100m_ext8192_equal_flops_new_m4/nestor_100m_ext8192_equal_flops_new/20261121_154232__nestor_100m_ext8192_equal_flops_new_train/checkpoints/model_final.pt",
+ "src_bytes": 3407675782,
+ "src_sha256": "bd7e1937b3435c89f49289e9f14ff866e3c92e381c8d82d529942d35b0ae45af",
+ "src_keys": [
+  "epoch",
+  "git_sha",
+  "model",
+  "optimizer",
+  "scheduler",
+  "step"
+ ],
+ "dst": "/rgf/results/export_stage1/nestor_100m_ext8192_equal_flops_new_m4_final_slim.pt",
+ "dst_bytes": 1510363158,
+ "dst_sha256": "72f95e425100b722c33f571773adf17fedd3f699a87eb3def9842e39e152cb33",
+ "step": 52,
+ "epoch": 1,
+ "git_sha": null,
+ "tensors": 859,
+ "params": 377506837,
+ "dtypes": [
+  "torch.float32"
+ ],
+ "mismatched": [],
+ "n_mismatched": 0,
+ "extra_keys": [],
+ "identical": true,
+ "seconds": 6.0
+}

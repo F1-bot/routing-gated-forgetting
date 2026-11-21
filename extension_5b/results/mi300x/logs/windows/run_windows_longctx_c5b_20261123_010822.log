@@ -1,0 +1,25 @@
+W1123 01:08:24.537000 34671 torch/_inductor/heuristics/template/triton.py:197] ROCm origami GEMM selection is not supported on ROCm 10.0+ (detected 10.2); origami disabled.
+W1123 01:08:28.043000 34681 torch/_inductor/heuristics/template/triton.py:197] ROCm origami GEMM selection is not supported on ROCm 10.0+ (detected 10.2); origami disabled.
+[2026-11-23T01:08:28Z] windows longctx_c5b: start; lanes 3; deadline 2026-11-23T06:00:00Z; RoPE base 8192 -> 500000, 16384 -> 1000000
+[2026-11-23T01:08:28Z] items: 6
+[2026-11-23T01:08:28Z] start longctx_c5b__moe_100m_lt5b_ext16384_equal_tokens_m2_final_slim (S=16384, equal_tokens, RoPE base 1000000)
+[2026-11-23T01:08:30Z] start longctx_c5b__moe_100m_lt5b_ext8192_equal_tokens_m4_final_slim (S=8192, equal_tokens, RoPE base 500000)
+[2026-11-23T01:08:32Z] start longctx_c5b__nestor_100m_lt5b_ext16384_equal_flops_new_m2_final_slim (S=16384, equal_flops_new, RoPE base 1000000)
+[2026-11-23T01:09:19Z] done longctx_c5b__moe_100m_lt5b_ext8192_equal_tokens_m4_final_slim exit 0 ce=3.398711501 mean=3.398711501 windows=200 tokens=1638200 step=48 37.9s
+[2026-11-23T01:09:19Z] start longctx_c5b__nestor_100m_lt5b_ext16384_equal_tokens_m2_final_slim (S=16384, equal_tokens, RoPE base 1000000)
+[2026-11-23T01:10:15Z] done longctx_c5b__moe_100m_lt5b_ext16384_equal_tokens_m2_final_slim exit 0 ce=3.405890392 mean=3.405890392 windows=200 tokens=3276600 step=48 96.6s
+[2026-11-23T01:10:15Z] start longctx_c5b__nestor_100m_lt5b_ext8192_equal_flops_new_m4_final_slim (S=8192, equal_flops_new, RoPE base 500000)
+[2026-11-23T01:12:52Z] done longctx_c5b__nestor_100m_lt5b_ext8192_equal_flops_new_m4_final_slim exit 0 ce=3.374285264 mean=3.374285264 windows=200 tokens=1638200 step=52 145.8s
+[2026-11-23T01:12:52Z] start longctx_c5b__nestor_100m_lt5b_ext8192_equal_tokens_m4_final_slim (S=8192, equal_tokens, RoPE base 500000)
+[2026-11-23T01:13:07Z] done longctx_c5b__nestor_100m_lt5b_ext16384_equal_tokens_m2_final_slim exit 0 ce=3.385954853 mean=3.385954853 windows=200 tokens=3276600 step=48 217.6s
+[2026-11-23T01:13:15Z] done longctx_c5b__nestor_100m_lt5b_ext16384_equal_flops_new_m2_final_slim exit 0 ce=3.381502512 mean=3.381502512 windows=200 tokens=3276600 step=54 272.1s
+[2026-11-23T01:14:18Z] done longctx_c5b__nestor_100m_lt5b_ext8192_equal_tokens_m4_final_slim exit 0 ce=3.376458664 mean=3.376458664 windows=200 tokens=1638200 step=48 75.5s
+[2026-11-23T01:14:18Z] windows longctx_c5b: evaluations finished
+[check] longctx_c5b: 6/6 pass, present 6, missing [], max |d| 4.440892098500626e-16
+[check]   longctx_c5b__moe_100m_lt5b_ext16384_equal_tokens_m2_final_slim.json: S=16384 equal_tokens mean=3.405890392 rec=3.4058903921700465 |d|=0.0 pass=True
+[check]   longctx_c5b__moe_100m_lt5b_ext8192_equal_tokens_m4_final_slim.json: S=8192 equal_tokens mean=3.398711501 rec=3.3987115014287785 |d|=0.0 pass=True
+[check]   longctx_c5b__nestor_100m_lt5b_ext16384_equal_flops_new_m2_final_slim.json: S=16384 equal_flops_new mean=3.381502512 rec=3.3815025120122613 |d|=0.0 pass=True
+[check]   longctx_c5b__nestor_100m_lt5b_ext16384_equal_tokens_m2_final_slim.json: S=16384 equal_tokens mean=3.385954853 rec=3.385954852567257 |d|=4.440892098500626e-16 pass=True
+[check]   longctx_c5b__nestor_100m_lt5b_ext8192_equal_flops_new_m4_final_slim.json: S=8192 equal_flops_new mean=3.374285264 rec=3.374285264386026 |d|=0.0 pass=True
+[check]   longctx_c5b__nestor_100m_lt5b_ext8192_equal_tokens_m4_final_slim.json: S=8192 equal_tokens mean=3.376458664 rec=3.376458664378205 |d|=0.0 pass=True
+[2026-11-23T01:14:18Z] windows longctx_c5b: check exit 0

@@ -1,0 +1,125 @@
+{
+ "utc": "2026-11-21T12:57:40Z",
+ "files": [
+  {
+   "path": "global-shard_02_of_10/local-shard_0_of_10/shard_00000000_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_02_of_10/local-shard_0_of_10/shard_00000000_processed.jsonl.zst",
+   "bytes": 133233035,
+   "sha256": "4c5ce60258943051758148653c448bb57724af7592cc9d3e9c053cc6f9e10323",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 1.4
+  },
+  {
+   "path": "global-shard_02_of_10/local-shard_0_of_10/shard_00000001_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_02_of_10/local-shard_0_of_10/shard_00000001_processed.jsonl.zst",
+   "bytes": 150026324,
+   "sha256": "0dacd503cf69ef452e7bef2d12f53939d5a378e7cad41b4ef0870004baab679b",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 1.6
+  },
+  {
+   "path": "global-shard_02_of_10/local-shard_0_of_10/shard_00000002_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_02_of_10/local-shard_0_of_10/shard_00000002_processed.jsonl.zst",
+   "bytes": 177616988,
+   "sha256": "6f450f87c6cb0b7dfc7acbba4ee723baf576ba22f00ccd51f1484d6b12de9ca8",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 1.4
+  },
+  {
+   "path": "global-shard_02_of_10/local-shard_0_of_10/shard_00000003_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_02_of_10/local-shard_0_of_10/shard_00000003_processed.jsonl.zst",
+   "bytes": 189967203,
+   "sha256": "0258b3ae53a116cfc74279e828f61b50a6711aeaf26e4689132aa85b1c844914",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 2.2
+  },
+  {
+   "path": "global-shard_02_of_10/local-shard_0_of_10/shard_00000004_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_02_of_10/local-shard_0_of_10/shard_00000004_processed.jsonl.zst",
+   "bytes": 196924991,
+   "sha256": "93ffe82bcad7c695c1ac8f111988679bc51e37de41f577fb9d6051213ba69db2",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 1.7
+  },
+  {
+   "path": "global-shard_02_of_10/local-shard_0_of_10/shard_00000005_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_02_of_10/local-shard_0_of_10/shard_00000005_processed.jsonl.zst",
+   "bytes": 191650190,
+   "sha256": "0171cf472d3a3477ad37c4e6e0b7b214e6671b57f7666bc855686f1c391518dc",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 1.7
+  },
+  {
+   "path": "global-shard_02_of_10/local-shard_0_of_10/shard_00000006_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_02_of_10/local-shard_0_of_10/shard_00000006_processed.jsonl.zst",
+   "bytes": 222827970,
+   "sha256": "f6e14a97ea7d0ad9fbcb08141754204d7d09578fb1fbee06d44daa6d4a5abd6a",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 2.2
+  },
+  {
+   "path": "global-shard_02_of_10/local-shard_0_of_10/shard_00000007_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_02_of_10/local-shard_0_of_10/shard_00000007_processed.jsonl.zst",
+   "bytes": 235489055,
+   "sha256": "31178ca9769ee60238c5c6c25e75cd484552084c084373016b44ddc4103a6aea",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 2.5
+  },
+  {
+   "path": "global-shard_02_of_10/local-shard_0_of_10/shard_00000008_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_02_of_10/local-shard_0_of_10/shard_00000008_processed.jsonl.zst",
+   "bytes": 219979593,
+   "sha256": "936ce8ee4f9c4321b4a78d4a96e189f79369da307ba790319606c9208c410b7b",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 1.7
+  },
+  {
+   "path": "global-shard_02_of_10/local-shard_0_of_10/shard_00000009_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_02_of_10/local-shard_0_of_10/shard_00000009_processed.jsonl.zst",
+   "bytes": 214310282,
+   "sha256": "084db09533708ca51e0473a387db12b3f91703251a1f63d63f1ba8a86803e5f4",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 2.0
+  },
+  {
+   "path": "global-shard_02_of_10/local-shard_0_of_10/shard_00000010_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_02_of_10/local-shard_0_of_10/shard_00000010_processed.jsonl.zst",
+   "bytes": 210196744,
+   "sha256": "70a233fdbc10727017c38e9b2e1b84c6d5c1dca6ee68cdfd5b354a2ce19da749",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 1.4
+  },
+  {
+   "path": "global-shard_02_of_10/local-shard_0_of_10/shard_00000011_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_02_of_10/local-shard_0_of_10/shard_00000011_processed.jsonl.zst",
+   "bytes": 217317921,
+   "sha256": "6c0a4ff911c08d7529e38aefb78c2192d892f6d62f92492a3f4a926070c5ccbd",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 1.8
+  },
+  {
+   "path": "global-shard_10_of_10/local-shard_0_of_10/shard_00000000_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_10_of_10/local-shard_0_of_10/shard_00000000_processed.jsonl.zst",
+   "bytes": 215318914,
+   "sha256": "3a7b37eae2e65cdbaab495456d46dc1df06729dc76555b8418752187e7c89d4a",
+   "hash_source": "project manifest",
+   "ok": true,
+   "seconds": 1.7
+  }
+ ],
+ "problems": [],
+ "api_error": null,
+ "ok": true
+}

@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "experiment": "nestor_100m",
+  "checkpoint": {
+   "path": "stageB5b\\root\\outputs\\continual\\nestor_100m_adapt_owm_m4c\\nestor_100m_adapt_owm\\20261123_042639__nestor_100m_adapt_owm_train\\checkpoints\\model_final.pt",
+   "size": 3400441546,
+   "head_sha256": "14761c883f34100d72755e003f702f7b9351f7f0a4abda96dc1716dcff295ff0"
+  },
+  "base": null,
+  "step": 96,
+  "precision": "fp32",
+  "device": "cuda",
+  "created": "2026-11-23T08:13:24"
+ },
+ "results": {
+  "ckpt|dclm09": {
+   "ce": 3.4643144514556625,
+   "windows": 500,
+   "seconds": 221.4,
+   "file": "stageB_windows\\nestor_100m\\adapt_owm\\ckpt__dclm09.npz"
+  },
+  "ckpt|owm": {
+   "ce": 3.085730105192117,
+   "windows": 500,
+   "seconds": 221.1,
+   "file": "stageB_windows\\nestor_100m\\adapt_owm\\ckpt__owm.npz"
+  }
+ }
+}

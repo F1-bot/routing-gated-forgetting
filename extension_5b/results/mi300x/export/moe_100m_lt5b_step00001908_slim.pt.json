@@ -1,0 +1,29 @@
+{
+ "src": "/rgf/outputs/stage2/moe_100m_lt5b/20261121_165606__moe_100m_lt5b_train/checkpoints/model_00001908.pt",
+ "src_bytes": 3370941320,
+ "src_sha256": "22b9eed97f629f905575910a6cde47592d963d23a39afce2a09bbca6e98bb6b1",
+ "src_keys": [
+  "epoch",
+  "git_sha",
+  "model",
+  "optimizer",
+  "scheduler",
+  "step"
+ ],
+ "dst": "/rgf/results/export/moe_100m_lt5b_step00001908_slim.pt",
+ "dst_bytes": 1493623910,
+ "dst_sha256": "40d40622efd9a0ae4a72020e15a467006830168a3bf05c3701dea2e557396453",
+ "step": 1908,
+ "epoch": 0,
+ "git_sha": null,
+ "tensors": 205,
+ "params": 373387681,
+ "dtypes": [
+  "torch.float32"
+ ],
+ "mismatched": [],
+ "n_mismatched": 0,
+ "extra_keys": [],
+ "identical": true,
+ "seconds": 5.5
+}

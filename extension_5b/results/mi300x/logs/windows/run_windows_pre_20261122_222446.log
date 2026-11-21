@@ -1,0 +1,86 @@
+W1122 22:24:49.566000 31727 torch/_inductor/heuristics/template/triton.py:197] ROCm origami GEMM selection is not supported on ROCm 10.0+ (detected 10.2); origami disabled.
+W1122 22:24:53.049000 31737 torch/_inductor/heuristics/template/triton.py:197] ROCm origami GEMM selection is not supported on ROCm 10.0+ (detected 10.2); origami disabled.
+[2026-11-22T22:24:53Z] windows pre: start; lanes 3; deadline 2026-11-23T06:00:00Z; RoPE base 8192 -> 500000, 16384 -> 1000000
+[2026-11-22T22:24:53Z] items: 26
+[2026-11-22T22:24:53Z] start stage2__nestor_100m_lt5b_final_slim__val09
+[2026-11-22T22:24:55Z] start stage2__nestor_100m_lt5b_step00001908_slim__val09
+[2026-11-22T22:24:57Z] start stage2__nestor_100m_lt5b_step00003816_slim__val09
+[2026-11-22T22:33:35Z] done stage2__nestor_100m_lt5b_step00001908_slim__val09 exit 0 ce=4.830408074 mean=4.830408074 windows=2443 tokens=10004085 step=1908 509.1s
+[2026-11-22T22:33:35Z] start stage2__nestor_100m_lt5b_step00007632_slim__val09
+[2026-11-22T22:38:13Z] done stage2__nestor_100m_lt5b_step00003816_slim__val09 exit 0 ce=4.103946587 mean=4.103946587 windows=2443 tokens=10004085 step=3816 785.1s
+[2026-11-22T22:38:13Z] start stage2__nestor_100m_lt5b_step00011448_slim__val09
+[2026-11-22T22:42:59Z] done stage2__nestor_100m_lt5b_final_slim__val09 exit 0 ce=3.358067038 mean=3.358067038 windows=2443 tokens=10004085 step=19080 1075.2s
+[2026-11-22T22:42:59Z] start stage2__nestor_100m_lt5b_final_slim__val10
+[2026-11-22T22:46:20Z] done stage2__nestor_100m_lt5b_step00007632_slim__val09 exit 0 ce=3.769170943 mean=3.769170943 windows=2443 tokens=10004085 step=7632 753.9s
+[2026-11-22T22:46:20Z] start stage2__nestor_100m_lt5b_step00001908_slim__val10
+[2026-11-22T22:49:07Z] done stage2__nestor_100m_lt5b_final_slim__val10 exit 0 ce=3.433459542 mean=3.433459542 windows=1222 tokens=5004090 step=19080 356.3s
+[2026-11-22T22:49:07Z] start stage2__nestor_100m_lt5b_step00003816_slim__val10
+[2026-11-22T22:52:10Z] done stage2__nestor_100m_lt5b_step00001908_slim__val10 exit 0 ce=4.868756382 mean=4.868756382 windows=1222 tokens=5004090 step=1908 338.8s
+[2026-11-22T22:52:10Z] start stage2__nestor_100m_lt5b_step00007632_slim__val10
+[2026-11-22T22:52:13Z] done stage2__nestor_100m_lt5b_step00011448_slim__val09 exit 0 ce=3.612518323 mean=3.612518323 windows=2443 tokens=10004085 step=11448 829.1s
+[2026-11-22T22:52:13Z] start stage2__nestor_100m_lt5b_step00011448_slim__val10
+[2026-11-22T22:56:40Z] done stage2__nestor_100m_lt5b_step00007632_slim__val10 exit 0 ce=3.819827010 mean=3.819827010 windows=1222 tokens=5004090 step=7632 258.5s
+[2026-11-22T22:56:40Z] start stage2__moe_100m_lt5b_final_slim__val09
+[2026-11-22T22:57:59Z] done stage2__nestor_100m_lt5b_step00003816_slim__val10 exit 0 ce=4.141510522 mean=4.141510522 windows=1222 tokens=5004090 step=3816 522.2s
+[2026-11-22T22:57:59Z] start stage2__moe_100m_lt5b_step00001908_slim__val09
+[2026-11-22T22:59:48Z] done stage2__moe_100m_lt5b_final_slim__val09 exit 0 ce=3.387632924 mean=3.387632924 windows=2443 tokens=10004085 step=19080 178.4s
+[2026-11-22T22:59:48Z] start stage2__moe_100m_lt5b_step00003816_slim__val09
+[2026-11-22T23:00:11Z] done stage2__nestor_100m_lt5b_step00011448_slim__val10 exit 0 ce=3.672223703 mean=3.672223703 windows=1222 tokens=5004090 step=11448 467.4s
+[2026-11-22T23:00:11Z] start stage2__moe_100m_lt5b_step00007632_slim__val09
+[2026-11-22T23:02:41Z] done stage2__moe_100m_lt5b_step00003816_slim__val09 exit 0 ce=4.115297050 mean=4.115297050 windows=2443 tokens=10004085 step=3816 163.2s
+[2026-11-22T23:02:41Z] start stage2__moe_100m_lt5b_step00011448_slim__val09
+[2026-11-22T23:03:17Z] done stage2__moe_100m_lt5b_step00001908_slim__val09 exit 0 ce=4.729966459 mean=4.729966459 windows=2443 tokens=10004085 step=1908 307.8s
+[2026-11-22T23:03:17Z] start stage2__moe_100m_lt5b_final_slim__val10
+[2026-11-22T23:05:42Z] done stage2__moe_100m_lt5b_step00011448_slim__val09 exit 0 ce=3.656253751 mean=3.656253751 windows=2443 tokens=10004085 step=11448 171.1s
+[2026-11-22T23:05:42Z] start stage2__moe_100m_lt5b_step00001908_slim__val10
+[2026-11-22T23:05:45Z] done stage2__moe_100m_lt5b_step00007632_slim__val09 exit 0 ce=3.809109686 mean=3.809109686 windows=2443 tokens=10004085 step=7632 324.4s
+[2026-11-22T23:05:45Z] start stage2__moe_100m_lt5b_step00003816_slim__val10
+[2026-11-22T23:06:16Z] done stage2__moe_100m_lt5b_final_slim__val10 exit 0 ce=3.462376132 mean=3.462376132 windows=1222 tokens=5004090 step=19080 168.7s
+[2026-11-22T23:06:16Z] start stage2__moe_100m_lt5b_step00007632_slim__val10
+[2026-11-22T23:07:27Z] done stage2__moe_100m_lt5b_step00003816_slim__val10 exit 0 ce=4.154159311 mean=4.154159311 windows=1222 tokens=5004090 step=3816 91.8s
+[2026-11-22T23:07:27Z] start stage2__moe_100m_lt5b_step00011448_slim__val10
+[2026-11-22T23:08:03Z] done stage2__moe_100m_lt5b_step00001908_slim__val10 exit 0 ce=4.768191374 mean=4.768191374 windows=1222 tokens=5004090 step=1908 130.0s
+[2026-11-22T23:08:03Z] start longctx_stage1__moe_100m_ext16384_equal_tokens_m2_final_slim (S=16384, equal_tokens, RoPE base 1000000)
+[2026-11-22T23:08:37Z] done stage2__moe_100m_lt5b_step00007632_slim__val10 exit 0 ce=3.857180708 mean=3.857180708 windows=1222 tokens=5004090 step=7632 130.7s
+[2026-11-22T23:08:37Z] start longctx_stage1__moe_100m_ext8192_equal_tokens_m4_final_slim (S=8192, equal_tokens, RoPE base 500000)
+[2026-11-22T23:09:37Z] done longctx_stage1__moe_100m_ext16384_equal_tokens_m2_final_slim exit 0 ce=4.625941388 mean=4.625941388 windows=200 tokens=3276600 step=48 84.1s
+[2026-11-22T23:09:37Z] start longctx_stage1__nestor_100m_ext16384_equal_flops_new_m2_final_slim (S=16384, equal_flops_new, RoPE base 1000000)
+[2026-11-22T23:09:48Z] done longctx_stage1__moe_100m_ext8192_equal_tokens_m4_final_slim exit 0 ce=4.634760922 mean=4.634760922 windows=200 tokens=1638200 step=48 60.6s
+[2026-11-22T23:09:48Z] start longctx_stage1__nestor_100m_ext16384_equal_tokens_m2_final_slim (S=16384, equal_tokens, RoPE base 1000000)
+[2026-11-22T23:09:52Z] done stage2__moe_100m_lt5b_step00011448_slim__val10 exit 0 ce=3.715036861 mean=3.715036861 windows=1222 tokens=5004090 step=11448 134.9s
+[2026-11-22T23:09:52Z] start longctx_stage1__nestor_100m_ext8192_equal_flops_new_m4_final_slim (S=8192, equal_flops_new, RoPE base 500000)
+[2026-11-22T23:12:28Z] done longctx_stage1__nestor_100m_ext8192_equal_flops_new_m4_final_slim exit 0 ce=4.805046469 mean=4.805046469 windows=200 tokens=1638200 step=52 145.7s
+[2026-11-22T23:12:28Z] start longctx_stage1__nestor_100m_ext8192_equal_tokens_m4_final_slim (S=8192, equal_tokens, RoPE base 500000)
+[2026-11-22T23:13:15Z] done longctx_stage1__nestor_100m_ext16384_equal_tokens_m2_final_slim exit 0 ce=4.812464875 mean=4.812464875 windows=200 tokens=3276600 step=48 196.8s
+[2026-11-22T23:13:58Z] done longctx_stage1__nestor_100m_ext16384_equal_flops_new_m2_final_slim exit 0 ce=4.808366083 mean=4.808366083 windows=200 tokens=3276600 step=54 250.8s
+[2026-11-22T23:14:12Z] done longctx_stage1__nestor_100m_ext8192_equal_tokens_m4_final_slim exit 0 ce=4.807534679 mean=4.807534679 windows=200 tokens=1638200 step=48 93.4s
+[2026-11-22T23:14:12Z] windows pre: evaluations finished
+[check] stage2: 20/20 pass, present 20, missing [], max |d| 8.881784197001252e-16
+[check]   stage2__moe_100m_lt5b_final_slim__val09.json: val09 mean=3.387632924 rec=3.3876329244113155 |d|=4.440892098500626e-16 pass=True
+[check]   stage2__moe_100m_lt5b_final_slim__val10.json: val10 mean=3.462376132 rec=3.462376132183249 |d|=0.0 pass=True
+[check]   stage2__moe_100m_lt5b_step00001908_slim__val09.json: val09 mean=4.729966459 rec=4.729966458506388 |d|=0.0 pass=True
+[check]   stage2__moe_100m_lt5b_step00001908_slim__val10.json: val10 mean=4.768191374 rec=4.768191373948298 |d|=0.0 pass=True
+[check]   stage2__moe_100m_lt5b_step00003816_slim__val09.json: val09 mean=4.115297050 rec=4.1152970495927415 |d|=0.0 pass=True
+[check]   stage2__moe_100m_lt5b_step00003816_slim__val10.json: val10 mean=4.154159311 rec=4.154159311355187 |d|=8.881784197001252e-16 pass=True
+[check]   stage2__moe_100m_lt5b_step00007632_slim__val09.json: val09 mean=3.809109686 rec=3.8091096859198643 |d|=0.0 pass=True
+[check]   stage2__moe_100m_lt5b_step00007632_slim__val10.json: val10 mean=3.857180708 rec=3.8571807077240505 |d|=0.0 pass=True
+[check]   stage2__moe_100m_lt5b_step00011448_slim__val09.json: val09 mean=3.656253751 rec=3.656253750713927 |d|=0.0 pass=True
+[check]   stage2__moe_100m_lt5b_step00011448_slim__val10.json: val10 mean=3.715036861 rec=3.715036861078107 |d|=4.440892098500626e-16 pass=True
+[check]   stage2__nestor_100m_lt5b_final_slim__val09.json: val09 mean=3.358067038 rec=3.358067037964601 |d|=0.0 pass=True
+[check]   stage2__nestor_100m_lt5b_final_slim__val10.json: val10 mean=3.433459542 rec=3.4334595423990053 |d|=0.0 pass=True
+[check]   stage2__nestor_100m_lt5b_step00001908_slim__val09.json: val09 mean=4.830408074 rec=4.830408074492976 |d|=0.0 pass=True
+[check]   stage2__nestor_100m_lt5b_step00001908_slim__val10.json: val10 mean=4.868756382 rec=4.868756382279296 |d|=0.0 pass=True
+[check]   stage2__nestor_100m_lt5b_step00003816_slim__val09.json: val09 mean=4.103946587 rec=4.10394658664748 |d|=0.0 pass=True
+[check]   stage2__nestor_100m_lt5b_step00003816_slim__val10.json: val10 mean=4.141510522 rec=4.141510521736969 |d|=0.0 pass=True
+[check]   stage2__nestor_100m_lt5b_step00007632_slim__val09.json: val09 mean=3.769170943 rec=3.76917094288858 |d|=4.440892098500626e-16 pass=True
+[check]   stage2__nestor_100m_lt5b_step00007632_slim__val10.json: val10 mean=3.819827010 rec=3.819827010119004 |d|=4.440892098500626e-16 pass=True
+[check]   stage2__nestor_100m_lt5b_step00011448_slim__val09.json: val09 mean=3.612518323 rec=3.612518323374277 |d|=0.0 pass=True
+[check]   stage2__nestor_100m_lt5b_step00011448_slim__val10.json: val10 mean=3.672223703 rec=3.6722237025542794 |d|=0.0 pass=True
+[check] longctx_stage1: 6/6 pass, present 6, missing [], max |d| 0.0
+[check]   longctx_stage1__moe_100m_ext16384_equal_tokens_m2_final_slim.json: S=16384 equal_tokens mean=4.625941388 rec=4.625941387652215 |d|=0.0 pass=True
+[check]   longctx_stage1__moe_100m_ext8192_equal_tokens_m4_final_slim.json: S=8192 equal_tokens mean=4.634760922 rec=4.634760921619384 |d|=0.0 pass=True
+[check]   longctx_stage1__nestor_100m_ext16384_equal_flops_new_m2_final_slim.json: S=16384 equal_flops_new mean=4.808366083 rec=4.808366083316166 |d|=0.0 pass=True
+[check]   longctx_stage1__nestor_100m_ext16384_equal_tokens_m2_final_slim.json: S=16384 equal_tokens mean=4.812464875 rec=4.812464875223173 |d|=0.0 pass=True
+[check]   longctx_stage1__nestor_100m_ext8192_equal_flops_new_m4_final_slim.json: S=8192 equal_flops_new mean=4.805046469 rec=4.805046468685142 |d|=0.0 pass=True
+[check]   longctx_stage1__nestor_100m_ext8192_equal_tokens_m4_final_slim.json: S=8192 equal_tokens mean=4.807534679 rec=4.807534678639284 |d|=0.0 pass=True
+[2026-11-22T23:14:12Z] windows pre: check exit 0

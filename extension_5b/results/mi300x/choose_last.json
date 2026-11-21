@@ -1,0 +1,165 @@
+{
+ "target_windows": 1221120,
+ "margin": 0.03,
+ "ratio": 0.5006,
+ "tokens_needed": 5151756288,
+ "last": 46,
+ "enough": true,
+ "files": [
+  {
+   "file": 16,
+   "bytes": 129288133,
+   "est_tokens_cum": 1803643746
+  },
+  {
+   "file": 17,
+   "bytes": 205422460,
+   "est_tokens_cum": 1906478229
+  },
+  {
+   "file": 18,
+   "bytes": 217774885,
+   "est_tokens_cum": 2015496336
+  },
+  {
+   "file": 19,
+   "bytes": 200459765,
+   "est_tokens_cum": 2115846494
+  },
+  {
+   "file": 20,
+   "bytes": 284930453,
+   "est_tokens_cum": 2258482678
+  },
+  {
+   "file": 21,
+   "bytes": 222492937,
+   "est_tokens_cum": 2369862642
+  },
+  {
+   "file": 22,
+   "bytes": 203268202,
+   "est_tokens_cum": 2471618703
+  },
+  {
+   "file": 23,
+   "bytes": 240200789,
+   "est_tokens_cum": 2591863217
+  },
+  {
+   "file": 24,
+   "bytes": 279859954,
+   "est_tokens_cum": 2731961109
+  },
+  {
+   "file": 25,
+   "bytes": 208704166,
+   "est_tokens_cum": 2836438414
+  },
+  {
+   "file": 26,
+   "bytes": 198653948,
+   "est_tokens_cum": 2935884580
+  },
+  {
+   "file": 27,
+   "bytes": 244714232,
+   "est_tokens_cum": 3058388524
+  },
+  {
+   "file": 28,
+   "bytes": 196020842,
+   "est_tokens_cum": 3156516557
+  },
+  {
+   "file": 29,
+   "bytes": 237136225,
+   "est_tokens_cum": 3275226951
+  },
+  {
+   "file": 30,
+   "bytes": 260477530,
+   "est_tokens_cum": 3405622002
+  },
+  {
+   "file": 31,
+   "bytes": 194498543,
+   "est_tokens_cum": 3502987972
+  },
+  {
+   "file": 32,
+   "bytes": 256610144,
+   "est_tokens_cum": 3631447010
+  },
+  {
+   "file": 33,
+   "bytes": 253523818,
+   "est_tokens_cum": 3758361033
+  },
+  {
+   "file": 34,
+   "bytes": 257220637,
+   "est_tokens_cum": 3887125683
+  },
+  {
+   "file": 35,
+   "bytes": 213285890,
+   "est_tokens_cum": 3993896599
+  },
+  {
+   "file": 36,
+   "bytes": 216910336,
+   "est_tokens_cum": 4102481913
+  },
+  {
+   "file": 37,
+   "bytes": 218856736,
+   "est_tokens_cum": 4212041595
+  },
+  {
+   "file": 38,
+   "bytes": 219986654,
+   "est_tokens_cum": 4322166913
+  },
+  {
+   "file": 39,
+   "bytes": 247431679,
+   "est_tokens_cum": 4446031211
+  },
+  {
+   "file": 40,
+   "bytes": 227769600,
+   "est_tokens_cum": 4560052672
+  },
+  {
+   "file": 41,
+   "bytes": 194855603,
+   "est_tokens_cum": 4657597386
+  },
+  {
+   "file": 42,
+   "bytes": 221322032,
+   "est_tokens_cum": 4768391195
+  },
+  {
+   "file": 43,
+   "bytes": 225852894,
+   "est_tokens_cum": 4881453153
+  },
+  {
+   "file": 44,
+   "bytes": 207199881,
+   "est_tokens_cum": 4985177413
+  },
+  {
+   "file": 45,
+   "bytes": 203094950,
+   "est_tokens_cum": 5086846744
+  },
+  {
+   "file": 46,
+   "bytes": 192500939,
+   "est_tokens_cum": 5183212714
+  }
+ ]
+}

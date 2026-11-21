@@ -1,0 +1,5 @@
+W1122 22:23:50.298000 31592 torch/_inductor/heuristics/template/triton.py:197] ROCm origami GEMM selection is not supported on ROCm 10.0+ (detected 10.2); origami disabled.
+[pretrain] moe_100m: d=480 L=12 ctx=8192 rope=500000.0 init=- | 19080 steps x 524,288 tok/step = 10.00B tokens | data=/rgf/code/rgf_code/data/longctx/dclm_longdoc_ge8192_val.bin
+/usr/local/lib/python3.14/dist-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+RESULT {"experiment": "moe_100m", "checkpoint": "/rgf/results/export_stage1/moe_100m_ext8192_equal_tokens_m4_final_slim.pt", "val_bin": "dclm_longdoc_ge8192_val.bin", "block": 8192, "first_per_doc": true, "windows": 3, "tokens": 24573, "ce": 5.925523726498596, "step": 48, "seconds": 8.1, "precision": "fp32"}

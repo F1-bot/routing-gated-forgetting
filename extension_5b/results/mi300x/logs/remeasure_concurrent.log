@@ -1,0 +1,9 @@
+[2026-11-21T14:38:14Z] re-measure concurrent pair (r1)
+SHORT {"stop": "reached step 150", "rc": -15, "wall_s": 460.4, "sec_per_step_median": 2.8146, "tokens_per_s": 93137.21310310524, "mem_peak_alloc_gib": 31.0961, "oom": false, "traceback": false}
+SHORT {"stop": "reached step 80", "rc": -15, "wall_s": 552.5, "sec_per_step_median": 7.0017, "tokens_per_s": 37440.05027350501, "mem_peak_alloc_gib": 76.9847, "oom": false, "traceback": false}
+[2026-11-21T14:47:26Z] runs finished (rc moe 0, nestor 0); overlap medians
+[r1] both stepping 2026-11-21T14:40:00Z - 2026-11-21T14:45:53Z (353 s)
+[r1] con_moe: median 2.827 s/step over 125 steps [26, 150]; peak 31.0961 GiB; oom False traceback False
+[r1] con_nestor: median 7.029 s/step over 46 steps [6, 51]; peak 76.9847 GiB; oom False traceback False
+[target] 5B (sequential); s_moe 1.802 s_nestor 3.167 concurrent 2.827 / 7.029; projections {"5B": [28.15, 26.77], "3B": [17.09, 16.26], "2B": [11.56, 11.01]}
+[2026-11-21T14:47:26Z] decision r1: 5B (sequential), projected 28.15 h

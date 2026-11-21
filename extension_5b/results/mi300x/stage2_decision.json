@@ -1,0 +1,46 @@
+{
+ "utc": "2026-11-21T14:47:26Z",
+ "budget_h": 35.0,
+ "rule": "Pre-specified token-target rule for stage 2 (plan_mi300x_exploratory.md, section 4).\n\n  python choose_target.py --throughput stage0_throughput.json [--data-record DATA.record.json] [--budget-h 35]\n                          --out stage2_decision.json\n\nTargets T in {5B, 3B, 2B}. Steps scale the authors' 5B schedule: steps(T) = 19,080 x T / 5B (7,632 / 11,448 /\n19,080), warm-up = round(0.08 x steps) (611 / 916 / 1,526; the authors' 8 % rule), cosine to 1e-5 ending at steps(T).\nMeasured inputs (stage 0, steady state, median sec_per_step after the first 5 logged steps): s_M and s_N alone at\ntheir fastest valid batch shape; s_M,c and s_N,c with both jobs on the GPU at once.\n  W_seq(T) = steps(T) x (s_M + s_N) x 1.05 + 0.5 h\n  W_con(T) = [t1 + (steps(T) - t1 / s_slow,c) x s_slow] x 1.05 + 0.5 h, t1 = steps(T) x s_fast,c\n  mode = concurrent if W_con < 0.95 x W_seq, else sequential (both evaluated at 5B; the ratio does not depend on T)\n  target = the largest T with W_mode(T) <= budget (35 h) and steps(T) x 64 <= available 4,096-token windows.\nIf no T qualifies, the record says target \"none\" and stage 2 is not run.\n",
+ "target": "5B",
+ "mode": "sequential",
+ "steps": 19080,
+ "warmup": 1526,
+ "moe_run": "moe_m16",
+ "nestor_run": "nestor_m16_v0",
+ "s_moe": 1.8020999999999998,
+ "s_nestor": 3.16695,
+ "s_moe_concurrent": 2.827,
+ "s_nestor_concurrent": 7.029,
+ "micro_moe": 16,
+ "micro_nestor": 16,
+ "nestor_varlen": 0,
+ "windows_available": 1277733,
+ "projections": {
+  "5B": {
+   "steps": 19080,
+   "warmup": 1526,
+   "W_seq_h": 28.15,
+   "W_con_h": 26.77,
+   "windows_needed": 1221120,
+   "data_ok": true
+  },
+  "3B": {
+   "steps": 11448,
+   "warmup": 916,
+   "W_seq_h": 17.09,
+   "W_con_h": 16.26,
+   "windows_needed": 732672,
+   "data_ok": true
+  },
+  "2B": {
+   "steps": 7632,
+   "warmup": 611,
+   "W_seq_h": 11.56,
+   "W_con_h": 11.01,
+   "windows_needed": 488448,
+   "data_ok": true
+  }
+ },
+ "projected_hours": 28.15
+}

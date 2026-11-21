@@ -1,0 +1,228 @@
+{
+ "utc": "2026-11-21T12:51:46Z",
+ "probes": {
+  "env": {
+   "python": "3.14.4",
+   "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.43",
+   "torch": "2.15.0+rocm10.2.0",
+   "hip": "7.17.26434",
+   "cuda": null,
+   "cuda_available": true,
+   "device_count": 1,
+   "device": "AMD Instinct MI300X VF",
+   "total_memory_gib": 191.69,
+   "gcn_arch": "gfx942:sramecc+:xnack-",
+   "multi_processor_count": 304,
+   "triton": "3.9.0",
+   "numpy": "2.5.4",
+   "tiktoken": "0.14.0",
+   "jaxtyping": "0.3.11",
+   "zstandard": "0.25.0",
+   "wandb": "0.31.0",
+   "requests": "2.34.2",
+   "pytest": "9.2.0",
+   "allow_tf32_default": false,
+   "float32_matmul_precision_default": "highest",
+   "env": {
+    "HIP_VISIBLE_DEVICES": null,
+    "ROCR_VISIBLE_DEVICES": null,
+    "PYTORCH_HIP_ALLOC_CONF": "expandable_segments:True",
+    "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True",
+    "PYTORCH_ALLOC_CONF": "expandable_segments:True",
+    "HIPBLASLT_ALLOW_TF32": null,
+    "TORCH_BLAS_PREFER_HIPBLASLT": null
+   },
+   "probe_seconds": 1.5
+  },
+  "fp32_matmul": {
+   "allow_tf32=False": 9.8122868935634e-07,
+   "allow_tf32=True": 0.0007877520839283898,
+   "tf32_changes_fp32_gemm": true,
+   "probe_seconds": 7.6
+  },
+  "sdpa": {
+   "headpad_float32_max_abs_err": 2.6854342694004885e-07,
+   "headpad_bfloat16_max_abs_err": 0.00752477892872605,
+   "backend_FLASH_ATTENTION": "ok max_abs_err 0.00752",
+   "backend_EFFICIENT_ATTENTION": "ok max_abs_err 0.00752",
+   "backend_CUDNN_ATTENTION": "unavailable: RuntimeError: No available kernel. Aborting execution.",
+   "backend_MATH": "ok max_abs_err 0.00752",
+   "fp32_backend_EFFICIENT_ATTENTION": "ok max_abs_err 2.69e-07",
+   "fp32_backend_MATH": "ok max_abs_err 2.28e-07",
+   "probe_seconds": 10.7
+  },
+  "varlen": {
+   "compat_self_test_causal_err": 0.00390625,
+   "compat_self_test_noncausal_err": 3.90625,
+   "varlen_d32_fwd_max_abs_err": 0.007641792297363281,
+   "varlen_d32_grad_max_abs_err": [
+    0.009765625,
+    0.015625,
+    0.015625
+   ],
+   "ok": true,
+   "probe_seconds": 2.0
+  },
+  "grouped_mm": {
+   "has_grouped_mm": true,
+   "native_fwd_max_abs_err": 0.0,
+   "native_grad_a_max_abs_err": 0.0,
+   "native_grad_b_max_abs_err": 0.0,
+   "native_ok": true,
+   "native_ms": 0.354,
+   "loop_ms": 0.469,
+   "probe_seconds": 4.4
+  },
+  "compile": {
+   "ok": true,
+   "max_abs_err_vs_eager": 0.0,
+   "seconds": 7.8,
+   "probe_seconds": 8.8
+  }
+ },
+ "pytest": {
+  "tests/test_stacked_expert_banks.py": {
+   "status": "passed",
+   "rc": 0,
+   "flag": "layout:NESTOR_STACKED_EXPERT_BANKS",
+   "summary": "14 passed in 4.06s",
+   "seconds": 6.9
+  },
+  "tests/test_native_stacked_banks.py": {
+   "status": "passed",
+   "rc": 0,
+   "flag": "layout:NESTOR_STACKED_EXPERT_BANKS",
+   "summary": "9 passed in 3.78s",
+   "seconds": 6.5
+  },
+  "tests/test_triton_index_build.py": {
+   "status": "passed",
+   "rc": 0,
+   "flag": "NESTOR_TRITON_INDEX_BUILD",
+   "summary": "7 passed, 1 warning in 12.71s",
+   "seconds": 15.9
+  },
+  "tests/test_triton_expert_dispatch.py": {
+   "status": "passed",
+   "rc": 0,
+   "flag": "NESTOR_TRITON_EXPERT_DISPATCH",
+   "summary": "17 passed, 1 warning in 18.50s",
+   "seconds": 21.8
+  },
+  "tests/test_triton_packed_attn.py": {
+   "status": "passed",
+   "rc": 0,
+   "flag": "NESTOR_TRITON_PACKED_ATTN",
+   "summary": "16 passed, 1 warning in 17.70s",
+   "seconds": 21.0
+  },
+  "tests/test_varlen_gathered.py": {
+   "status": "passed",
+   "rc": 0,
+   "flag": "NESTOR_GATHERED_VARLEN",
+   "summary": "13 passed in 4.15s",
+   "seconds": 7.0
+  },
+  "tests/test_packed_varlen_layer.py": {
+   "status": "failed",
+   "rc": 1,
+   "flag": "NESTOR_ATTN_PACKED_VARLEN",
+   "summary": "1 failed, 7 passed in 4.70s",
+   "seconds": 7.7
+  },
+  "tests/test_packed_column_attention.py": {
+   "status": "passed",
+   "rc": 0,
+   "flag": "NESTOR_ATTN_PACKED_VARLEN",
+   "summary": "14 passed, 1 warning in 28.07s",
+   "seconds": 32.1
+  },
+  "tests/test_gathered_causal_flash.py": {
+   "status": "passed",
+   "rc": 0,
+   "flag": "NESTOR_GATHERED_CAUSAL_FLASH",
+   "summary": "11 passed, 1 warning in 32.19s",
+   "seconds": 35.1
+  },
+  "tests/test_grouped_mm_fused_gate.py": {
+   "status": "passed",
+   "rc": 0,
+   "flag": "NESTOR_GROUPED_MM_FUSED_GATE",
+   "summary": "5 passed in 0.91s",
+   "seconds": 3.5
+  },
+  "tests/test_expert_pools.py": {
+   "status": "passed",
+   "rc": 0,
+   "flag": null,
+   "summary": "21 passed, 13 warnings in 1.25s",
+   "seconds": 3.9
+  },
+  "tests/test_fused_head_ce.py": {
+   "status": "passed",
+   "rc": 0,
+   "flag": "NESTOR_FUSED_HEAD_CE",
+   "summary": "3 passed in 0.89s",
+   "seconds": 3.6
+  },
+  "tests/test_chunked_ce.py": {
+   "status": "passed",
+   "rc": 0,
+   "flag": null,
+   "summary": "3 passed in 0.22s",
+   "seconds": 2.8
+  },
+  "tests/test_batched_router.py": {
+   "status": "passed",
+   "rc": 0,
+   "flag": "NESTOR_BATCHED_ROUTERS",
+   "summary": "9 passed in 0.94s",
+   "seconds": 3.7
+  },
+  "tests/test_column_slot_updates.py": {
+   "status": "passed",
+   "rc": 0,
+   "flag": "NESTOR_COLUMN_SLOT_UPDATES",
+   "summary": "12 passed, 10 warnings in 1.63s",
+   "seconds": 4.3
+  },
+  "tests/test_dense_tail_attention.py": {
+   "status": "passed",
+   "rc": 0,
+   "flag": "NESTOR_DENSE_TAIL_ATTN",
+   "summary": "8 passed in 1.15s",
+   "seconds": 3.9
+  },
+  "tests/test_attention_dispatch.py": {
+   "status": "passed",
+   "rc": 0,
+   "flag": null,
+   "summary": "5 passed in 0.68s",
+   "seconds": 3.4
+  },
+  "tests/test_capacity_bucketing.py": {
+   "status": "passed",
+   "rc": 0,
+   "flag": null,
+   "summary": "9 passed in 0.91s",
+   "seconds": 3.6
+  },
+  "tests/test_attention_head_split.py": {
+   "status": "passed",
+   "rc": 0,
+   "flag": null,
+   "summary": "5 passed in 0.65s",
+   "seconds": 3.4
+  }
+ },
+ "flags": {
+  "RGF_GROUPED_MM_FALLBACK": "0",
+  "NESTOR_COMPILE": "1",
+  "RGF_VARLEN_OK": "0",
+  "NESTOR_ATTN_PACKED_VARLEN": "0"
+ },
+ "notes": [
+  "upstream test for NESTOR_ATTN_PACKED_VARLEN failed: flag set to 0 (exact eager reference path)"
+ ],
+ "verdict": "GO"
+}

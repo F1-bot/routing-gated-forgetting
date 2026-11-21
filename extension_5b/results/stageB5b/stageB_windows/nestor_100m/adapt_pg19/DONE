@@ -1,0 +1,1 @@
+{"ckpt": "stageB5b\\root\\outputs\\continual\\nestor_100m_adapt_pg19_m4c\\nestor_100m_adapt_pg19\\20261123_030322__nestor_100m_adapt_pg19_train\\checkpoints\\model_final.pt", "sets": ["pg19"], "seconds": 445.68704652786255}

@@ -1,0 +1,73 @@
+......F.                                                                 [100%]
+=================================== FAILURES ===================================
+________ StackedAttnWeightsTest.test_forward_and_grads_match_unstacked _________
+
+self = <tests.test_packed_varlen_layer.StackedAttnWeightsTest object at 0x73b5581eaad0>
+
+    def test_forward_and_grads_match_unstacked(self) -> None:
+        """Same seed, flag on vs off: same outputs, same mapped gradients."""
+    
+        ref = _build_model(packed=True, num_heads=3, head_dim=60)
+        with _FlagEnv(NESTOR_STACKED_ATTN_WEIGHTS="1"):
+            stk = _build_model(packed=True, num_heads=3, head_dim=60)
+        assert any(
+            getattr(m, "_stacked_attn", False) for m in stk.modules()
+        ), "stacked mode did not engage"
+        assert len(list(stk.parameters())) < len(list(ref.parameters()))
+    
+        torch.manual_seed(7)
+        tokens = torch.randint(0, 64, (2, 24), device="cuda")
+        for model in (ref, stk):
+            model.zero_grad(set_to_none=True)
+            with torch.autocast("cuda", dtype=torch.bfloat16):
+                out = model(tokens).pred.float()
+            if model is ref:
+                out_ref = out
+            else:
+                out_stk = out
+            out.pow(2).mean().backward()
+        torch.testing.assert_close(out_stk, out_ref, rtol=2e-2, atol=2e-2)
+    
+        layers_ref = [
+            m for m in ref.modules() if hasattr(m, "attention_groups")
+            and getattr(m, "_attn_packed_varlen", False)
+        ]
+        layers_stk = [
+            m for m in stk.modules() if getattr(m, "_stacked_attn", False)
+        ]
+        assert layers_ref and len(layers_ref) == len(layers_stk)
+        for lr, ls in zip(layers_ref, layers_stk):
+            groups = list(lr.attention_groups)
+            dim = groups[0].dim
+            inner = groups[0].num_heads * groups[0].head_dim
+            e8 = (inner + 7) // 8 * 8
+            expected_wqkv = torch.stack(
+                [
+                    torch.nn.functional.pad(
+                        torch.cat(
+                            [
+                                g.q_proj.weight.grad,
+                                g.k_proj.weight.grad,
+                                g.v_proj.weight.grad,
+                            ],
+                            dim=0,
+                        ).t().reshape(dim, 3, inner),
+                        (0, e8 - inner),
+                    ).reshape(dim, 3 * e8)
+                    for g in groups
+                ]
+            )
+>           torch.testing.assert_close(
+                ls.attn_wqkv_stacked.grad, expected_wqkv, rtol=5e-2, atol=5e-2
+            )
+E           AssertionError: Tensor-likes are not close!
+E           
+E           Mismatched elements: 128 / 70656 (0.2%)
+E           Greatest absolute difference: nan at index (3, 0, 378) (up to 0.05 allowed)
+E           Greatest relative difference: nan at index (3, 0, 378) (up to 0.05 allowed)
+
+tests/test_packed_varlen_layer.py:286: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_packed_varlen_layer.py::StackedAttnWeightsTest::test_forward_and_grads_match_unstacked
+1 failed, 7 passed in 4.70s
+

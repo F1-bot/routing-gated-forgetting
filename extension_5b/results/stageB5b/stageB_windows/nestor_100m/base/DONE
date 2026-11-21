@@ -1,0 +1,1 @@
+{"ckpt": "mi300x\\results\\export\\nestor_100m_lt5b_final_slim.pt", "sets": ["pg19", "owm", "algstack", "fw2de"], "seconds": 1067.3670027256012}

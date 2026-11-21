@@ -1,0 +1,6 @@
+[2026-11-22T21:55:00Z] ok moe_100m_ext16384_equal_tokens_m2 1493627421 B
+[2026-11-22T21:55:08Z] ok moe_100m_ext8192_equal_tokens_m4 1493627210 B
+[2026-11-22T21:55:14Z] ok nestor_100m_ext16384_equal_flops_new_m2 1510364023 B
+[2026-11-22T21:55:21Z] ok nestor_100m_ext16384_equal_tokens_m2 1510361428 B
+[2026-11-22T21:55:28Z] ok nestor_100m_ext8192_equal_flops_new_m4 1510363158 B
+[2026-11-22T21:55:36Z] ok nestor_100m_ext8192_equal_tokens_m4 1510360563 B

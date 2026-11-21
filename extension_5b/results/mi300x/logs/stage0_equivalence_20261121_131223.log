@@ -1,0 +1,35 @@
+[2026-11-21T13:12:23Z] A. held-out evaluations (3 lanes)
+[eval] nestor val10 local_flags: ce=4.843787082 tokens=5,004,090 (259.6s)
+[eval] moe_b2 val09 local_flags: ce=4.635177348 tokens=10,004,085 (144.2s)
+[eval] moe_b2 val10 local_flags: ce=4.695905511 tokens=5,004,090 (78.8s)
+[eval] nestor val09 local_flags: ce=4.784087327 tokens=10,004,085 (534.4s)
+[2026-11-21T13:21:19Z] optional dense not present; skipped
+[2026-11-21T13:21:19Z] optional moe_b3 not present; skipped
+[2026-11-21T13:21:19Z] varlen paths not usable on this build (probe): H100-flag comparison of NESTOR skipped
+[eval] moe_b1 val10 local_flags: ce=4.694029613 tokens=5,004,090 (93.2s)
+[eval] moe_b1 val09 local_flags: ce=4.628701794 tokens=10,004,085 (155.1s)
+[2026-11-21T14:00:24Z] B. training-path checks
+SHORT {"stop": "reached step 20", "rc": -15, "wall_s": 170.2, "sec_per_step_median": 3.14795, "tokens_per_s": 83274.51198398959, "mem_peak_alloc_gib": 10.3479, "oom": false, "traceback": false}
+SHORT {"stop": "reached step 12", "rc": -15, "wall_s": 454.4, "sec_per_step_median": 5.2989, "tokens_per_s": 49471.39972447112, "mem_peak_alloc_gib": 25.4087, "oom": false, "traceback": false}
+[2026-11-21T14:07:59Z] C. verdict
+[equiv] verdict FLAG; max eval |d| 7.716344283537069e-07; missing ['nestor/val09/h100_flags', 'nestor/val10/h100_flags', 'dense/val09/local_flags', 'dense/val10/local_flags', 'moe_b3/val09/local_flags', 'moe_b3/val10/local_flags']
+[equiv] PASS nestor val09 local_flags ref 4.784087013 mi300x 4.784087327 |d| 3.15e-07
+[equiv] PASS nestor val10 local_flags ref 4.843787854 mi300x 4.843787082 |d| 7.72e-07
+[equiv] PASS moe_b2 val09 local_flags ref 4.635177490 mi300x 4.635177348 |d| 1.41e-07
+[equiv] PASS moe_b2 val10 local_flags ref 4.695905423 mi300x 4.695905511 |d| 8.78e-08
+[equiv] PASS moe_b1 val09 local_flags ref 4.628702029 mi300x 4.628701794 |d| 2.35e-07
+[equiv] PASS moe_b1 val10 local_flags ref 4.694029942 mi300x 4.694029613 |d| 3.29e-07
+[equiv] PASS moe_trainpath.json 10  ref 11.484400000 mi300x 11.484500000 |d| 0.0001
+[equiv] PASS moe_trainpath.json 20  ref 11.289300000 mi300x 11.289300000 |d| 0
+[equiv] PASS nestor_trainpath.json 2  ref 11.553700000 mi300x 11.553800000 |d| 0.0001
+[equiv] PASS nestor_trainpath.json 3  ref 11.508000000 mi300x 11.507800000 |d| 0.0002
+[equiv] PASS nestor_trainpath.json 4  ref 11.417200000 mi300x 11.416300000 |d| 0.0009
+[equiv] PASS nestor_trainpath.json 5  ref 11.289700000 mi300x 11.290400000 |d| 0.0007
+[equiv] PASS nestor_trainpath.json 6  ref 11.126400000 mi300x 11.127800000 |d| 0.0014
+[equiv] PASS nestor_trainpath.json 7  ref 11.055400000 mi300x 11.054900000 |d| 0.0005
+[equiv] PASS nestor_trainpath.json 8  ref 10.991100000 mi300x 10.988600000 |d| 0.0025
+[equiv] PASS nestor_trainpath.json 9  ref 10.934500000 mi300x 10.932900000 |d| 0.0016
+[equiv] PASS nestor_trainpath.json 10  ref 10.904300000 mi300x 10.903500000 |d| 0.0008
+[equiv] PASS nestor_trainpath.json 11  ref 10.890800000 mi300x 10.890000000 |d| 0.0008
+[equiv] PASS nestor_trainpath.json 12  ref 10.853400000 mi300x 10.852900000 |d| 0.0005
+[2026-11-21T14:07:59Z] stage 0 equivalence FLAG: read the rows; stages may proceed, the flag is reported

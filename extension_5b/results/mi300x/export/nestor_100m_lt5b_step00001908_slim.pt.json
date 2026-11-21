@@ -1,0 +1,29 @@
+{
+ "src": "/rgf/outputs/stage2/nestor_100m_lt5b/20261122_024123__nestor_100m_lt5b_train/checkpoints/model_00001908.pt",
+ "src_bytes": 3407681519,
+ "src_sha256": "0a6cebd35ee311f580f978eecd44ca2c5695a5355cba657549fa02dbea7b07ed",
+ "src_keys": [
+  "epoch",
+  "git_sha",
+  "model",
+  "optimizer",
+  "scheduler",
+  "step"
+ ],
+ "dst": "/rgf/results/export/nestor_100m_lt5b_step00001908_slim.pt",
+ "dst_bytes": 1510342247,
+ "dst_sha256": "6439a92e8ab3d4e02fdc9513f1a55a265867dc673421263451bf20e9649f0191",
+ "step": 1908,
+ "epoch": 0,
+ "git_sha": null,
+ "tensors": 859,
+ "params": 377506837,
+ "dtypes": [
+  "torch.float32"
+ ],
+ "mismatched": [],
+ "n_mismatched": 0,
+ "extra_keys": [],
+ "identical": true,
+ "seconds": 4.5
+}

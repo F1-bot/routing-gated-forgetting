@@ -1,0 +1,287 @@
+{
+ "utc": "2026-11-21T13:03:36Z",
+ "files": [
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000016_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000016_processed.jsonl.zst",
+   "bytes": 129288133,
+   "sha256": "968e17b5f36f8ccdcba6aecfee4d9c6c3c7ad480660d29ef0be32693c2ff29d2",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 1.8
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000017_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000017_processed.jsonl.zst",
+   "bytes": 205422460,
+   "sha256": "2f495efeab6d6b50ff207afd9f5d650596b669231585d93fbd9c591835f0b252",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 1.5
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000018_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000018_processed.jsonl.zst",
+   "bytes": 217774885,
+   "sha256": "09aed6c6b4a6f4beec71d40440930f8d9c3d036b4a9c1275998c54cf9428ead9",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 1.9
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000019_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000019_processed.jsonl.zst",
+   "bytes": 200459765,
+   "sha256": "175754e31ee7fbbfd80a96b915d55be47e38022f3b66c959e22a89df2f4a377e",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 1.5
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000020_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000020_processed.jsonl.zst",
+   "bytes": 284930453,
+   "sha256": "41f57f81392b9018cdc59a8f17817bb20f96765b98a61224d1ce56ca28580654",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 2.6
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000021_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000021_processed.jsonl.zst",
+   "bytes": 222492937,
+   "sha256": "476512060671fb2121b98eae669c65247f88f8dcbb4c3c6e4c404fa835ffb3dd",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 1.8
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000022_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000022_processed.jsonl.zst",
+   "bytes": 203268202,
+   "sha256": "b12a19ba9f5223a54af38892ff326b832bf84649af6b58929b02d209c1b4cd8a",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 1.7
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000023_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000023_processed.jsonl.zst",
+   "bytes": 240200789,
+   "sha256": "1c1aa627ce807bbe131995700daccc2dac6be0955d1c4bf1a9c47dc0abd699b1",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 2.3
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000024_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000024_processed.jsonl.zst",
+   "bytes": 279859954,
+   "sha256": "10d6c4db6c50874b44181dd6774a60a430dc209213112f6a25ad5eb5d8000cda",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 2.4
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000025_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000025_processed.jsonl.zst",
+   "bytes": 208704166,
+   "sha256": "1e2dbd42ef1321e26623fcec4f53ebd4016c57ccbfc73ebffd07e1a4c232d27a",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 1.8
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000026_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000026_processed.jsonl.zst",
+   "bytes": 198653948,
+   "sha256": "550f3e9f0a8bec46ba6f51b2818833e296e1a6b8c469bb742f64fd25cb5cce00",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 1.7
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000027_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000027_processed.jsonl.zst",
+   "bytes": 244714232,
+   "sha256": "748594bdf018d86b3b7159399ca4aa292943a90577b82c45b9e6ef9a3ccc7e2a",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 2.3
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000028_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000028_processed.jsonl.zst",
+   "bytes": 196020842,
+   "sha256": "68be0aea1e93657ebdde75b1b3b6cd94df43069f422e918839040e75dd6a5a74",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 1.8
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000029_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000029_processed.jsonl.zst",
+   "bytes": 237136225,
+   "sha256": "32a3a81a6ddad8735f56765fbd2878c6bba52c19f5c102ba86b1a95a0322b832",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 2.2
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000030_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000030_processed.jsonl.zst",
+   "bytes": 260477530,
+   "sha256": "4af293141a340de87a5c4830aec776835bbb5124dfd5f8c03ffde76b6bcc06b1",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 2.3
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000031_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000031_processed.jsonl.zst",
+   "bytes": 194498543,
+   "sha256": "b6963a2b47c3de3749484390347975ca1f163b122d416e70f40633a2d152d7e3",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 1.4
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000032_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000032_processed.jsonl.zst",
+   "bytes": 256610144,
+   "sha256": "adfdb8797b30dbea2abcd2dc8e28b8de5be7868286b7b3765ff1483b3e2bfadb",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 2.4
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000033_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000033_processed.jsonl.zst",
+   "bytes": 253523818,
+   "sha256": "4baf1c84ed0aa8af5426ac0c6b85e732bfcd5d170c9b97615abd8bcab2721976",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 1.9
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000034_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000034_processed.jsonl.zst",
+   "bytes": 257220637,
+   "sha256": "79795d131efd47cf5b6a292cdf64f84f40a2b938ff6aea618c04870d98d06e90",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 2.3
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000035_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000035_processed.jsonl.zst",
+   "bytes": 213285890,
+   "sha256": "4e2b62754998f6f1fec2f29d8814cb632a4c30e8fcced330f19b8c926ad1e57c",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 1.9
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000036_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000036_processed.jsonl.zst",
+   "bytes": 216910336,
+   "sha256": "9acb1ab0e6abc8f9ebe8a832f771f38d2ed76077362b9d7f26b4ceec38ef10f5",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 1.7
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000037_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000037_processed.jsonl.zst",
+   "bytes": 218856736,
+   "sha256": "b16aab0b1980b0b4a2740a3f7579ccbb0a15084aa0b63d06627317cbf2f5332d",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 1.6
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000038_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000038_processed.jsonl.zst",
+   "bytes": 219986654,
+   "sha256": "0f1185edbbe251e58c197ed354648d2e17905ef09d543b2ff85e98e9660c057b",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 1.9
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000039_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000039_processed.jsonl.zst",
+   "bytes": 247431679,
+   "sha256": "04041372332c4a1e328520036ae8b4b1563a7a90c4634d3b412b2f80d1cc9e4d",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 1.9
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000040_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000040_processed.jsonl.zst",
+   "bytes": 227769600,
+   "sha256": "b8b0c30bc33eabc2952b1ca65aa885b10484fa5717161f2afc533df5fe03ff96",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 1.7
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000041_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000041_processed.jsonl.zst",
+   "bytes": 194855603,
+   "sha256": "dd48d95a422f19dfc1269b4eba8fcf9f9c382f8b3c7f63cf722499a98dc19a46",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 1.7
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000042_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000042_processed.jsonl.zst",
+   "bytes": 221322032,
+   "sha256": "c481a2f03ff637b7046df9253a8ea1bd4fbc1f313d6bdd85889479ac7dfc2a1d",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 1.8
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000043_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000043_processed.jsonl.zst",
+   "bytes": 225852894,
+   "sha256": "be777dc30ac445306012d54838a5fbd4c0dd2f01bec54b526916627883c3d639",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 2.7
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000044_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000044_processed.jsonl.zst",
+   "bytes": 207199881,
+   "sha256": "7e47692a8d0857af1ed039f090d966ef93de9f724aff45433a95c6298e860790",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 1.8
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000045_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000045_processed.jsonl.zst",
+   "bytes": 203094950,
+   "sha256": "c52e9ecfe47ec9f988af11431e16c7bdffa4c499ab3fa300143fd2ec0ecef0b7",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 1.6
+  },
+  {
+   "path": "global-shard_01_of_10/local-shard_0_of_10/shard_00000046_processed.jsonl.zst",
+   "dest": "/rgf/data/raw/global-shard_01_of_10/local-shard_0_of_10/shard_00000046_processed.jsonl.zst",
+   "bytes": 192500939,
+   "sha256": "3f2dcadfee6a37973de21efe39e48f156504b24ddeab88912043780e26d177d9",
+   "hash_source": "tree API",
+   "ok": true,
+   "seconds": 1.7
+  }
+ ],
+ "problems": [],
+ "api_error": null,
+ "ok": true
+}

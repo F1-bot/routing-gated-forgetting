@@ -1,0 +1,18 @@
+[2026-11-21T14:59:18Z] stage 1 mode: sequential
+[2026-11-21T14:59:18Z] stage 1 time cap: 3.5 h (until 18:29:18Z)
+[2026-11-21T15:24:05Z] stage 1 moe finished (exit 0)
+[2026-11-21T16:56:03Z] stage 1 nestor finished (exit 0)
+[stage1] C|moe_100m|8192|equal_tokens: ce=4.634761 steps=48 r_S=1.0000 (local MoE base 1: 4.634779)
+[stage1] C|moe_100m|16384|equal_tokens: ce=4.625941 steps=48 r_S=1.0000 (local MoE base 1: 4.625955)
+[stage1] chunked C|moe_100m|8192|equal_tokens: ce=4.634761
+[stage1] chunked C|moe_100m|16384|equal_tokens: ce=4.625941
+[stage1] C|nestor_100m|8192|equal_tokens: ce=4.807535 steps=48 r_S=1.0000
+[stage1] C|nestor_100m|8192|equal_flops_new: ce=4.805046 steps=52 r_S=0.9402
+[stage1] C|nestor_100m|16384|equal_tokens: ce=4.812465 steps=48 r_S=1.0000
+[stage1] C|nestor_100m|16384|equal_flops_new: ce=4.808366 steps=54 r_S=0.8952
+[stage1] chunked C|nestor_100m|8192|equal_tokens: ce=4.807535
+[stage1] chunked C|nestor_100m|8192|equal_flops_new: ce=4.805046
+[stage1] chunked C|nestor_100m|16384|equal_tokens: ce=4.812465
+[stage1] chunked C|nestor_100m|16384|equal_flops_new: ce=4.808366
+[stage1] missing: none
+[2026-11-21T16:56:03Z] stage 1 done

@@ -1,0 +1,29 @@
+{
+ "meta": {
+  "experiment": "moe_100m",
+  "checkpoint": {
+   "path": "stageB5b\\root\\outputs\\continual\\moe_100m_adapt_owm_m2\\moe_100m_adapt_owm\\20261123_040919__moe_100m_adapt_owm_train\\checkpoints\\model_final.pt",
+   "size": 3369826637,
+   "head_sha256": "4ce879b5263327bafdf72a35bef3d17ecd2583d5f75436f230a497bfeb16344e"
+  },
+  "base": null,
+  "step": 96,
+  "precision": "fp32",
+  "device": "cuda",
+  "created": "2026-11-23T07:40:40"
+ },
+ "results": {
+  "ckpt|dclm09": {
+   "ce": 3.4859386437347375,
+   "windows": 500,
+   "seconds": 66.7,
+   "file": "stageB_windows\\moe_100m\\adapt_owm\\ckpt__dclm09.npz"
+  },
+  "ckpt|owm": {
+   "ce": 3.115354772040026,
+   "windows": 500,
+   "seconds": 65.9,
+   "file": "stageB_windows\\moe_100m\\adapt_owm\\ckpt__owm.npz"
+  }
+ }
+}

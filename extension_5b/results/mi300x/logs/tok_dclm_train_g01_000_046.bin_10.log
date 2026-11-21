@@ -1,0 +1,3 @@
+[worker] global-shard_01_of_10__local-shard_0_of_10__shard_00000022_processed: 102,708,219 tokens in 59s
+[worker] global-shard_01_of_10__local-shard_0_of_10__shard_00000034_processed: 132,875,945 tokens in 71s
+[worker] global-shard_01_of_10__local-shard_0_of_10__shard_00000046_processed: 97,039,733 tokens in 43s

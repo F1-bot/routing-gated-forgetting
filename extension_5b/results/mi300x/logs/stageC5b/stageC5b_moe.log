@@ -1,0 +1,17 @@
+[continual] 2026-11-22 23:14:20 === stage C on this host: PY=/usr/bin/python3 RES=/rgf/results/stageC5b_mi300x_moe.jsonl PRE_MICRO={'dense_100m': 8, 'moe_100m': 8, 'nestor_100m': 8} PRE_CKPT={'dense_100m': False, 'moe_100m': False, 'nestor_100m': False} pins=/rgf/state/pins_c5b_moe.json
+W1122 23:14:23.124000 33073 torch/_inductor/heuristics/template/triton.py:197] ROCm origami GEMM selection is not supported on ROCm 10.0+ (detected 10.2); origami disabled.
+[continual] 2026-11-22 23:14:23 no pinned checkpoint for dense_100m in /rgf/state/pins_c5b_moe.json
+[continual] 2026-11-22 23:14:23 train moe_100m_ext8192_equal_tokens: moe_100m steps=48 warmup=4 seq=8192 micro=4 accum=32 ckpt=False
+[continual] 2026-11-22 23:22:43 train moe_100m_ext8192_equal_tokens done in 8.3 min
+[continual] 2026-11-22 23:23:19 C|moe_100m|8192|equal_tokens: ce=3.3987 (steps=48, r=1.0000)
+[continual] 2026-11-22 23:23:19 no pinned checkpoint for nestor_100m in /rgf/state/pins_c5b_moe.json
+[continual] 2026-11-22 23:23:19 no pinned checkpoint for nestor_100m in /rgf/state/pins_c5b_moe.json
+[continual] 2026-11-22 23:23:19 no pinned checkpoint for dense_100m in /rgf/state/pins_c5b_moe.json
+[continual] 2026-11-22 23:23:19 train moe_100m_ext16384_equal_tokens: moe_100m steps=48 warmup=4 seq=16384 micro=2 accum=32 ckpt=False
+[continual] 2026-11-22 23:35:05 train moe_100m_ext16384_equal_tokens done in 11.8 min
+[continual] 2026-11-22 23:36:12 C|moe_100m|16384|equal_tokens: ce=3.4059 (steps=48, r=1.0000)
+[continual] 2026-11-22 23:36:12 no pinned checkpoint for nestor_100m in /rgf/state/pins_c5b_moe.json
+[continual] 2026-11-22 23:36:12 no pinned checkpoint for nestor_100m in /rgf/state/pins_c5b_moe.json
+[continual] 2026-11-22 23:36:48 chunked C|moe_100m|8192|equal_tokens: ce=3.398712
+[continual] 2026-11-22 23:37:55 chunked C|moe_100m|16384|equal_tokens: ce=3.405890
+[continual] 2026-11-22 23:37:55 === stage C on this host done

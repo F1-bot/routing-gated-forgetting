@@ -1,0 +1,21 @@
+{
+ "ABS.exp": "scripts/fill_exp.py from `data/mi300x_extension_data.json` and `data/exp5b_facts.json`: abstract sentence: held-out ordering at 5B tokens and the mean forgetting difference of stage B (stageB_5B.pct_of_moe)",
+ "EXP.ack": "scripts/fill_exp.py from `data/mi300x_extension_data.json` and `data/exp5b_facts.json`: acknowledgment of the AMD Developer Cloud compute credits (one slot, so that the wording can change)",
+ "EXP.app.budget": "scripts/fill_exp.py from `data/mi300x_extension_data.json` and `data/exp5b_facts.json`: token-budget rule and its inputs (stage2_decision)",
+ "EXP.app.ctx": "scripts/fill_exp.py from `data/mi300x_extension_data.json` and `data/exp5b_facts.json`: context-extension procedure, isolation and FLOP ratios",
+ "EXP.app.dev": "scripts/fill_exp.py from `data/mi300x_extension_data.json` and `data/exp5b_facts.json`: departures from the plan of the extension (v1 and v2 variants of the blocked post-processing step)",
+ "EXP.app.intro": "scripts/fill_exp.py from `data/mi300x_extension_data.json` and `data/exp5b_facts.json`: Appendix J introduction",
+ "EXP.app.platform": "scripts/fill_exp.py from `data/mi300x_extension_data.json` and `data/exp5b_facts.json`: composition of the platform check (stage0_equivalence)",
+ "EXP.app.pretrain": "scripts/fill_exp.py from `data/mi300x_extension_data.json` and `data/exp5b_facts.json`: run times and final training losses",
+ "EXP.app.stageB": "scripts/fill_exp.py from `data/mi300x_extension_data.json` and `data/exp5b_facts.json`: stage-B procedure, isolation and window identity",
+ "EXP.ctx": "scripts/fill_exp.py from `data/mi300x_extension_data.json` and `data/exp5b_facts.json`: context extension from the 0.5B-token and 5B-token bases (stage1_longctx_from_0p5B, stageC5b_longctx_from_5B)",
+ "EXP.devA": "scripts/fill_exp.py from `data/mi300x_extension_data.json` and `data/exp5b_facts.json`: Appendix A record X-1 in four parts with the compute cost (billed accelerator hours, rate, local GPU hours)",
+ "EXP.edge": "scripts/fill_exp.py from `data/mi300x_extension_data.json` and `data/exp5b_facts.json`: time per pretraining step, NESTOR over MoE (training logs)",
+ "EXP.fig.budget": "scripts/fill_exp.py from `data/mi300x_extension_data.json` and `data/exp5b_facts.json`: caption of Figure fig:exp5bbudget (v1 and v2 variants)",
+ "EXP.fig.traj": "scripts/fill_exp.py from `data/mi300x_extension_data.json` and `data/exp5b_facts.json`: caption of Figure fig:exp5btraj",
+ "EXP.scope": "scripts/fill_exp.py from `data/mi300x_extension_data.json` and `data/exp5b_facts.json`: scope of the extension (no numbers from the data file)",
+ "EXP.setup": "scripts/fill_exp.py from `data/mi300x_extension_data.json` and `data/exp5b_facts.json`: recipe (stage2_decision), accelerator and platform check (stage0_equivalence)",
+ "EXP.stageB": "scripts/fill_exp.py from `data/mi300x_extension_data.json` and `data/exp5b_facts.json`: stage B from the 5B-token bases (stageB_5B) and the full evaluations of run_continual (stageB5b_continual.jsonl)",
+ "EXP.status": "scripts/fill_exp.py from `data/mi300x_extension_data.json` and `data/exp5b_facts.json`: status of Section 5.6: outside the registered study, single runs, window-sampling intervals",
+ "EXP.traj": "scripts/fill_exp.py from `data/mi300x_extension_data.json` and `data/exp5b_facts.json`: held-out milestones (stage2_heldout) and the sign change of the training-loss difference (stage2_trainloss_gap)"
+}

@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "experiment": "moe_100m",
+  "checkpoint": {
+   "path": "mi300x\\results\\export\\moe_100m_lt5b_final_slim.pt",
+   "size": 1493622433,
+   "head_sha256": "c60d701c3bf02bc6fd59a47f6e7c4f080012608965dd900bbfb8c315674cdc6b"
+  },
+  "base": null,
+  "step": 19080,
+  "precision": "fp32",
+  "device": "cuda",
+  "created": "2026-11-23T07:32:21"
+ },
+ "results": {
+  "ckpt|dclm09": {
+   "ce": 3.3882377077132935,
+   "windows": 500,
+   "seconds": 67.1,
+   "file": "stageB_windows\\moe_100m\\base\\ckpt__dclm09.npz"
+  },
+  "ckpt|pg19": {
+   "ce": 3.4480968692765566,
+   "windows": 500,
+   "seconds": 65.9,
+   "file": "stageB_windows\\moe_100m\\base\\ckpt__pg19.npz"
+  },
+  "ckpt|owm": {
+   "ce": 3.2630182239201773,
+   "windows": 500,
+   "seconds": 66.0,
+   "file": "stageB_windows\\moe_100m\\base\\ckpt__owm.npz"
+  },
+  "ckpt|algstack": {
+   "ce": 3.7420726612580126,
+   "windows": 500,
+   "seconds": 66.2,
+   "file": "stageB_windows\\moe_100m\\base\\ckpt__algstack.npz"
+  },
+  "ckpt|fw2de": {
+   "ce": 5.493591651404151,
+   "windows": 500,
+   "seconds": 66.1,
+   "file": "stageB_windows\\moe_100m\\base\\ckpt__fw2de.npz"
+  }
+ }
+}

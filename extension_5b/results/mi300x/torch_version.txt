@@ -1,0 +1,1 @@
+python 3.14.4 torch 2.15.0+rocm10.2.0 hip 7.17.26434 device AMD Instinct MI300X VF gfx942:sramecc+:xnack- 191.7 GiB

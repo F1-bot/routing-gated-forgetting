@@ -1,0 +1,24 @@
+.....................                                                    [100%]
+=============================== warnings summary ===============================
+tests/test_expert_pools.py::ExpertPoolMLPReferenceTest::test_matches_reference_top1
+tests/test_expert_pools.py::ExpertPoolGroupedDispatchTest::test_matches_sparse_top1_with_padding_and_dead_group
+tests/test_expert_pools.py::ExpertPoolGroupedDispatchTest::test_matches_sparse_when_all_groups_are_selected
+tests/test_expert_pools.py::ExpertPoolGroupedDispatchTest::test_matches_sparse_under_bf16_autocast
+tests/test_expert_pools.py::ExpertPoolGroupedDispatchTest::test_grouped_path_is_ddp_safe
+tests/test_expert_pools.py::ExpertPoolGroupedDispatchTest::test_gradients_match_the_sparse_path
+tests/test_expert_pools.py::ExpertPoolGroupedDispatchTest::test_enablement_defaults_and_env_opt_out
+tests/test_expert_pools.py::ExpertPoolMLPGradientsTest::test_all_parameters_receive_gradients
+tests/test_expert_pools.py::ExpertPoolAutocastTest::test_bf16_autocast_forward_matches_dtype
+  /rgf/code/rgf_code/repo/nestor/backbones/expert_pools.py:278: RuntimeWarning: Router(num_choices=3, top-1, gate_mode='renorm'): the gate is the constant 1.0 with ZERO gradient; without an aux balance loss this router will NOT train (it routes as a random hash). Pass gate_mode='switch' for a trainable top-1 router.
+    return Router(
+
+tests/test_expert_pools.py::ExpertPoolIntegrationTest::test_kimi_v3_forward_backward_and_determinism
+tests/test_expert_pools.py::ExpertPoolIntegrationTest::test_detached_balancing_updates_pool_routers
+tests/test_expert_pools.py::ExpertPoolIntegrationTest::test_grouped_dispatch_matches_sparse_in_the_backbone
+tests/test_expert_pools.py::ExpertPoolReferenceMupTest::test_configure_reference_mup_model
+  /rgf/code/rgf_code/repo/nestor/backbones/expert_pools.py:278: RuntimeWarning: Router(num_choices=2, top-1, gate_mode='renorm'): the gate is the constant 1.0 with ZERO gradient; without an aux balance loss this router will NOT train (it routes as a random hash). Pass gate_mode='switch' for a trainable top-1 router.
+    return Router(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+21 passed, 13 warnings in 1.25s
+
